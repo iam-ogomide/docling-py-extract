@@ -1,0 +1,27 @@
+{
+  "document_id": "doc_20251109_200407",
+  "document_type": "bank_statement",
+  "source_system": "docetl",
+  "ingestion_timestamp": "2025-11-09T20:04:07.456118",
+  "account": {
+    "account_number": "",
+    "account_holder": "",
+    "bank_name": ""
+  },
+  "statement_period": {
+    "start_date": "",
+    "end_date": ""
+  },
+  "balances": {
+    "opening_balance": 0.0,
+    "closing_balance": 0.0,
+    "currency": "NGN"
+  },
+  "transactions": [],
+  "metadata": {
+    "extractor": "docling",
+    "refiner": "gemini-2.0-flash",
+    "processing_chunks": 1,
+    "ingestion_timestamp": "2025-11-09T20:04:07.456118"
+  }
+}

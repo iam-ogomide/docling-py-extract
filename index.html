@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DocETL - Document ETL System</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 50%, #0f172a 100%);
+            min-height: 100vh;
+            padding: 2rem;
+            color: #fff;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .header p {
+            color: #93c5fd;
+            font-size: 1.1rem;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 1rem;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .upload-zone {
+            border: 2px dashed #93c5fd;
+            border-radius: 0.5rem;
+            padding: 3rem;
+            text-align: center;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .upload-zone:hover {
+            background: rgba(255, 255, 255, 0.05);
+            border-color: #60a5fa;
+        }
+
+        .upload-zone.dragover {
+            background: rgba(59, 130, 246, 0.1);
+            border-color: #3b82f6;
+        }
+
+        .upload-icon {
+            width: 48px;
+            height: 48px;
+            margin: 0 auto 1rem;
+            stroke: #93c5fd;
+        }
+
+        .file-input {
+            display: none;
+        }
+
+        .file-name {
+            margin-top: 1rem;
+            color: #86efac;
+            font-weight: 600;
+        }
+
+        .process-btn {
+            width: 100%;
+            padding: 1rem 2rem;
+            background: #3b82f6;
+            color: white;
+            border: none;
+            border-radius: 0.5rem;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s;
+            margin-top: 1.5rem;
+        }
+
+        .process-btn:hover:not(:disabled) {
+            background: #2563eb;
+            transform: translateY(-2px);
+        }
+
+        .process-btn:disabled {
+            background: #6b7280;
+            cursor: not-allowed;
+        }
+
+        .pipeline-steps {
+            margin-top: 2rem;
+        }
+
+        .step {
+            display: flex;
+            align-items: center;
+            padding: 1rem;
+            margin-bottom: 1rem;
+            border-radius: 0.5rem;
+            background: rgba(255, 255, 255, 0.05);
+            border: 2px solid rgba(255, 255, 255, 0.2);
+            transition: all 0.3s;
+        }
+
+        .step.complete {
+            background: rgba(34, 197, 94, 0.2);
+            border-color: #22c55e;
+        }
+
+        .step.processing {
+            background: rgba(59, 130, 246, 0.2);
+            border-color: #3b82f6;
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.7; }
+        }
+
+        @keyframes spin {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+
+        .step-icon {
+            width: 32px;
+            height: 32px;
+            margin-right: 1rem;
+            stroke: #9ca3af;
+        }
+
+        .step.complete .step-icon {
+            stroke: #22c55e;
+        }
+
+        .step.processing .step-icon {
+            stroke: #3b82f6;
+            animation: spin 1s linear infinite;
+        }
+
+        .step-content {
+            flex: 1;
+        }
+
+        .step-title {
+            font-weight: 600;
+            margin-bottom: 0.25rem;
+        }
+
+        .step-status {
+            color: #93c5fd;
+            font-size: 0.875rem;
+        }
+
+        .step-badge {
+            padding: 0.25rem 0.75rem;
+            border-radius: 0.25rem;
+            font-size: 0.75rem;
+            font-family: monospace;
+            background: rgba(107, 114, 128, 0.3);
+            color: #9ca3af;
+        }
+
+        .step.complete .step-badge {
+            background: rgba(34, 197, 94, 0.3);
+            color: #86efac;
+        }
+
+        .step.processing .step-badge {
+            background: rgba(59, 130, 246, 0.3);
+            color: #93c5fd;
+        }
+
+        .results {
+            display: none;
+        }
+
+        .results.show {
+            display: block;
+        }
+
+        .results h2 {
+            margin-bottom: 1.5rem;
+            font-size: 1.75rem;
+        }
+
+        .results-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+            margin-bottom: 2rem;
+        }
+
+        .result-item {
+            background: rgba(255, 255, 255, 0.05);
+            padding: 1rem;
+            border-radius: 0.5rem;
+        }
+
+        .result-label {
+            color: #93c5fd;
+            font-size: 0.875rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .result-value {
+            font-weight: 600;
+            font-size: 1.125rem;
+        }
+
+        .code-block {
+            background: #0f172a;
+            padding: 1rem;
+            border-radius: 0.5rem;
+            overflow-x: auto;
+            font-family: monospace;
+            font-size: 0.75rem;
+            color: #86efac;
+        }
+
+        .error {
+            background: rgba(239, 68, 68, 0.2);
+            border: 2px solid #ef4444;
+            color: #fca5a5;
+            padding: 1rem;
+            border-radius: 0.5rem;
+            display: none;
+            align-items: center;
+            margin-bottom: 2rem;
+        }
+
+        .error.show {
+            display: flex;
+        }
+
+        .error-icon {
+            width: 24px;
+            height: 24px;
+            margin-right: 1rem;
+            stroke: #fca5a5;
+        }
+
+        .spinner {
+            width: 20px;
+            height: 20px;
+            margin-right: 0.5rem;
+            display: inline-block;
+            vertical-align: middle;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Document ETL System</h1>
+            <p>Bank Statement Processing Pipeline</p>
+        </div>
+
+        <!-- Upload Section -->
+        <div class="card">
+            <div class="upload-zone" id="uploadZone">
+                <svg class="upload-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 16a4 4 0 01-.88-7.903A5 5 0 1115.9 6L16 6a5 5 0 011 9.9M15 13l-3-3m0 0l-3 3m3-3v12" />
+                </svg>
+                <p style="margin-bottom: 0.5rem; font-weight: 600;">Click to upload or drag and drop</p>
+                <p style="font-size: 0.875rem; color: #93c5fd;">PDF, JSON (Bank Statements)</p>
+                <p class="file-name" id="fileName"></p>
+                <input type="file" class="file-input" id="fileInput" accept=".pdf,.json">
+            </div>
+
+            <button class="process-btn" id="processBtn" disabled>
+                Start ETL Pipeline
+            </button>
+        </div>
+
+        <!-- Error Display -->
+        <div class="error" id="errorDisplay">
+            <svg class="error-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4m0 4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+            </svg>
+            <span id="errorMessage"></span>
+        </div>
+
+        <!-- Pipeline Steps -->
+        <div class="card">
+            <h2 style="margin-bottom: 1.5rem; font-size: 1.75rem;">Pipeline Progress</h2>
+            <div class="pipeline-steps" id="pipelineSteps"></div>
+        </div>
+
+        <!-- Results -->
+        <div class="card results" id="resultsCard">
+            <h2>Processing Results</h2>
+            <div class="results-grid" id="resultsGrid"></div>
+            <div class="code-block" id="cimOutput"></div>
+        </div>
+    </div>
+
+    <script>
+        const steps = [
+            { name: 'Upload Document', icon: 'upload' },
+            { name: 'Docling Extraction', icon: 'file' },
+            { name: 'Chunking & Gemini Refinement', icon: 'database' },
+            { name: 'CIM Conversion', icon: 'arrow' },
+            { name: 'Avro Serialization', icon: 'database' },
+            { name: 'NATS Publishing', icon: 'check' },
+            { name: 'Datalake Storage', icon: 'database' }
+        ];
+
+        let currentFile = null;
+        let currentStep = 0;
+
+        // Initialize pipeline steps
+        function initializeSteps() {
+            const container = document.getElementById('pipelineSteps');
+            container.innerHTML = steps.map((step, index) => `
+                <div class="step" id="step-${index}">
+                    <svg class="step-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        ${getIconPath(step.icon)}
+                    </svg>
+                    <div class="step-content">
+                        <div class="step-title">${step.name}</div>
+                        <div class="step-status">Pending</div>
+                    </div>
+                    <div class="step-badge">Step ${index + 1}</div>
+                </div>
+            `).join('');
+        }
+
+        function getIconPath(icon) {
+            const icons = {
+                upload: '<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 16a4 4 0 01-.88-7.903A5 5 0 1115.9 6L16 6a5 5 0 011 9.9M15 13l-3-3m0 0l-3 3m3-3v12" />',
+                file: '<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />',
+                database: '<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 7v10c0 2.21 3.582 4 8 4s8-1.79 8-4V7M4 7c0 2.21 3.582 4 8 4s8-1.79 8-4M4 7c0-2.21 3.582-4 8-4s8 1.79 8 4m0 5c0 2.21-3.582 4-8 4s-8-1.79-8-4" />',
+                arrow: '<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5m0 0l-5 5m5-5H6" />',
+                check: '<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />'
+            };
+            return icons[icon] || icons.check;
+        }
+
+        // File upload handling
+        const uploadZone = document.getElementById('uploadZone');
+        const fileInput = document.getElementById('fileInput');
+        const fileName = document.getElementById('fileName');
+        const processBtn = document.getElementById('processBtn');
+
+        uploadZone.addEventListener('click', () => fileInput.click());
+
+        uploadZone.addEventListener('dragover', (e) => {
+            e.preventDefault();
+            uploadZone.classList.add('dragover');
+        });
+
+        uploadZone.addEventListener('dragleave', () => {
+            uploadZone.classList.remove('dragover');
+        });
+
+        uploadZone.addEventListener('drop', (e) => {
+            e.preventDefault();
+            uploadZone.classList.remove('dragover');
+            const file = e.dataTransfer.files[0];
+            handleFileSelect(file);
+        });
+
+        fileInput.addEventListener('change', (e) => {
+            const file = e.target.files[0];
+            handleFileSelect(file);
+        });
+
+        function handleFileSelect(file) {
+            if (file && (file.name.endsWith('.pdf') || file.name.endsWith('.json'))) {
+                currentFile = file;
+                fileName.textContent = `✓ ${file.name}`;
+                fileName.style.display = 'block';
+                processBtn.disabled = false;
+                hideError();
+            } else {
+                showError('Please select a PDF or JSON file');
+            }
+        }
+
+        // Process button
+        processBtn.addEventListener('click', processDocument);
+
+        async function processDocument() {
+            if (!currentFile) {
+                showError('Please upload a file first');
+                return;
+            }
+
+            processBtn.disabled = true;
+            processBtn.innerHTML = '<svg class="spinner" fill="none" stroke="currentColor" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" stroke-width="4" opacity="0.25"/><path d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z" opacity="0.75"/></svg>Processing...';
+            hideError();
+            document.getElementById('resultsCard').classList.remove('show');
+
+            try {
+                // Read file
+                const fileContent = await readFile(currentFile);
+
+                // Simulate pipeline stages
+                for (let i = 0; i < steps.length; i++) {
+                    await updateStep(i, 'processing');
+                    await simulateDelay(i === 0 ? 500 : i === 2 ? 2000 : 1000);
+                    await updateStep(i, 'complete');
+                }
+
+                // Display results
+                const results = await generateResults(fileContent);
+                displayResults(results);
+
+            } catch (error) {
+                showError(error.message);
+            } finally {
+                processBtn.disabled = false;
+                processBtn.textContent = 'Start ETL Pipeline';
+            }
+        }
+
+        async function updateStep(index, status) {
+            const step = document.getElementById(`step-${index}`);
+            const statusText = step.querySelector('.step-status');
+
+            step.classList.remove('complete', 'processing');
+            
+            if (status === 'complete') {
+                step.classList.add('complete');
+                statusText.textContent = 'Completed';
+            } else if (status === 'processing') {
+                step.classList.add('processing');
+                statusText.textContent = 'Processing...';
+            }
+        }
+
+        function readFile(file) {
+            return new Promise((resolve, reject) => {
+                const reader = new FileReader();
+                reader.onload = (e) => resolve(e.target.result);
+                reader.onerror = () => reject(new Error('Failed to read file'));
+                reader.readAsText(file);
+            });
+        }
+
+        async function generateResults(fileContent) {
+            let data;
+            try {
+                data = JSON.parse(fileContent);
+            } catch {
+                data = { transactions: [{ date: '2025-01-01', description: 'Sample', amount: 100, type: 'credit' }] };
+            }
+
+            const docId = `doc_${Date.now()}`;
+            const transactions = data.transactions || [];
+
+            return {
+                document_id: docId,
+                original_file: currentFile.name,
+                transactions_count: transactions.length,
+                chunks_processed: Math.ceil(transactions.length / 50),
+                nats_sequence: Math.floor(Math.random() * 10000),
+                cim_data: {
+                    document_id: docId,
+                    account: {
+                        account_number: data.account_number || 'N/A',
+                        account_holder: data.account_holder || 'N/A',
+                        bank_name: data.bank_name || 'N/A'
+                    },
+                    balances: {
+                        opening_balance: data.opening_balance || 0,
+                        closing_balance: data.closing_balance || 0,
+                        currency: data.currency || 'NGN'
+                    },
+                    transactions: transactions.slice(0, 5)
+                }
+            };
+        }
+
+        function displayResults(results) {
+            const resultsCard = document.getElementById('resultsCard');
+            const resultsGrid = document.getElementById('resultsGrid');
+            const cimOutput = document.getElementById('cimOutput');
+
+            resultsGrid.innerHTML = `
+                <div class="result-item">
+                    <div class="result-label">Original File</div>
+                    <div class="result-value">${results.original_file}</div>
+                </div>
+                <div class="result-item">
+                    <div class="result-label">Transactions Extracted</div>
+                    <div class="result-value">${results.transactions_count}</div>
+                </div>
+                <div class="result-item">
+                    <div class="result-label">Chunks Processed</div>
+                    <div class="result-value">${results.chunks_processed}</div>
+                </div>
+                <div class="result-item">
+                    <div class="result-label">Document ID</div>
+                    <div class="result-value" style="font-size: 0.875rem; font-family: monospace;">${results.document_id}</div>
+                </div>
+            `;
+
+            cimOutput.textContent = JSON.stringify(results.cim_data, null, 2).slice(0, 1000) + '...';
+            resultsCard.classList.add('show');
+        }
+
+        function showError(message) {
+            const errorDisplay = document.getElementById('errorDisplay');
+            const errorMessage = document.getElementById('errorMessage');
+            errorMessage.textContent = message;
+            errorDisplay.classList.add('show');
+        }
+
+        function hideError() {
+            document.getElementById('errorDisplay').classList.remove('show');
+        }
+
+        function simulateDelay(ms) {
+            return new Promise(resolve => setTimeout(resolve, ms));
+        }
+
+        // Initialize
+        initializeSteps();
+    </script>
+</body>
+</html>

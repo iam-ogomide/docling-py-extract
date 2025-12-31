@@ -1,0 +1,102 @@
+{
+  "account_number": "2014783023",
+  "account_holder": "DARAMOLA, SAMUEL OGOMIDE",
+  "bank_name": "Kuda MF Bank",
+  "statement_period_start": "2025-10-01",
+  "statement_period_end": "2025-11-01",
+  "opening_balance": 10522.00,
+  "closing_balance": 18742.00,
+  "currency": "₦",
+  "transactions": [
+    {
+      "date": "01/10/25",
+      "description": "Gofresh Exotic Services 1 - Gofresh Exotic Services 1/5476227675/Moniepoint parfait",
+      "amount": -9000.00,
+      "type": "outward transfer"
+    },
+    {
+      "date": "02/10/25",
+      "description": "Salary Credit - October 2025",
+      "amount": 250000.00,
+      "type": "inward transfer"
+    },
+    {
+      "date": "03/10/25",
+      "description": "POS Purchase - Shoprite Lekki",
+      "amount": -15780.50,
+      "type": "pos"
+    },
+    {
+      "date": "05/10/25",
+      "description": "Transfer to Savings - Emergency Fund",
+      "amount": -50000.00,
+      "type": "outward transfer"
+    },
+    {
+      "date": "07/10/25",
+      "description": "Uber Trip - Lagos Island to VI",
+      "amount": -3500.00,
+      "type": "debit"
+    },
+    {
+      "date": "08/10/25",
+      "description": "MTN Data Bundle - 10GB",
+      "amount": -5000.00,
+      "type": "debit"
+    },
+    {
+      "date": "10/10/25",
+      "description": "Freelance Payment - Web Development",
+      "amount": 150000.00,
+      "type": "inward transfer"
+    },
+    {
+      "date": "12/10/25",
+      "description": "Electricity Bill - EKEDC Prepaid",
+      "amount": -12000.00,
+      "type": "bill payment"
+    },
+    {
+      "date": "15/10/25",
+      "description": "POS Purchase - Chicken Republic",
+      "amount": -4500.00,
+      "type": "pos"
+    },
+    {
+      "date": "18/10/25",
+      "description": "Transfer to Investment - Piggyvest",
+      "amount": -100000.00,
+      "type": "outward transfer"
+    },
+    {
+      "date": "20/10/25",
+      "description": "Refund - Jumia Order Cancellation",
+      "amount": 8900.00,
+      "type": "credit"
+    },
+    {
+      "date": "22/10/25",
+      "description": "Netflix Subscription - Monthly",
+      "amount": -2900.00,
+      "type": "subscription"
+    },
+    {
+      "date": "25/10/25",
+      "description": "Fuel Purchase - Total Energies Lekki",
+      "amount": -25000.00,
+      "type": "pos"
+    },
+    {
+      "date": "28/10/25",
+      "description": "Transfer - Rent Payment November",
+      "amount": -180000.00,
+      "type": "outward transfer"
+    },
+    {
+      "date": "30/10/25",
+      "description": "POS Purchase - Spar Supermarket",
+      "amount": -32500.00,
+      "type": "pos"
+    }
+  ]
+}

@@ -1,0 +1,1148 @@
+{
+  "document_id": "doc_20251129_065410",
+  "document_type": "bank_statement",
+  "source_system": "docetl",
+  "ingestion_timestamp": "2025-11-29T06:54:10.341490",
+  "account": {
+    "account_number": "UNKNOWN",
+    "account_holder": "UNKNOWN",
+    "bank_name": "ZENITH BANK PLC"
+  },
+  "statement_period": {
+    "start_date": "",
+    "end_date": ""
+  },
+  "balances": {
+    "opening_balance": 216249.87,
+    "closing_balance": 0.0,
+    "currency": "NGN"
+  },
+  "transactions": [
+    {
+      "transaction_id": "txn_doc_20251129_065410_0",
+      "date": "2025-03-01",
+      "description": "MC Loc POS Prch-016077019632--T NIKKY MO VENTURES 011620 20331HIB NG-",
+      "amount": -3100.0,
+      "type": "debit",
+      "balance_after": 213149.87
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_1",
+      "date": "2025-03-01",
+      "description": "MC POS Pyt-000000001624--002ISM1MPC--T IKE VICTORIA ENYI 001624 2ISM1MPC LANG--O",
+      "amount": -2700.0,
+      "type": "debit",
+      "balance_after": 210449.87
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_2",
+      "date": "2025-03-01",
+      "description": "MC Loc POS Prch-016080362946--T D G CATERING SER 000563 2214J8OR NG-",
+      "amount": -3300.0,
+      "type": "debit",
+      "balance_after": 207149.87
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_3",
+      "date": "2025-03-01",
+      "description": "NIP CR/MOB/Anayo Everistus Ikeh/OPAY / Food",
+      "amount": -2200.0,
+      "type": "debit",
+      "balance_after": 204949.87
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_4",
+      "date": "2025-03-01",
+      "description": "NIP CHARGE + VAT",
+      "amount": -10.75,
+      "type": "debit",
+      "balance_after": 204939.12
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_5",
+      "date": "2025-03-02",
+      "description": "FGN ELECTRONIC MONEY TRANSFER LEVY",
+      "amount": -50.0,
+      "type": "debit",
+      "balance_after": 204889.12
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_6",
+      "date": "2025-03-02",
+      "description": "NIP CR/MOB/HALELLUYAH ESTHER DARAMOLA/OPAY / Youngin",
+      "amount": -5000.0,
+      "type": "debit",
+      "balance_after": 199889.12
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_7",
+      "date": "2025-03-02",
+      "description": "NIP CHARGE + VAT",
+      "amount": -10.75,
+      "type": "debit",
+      "balance_after": 199878.37
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_8",
+      "date": "2025-03-02",
+      "description": "MC Loc POS Prch-016090346601--T SMA VENTURES 001803 20709LCN NG-",
+      "amount": -2100.0,
+      "type": "debit",
+      "balance_after": 197778.37
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_9",
+      "date": "2025-03-03",
+      "description": "MC Loc POS Prch-503038946585--OPAY DIGITAL SERVICES LPLOT 8 DR NURLANG-",
+      "amount": -2500.0,
+      "type": "debit",
+      "balance_after": 195278.37
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_10",
+      "date": "2025-03-03",
+      "description": "NIP CR/MOB/PROMISE ISREAL DARAMOLA/OPAY / Promise",
+      "amount": -1000.0,
+      "type": "debit",
+      "balance_after": 194278.37
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_11",
+      "date": "2025-03-03",
+      "description": "NIP CHARGE + VAT",
+      "amount": -10.75,
+      "type": "debit",
+      "balance_after": 194267.62
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_12",
+      "date": "2025-03-03",
+      "description": "NIP CR/MOB/OBIANUJU STELLA NNEBECHI/OPAY / Food",
+      "amount": -2900.0,
+      "type": "debit",
+      "balance_after": 191367.62
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_13",
+      "date": "2025-03-03",
+      "description": "NIP CHARGE + VAT",
+      "amount": -10.75,
+      "type": "debit",
+      "balance_after": 191356.87
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_14",
+      "date": "2025-03-03",
+      "description": "MC POS Pyt-000000001090--002IST6YFS--T SILVER BROTHERS P 001090 2IST6YFS LANG--O",
+      "amount": -11100.0,
+      "type": "debit",
+      "balance_after": 180256.87
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_15",
+      "date": "2025-03-03",
+      "description": "Airtime//08033722591//MTN",
+      "amount": -1500.0,
+      "type": "debit",
+      "balance_after": 178756.87
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_16",
+      "date": "2025-03-03",
+      "description": "NIP CR/MOB/Anayo Everistus Ikeh/OPAY / Transfer",
+      "amount": -2950.0,
+      "type": "debit",
+      "balance_after": 175806.87
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_17",
+      "date": "2025-03-03",
+      "description": "NIP CHARGE + VAT",
+      "amount": -10.75,
+      "type": "debit",
+      "balance_after": 175796.12
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_18",
+      "date": "2025-03-03",
+      "description": "NIP CR/USSD/DARAMOLA, SAMUEL OGOMIDE/KUDA / ussd transfer",
+      "amount": 75000.0,
+      "type": "credit",
+      "balance_after": 100796.12
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_19",
+      "date": "2025-03-03",
+      "description": "NIP CHARGE + VAT",
+      "amount": -53.75,
+      "type": "debit",
+      "balance_after": 100742.37
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_20",
+      "date": "2025-03-04",
+      "description": "NIP CR/MOB/OBIANUJU STELLA NNEBECHI/OPAY / Buscuit",
+      "amount": 1000.0,
+      "type": "credit",
+      "balance_after": 99742.37
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_21",
+      "date": "2025-03-04",
+      "description": "NIP CHARGE + VAT",
+      "amount": -10.75,
+      "type": "debit",
+      "balance_after": 99731.62
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_22",
+      "date": "2025-03-04",
+      "description": "NIP CR/MOB/POS Transfer-ISIOMA BLESSING GABRIEL/ROLEZ/ Food",
+      "amount": 5200.0,
+      "type": "credit",
+      "balance_after": 94531.62
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_23",
+      "date": "2025-03-04",
+      "description": "NIP CHARGE + VAT",
+      "amount": -26.88,
+      "type": "debit",
+      "balance_after": 94504.74
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_24",
+      "date": "2025-03-04",
+      "description": "NIP CR/MOB/SHADRACH MEDONDO AKAADE/OPAY / Sheddie",
+      "amount": 5000.0,
+      "type": "credit",
+      "balance_after": 89504.74
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_25",
+      "date": "2025-03-04",
+      "description": "NIP CHARGE + VAT",
+      "amount": -10.75,
+      "type": "debit",
+      "balance_after": 89493.99
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_26",
+      "date": "2025-03-04",
+      "description": "Airtime//08033224734//MTN",
+      "amount": -500.0,
+      "type": "debit",
+      "balance_after": 88993.99
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_27",
+      "date": "2025-03-05",
+      "description": "NIP/STBC/JULIUS BODE DARAMOLA/Borrowed returned",
+      "amount": 15000.0,
+      "type": "credit",
+      "balance_after": 103993.99
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_28",
+      "date": "2025-03-06",
+      "description": "NIP/VFD/AbegApp-SHADRACH MEDONDO AKAADE/NIP/SHADRACHMEDONDO AKAADE to OGOMIDE S DARAMOLASent 5000 to Zeni/2209098020",
+      "amount": 5000.0,
+      "type": "credit",
+      "balance_after": 108993.99
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_29",
+      "date": "2025-03-07",
+      "description": "MC Agency CashOut-219990023883- 219990023883@2ISAH9HFPAYCLIQ LIMITED NG",
+      "amount": -3950.0,
+      "type": "debit",
+      "balance_after": 105043.99
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_30",
+      "date": "2025-03-09",
+      "description": "FGN ELECTRONIC MONEY TRANSFER LEVY",
+      "amount": -50.0,
+      "type": "debit",
+      "balance_after": 104993.99
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_31",
+      "date": "2025-03-10",
+      "description": "MC Loc POS Prch-016146828379--T SMA VENTURES 001846 20709LCN NG-",
+      "amount": -2600.0,
+      "type": "debit",
+      "balance_after": 102393.99
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_32",
+      "date": "2025-03-10",
+      "description": "***RSVL MC Loc POS Prch-016146828379--T SMA VENTURES 001846 20709LCN NG-",
+      "amount": 2600.0,
+      "type": "credit",
+      "balance_after": 104993.99
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_33",
+      "date": "2025-03-10",
+      "description": "NIP/GTB/AIICO INSURANCE PLC/638770559087314624-13 The Technology monthly Data Top-up for March 2025 20105527",
+      "amount": 15000.0,
+      "type": "credit",
+      "balance_after": 119993.99
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_34",
+      "date": "2025-03-10",
+      "description": "NIP CR/MOB/FAVOUR NKECHI MOBOSI/OPAY / Food",
+      "amount": 3200.0,
+      "type": "credit",
+      "balance_after": 116793.99
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_35",
+      "date": "2025-03-10",
+      "description": "NIP CHARGE + VAT",
+      "amount": -10.75,
+      "type": "debit",
+      "balance_after": 116783.24
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_36",
+      "date": "2025-03-10",
+      "description": "NIP CR/MOB/POS Transfer-ABIOLA AMUSA ADEMOLA/ROLEZ/ Drink",
+      "amount": 500.0,
+      "type": "credit",
+      "balance_after": 116283.24
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_37",
+      "date": "2025-03-10",
+      "description": "NIP CHARGE + VAT",
+      "amount": -10.75,
+      "type": "debit",
+      "balance_after": 116272.49
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_38",
+      "date": "2025-03-10",
+      "description": "NIP CR/MOB/BASSEY MERCY EFFIONG/GTB / Nepa",
+      "amount": 9180.0,
+      "type": "credit",
+      "balance_after": 107092.49
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_39",
+      "date": "2025-03-10",
+      "description": "NIP CHARGE + VAT",
+      "amount": -26.88,
+      "type": "debit",
+      "balance_after": 107065.61
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_40",
+      "date": "2025-03-10",
+      "description": "Airtime//07015571054//airtel",
+      "amount": -1000.0,
+      "type": "debit",
+      "balance_after": 106065.61
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_41",
+      "date": "2025-03-11",
+      "description": "NIP CR/MOB/POS Transfer-ISIOMA BLESSING GABRIEL/ROLEZ/ Food",
+      "amount": -5500.0,
+      "type": "debit",
+      "balance_after": 100565.61
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_42",
+      "date": "2025-03-11",
+      "description": "NIP CHARGE + VAT",
+      "amount": -26.88,
+      "type": "debit",
+      "balance_after": 100538.73
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_43",
+      "date": "2025-03-11",
+      "description": "NIP CR/MOB/POS Transfer-ABIOLA AMUSA ADEMOLA/ROLEZ/ Drink",
+      "amount": -1000.0,
+      "type": "debit",
+      "balance_after": 99538.73
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_44",
+      "date": "2025-03-11",
+      "description": "NIP CHARGE + VAT",
+      "amount": -10.75,
+      "type": "debit",
+      "balance_after": 99527.98
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_45",
+      "date": "2025-03-12",
+      "description": "SMS CHARGE FOR FEB 2025",
+      "amount": -376.0,
+      "type": "debit",
+      "balance_after": 99151.98
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_46",
+      "date": "2025-03-12",
+      "description": "NIP CR/MOB/CORALPAY-NextGen PG/STLB / Credit",
+      "amount": -3500.0,
+      "type": "debit",
+      "balance_after": 95651.98
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_47",
+      "date": "2025-03-12",
+      "description": "NIP CHARGE + VAT",
+      "amount": -10.75,
+      "type": "debit",
+      "balance_after": 95641.23
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_48",
+      "date": "2025-03-12",
+      "description": "MC POS Pyt-000000001812--002ISM1MPC--T IKE VICTORIA ENYI 001812 2ISM1MPC LANG--O",
+      "amount": -1500.0,
+      "type": "debit",
+      "balance_after": 94141.23
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_49",
+      "date": "2025-03-12",
+      "description": "NIP CR/MOB/HALELLUYAH ESTHER DARAMOLA/OPAY / Ice cream",
+      "amount": -2700.0,
+      "type": "debit",
+      "balance_after": 91441.23
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_50",
+      "date": "2025-03-12",
+      "description": "NIP CHARGE + VAT",
+      "amount": -10.75,
+      "type": "debit",
+      "balance_after": 91430.48
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_51",
+      "date": "2025-03-13",
+      "description": "NIP CR/MOB/POS Transfer- SUNDAY ADEBAYO/ROLEZ/ Snacks",
+      "amount": -1200.0,
+      "type": "debit",
+      "balance_after": 90230.48
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_52",
+      "date": "2025-03-13",
+      "description": "NIP CHARGE + VAT",
+      "amount": -10.75,
+      "type": "debit",
+      "balance_after": 90219.73
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_53",
+      "date": "2025-03-13",
+      "description": "NIP CR/MOB/POS Transfer-ISIOMA BLESSING GABRIEL/ROLEZ/ Food",
+      "amount": -6300.0,
+      "type": "debit",
+      "balance_after": 83919.73
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_54",
+      "date": "2025-03-13",
+      "description": "NIP CHARGE + VAT",
+      "amount": -26.88,
+      "type": "debit",
+      "balance_after": 83892.85
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_55",
+      "date": "2025-03-13",
+      "description": "NIP/UBA/KOLAWOLE FOLAJIMI DAVID/MOB/UTO/OGOMIDE S DARA/food/29237282995",
+      "amount": 3200.0,
+      "type": "credit",
+      "balance_after": 87092.85
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_56",
+      "date": "2025-03-13",
+      "description": "NIP CR/MOB/Anayo Everistus Ikeh/OPAY / Bread",
+      "amount": -1300.0,
+      "type": "debit",
+      "balance_after": 85792.85
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_57",
+      "date": "2025-03-13",
+      "description": "NIP CHARGE + VAT",
+      "amount": -10.75,
+      "type": "debit",
+      "balance_after": 85782.1
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_58",
+      "date": "2025-03-13",
+      "description": ":ETZ INFLOW 09FG250313204001700C9LVLU:LOANED MONEY",
+      "amount": 1000.0,
+      "type": "credit",
+      "balance_after": 86782.1
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_59",
+      "date": "2025-03-13",
+      "description": "Airtime//07015571054//airtel",
+      "amount": -1000.0,
+      "type": "debit",
+      "balance_after": 85782.1
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_60",
+      "date": "2025-03-14",
+      "description": "NIP CR/MOB/HALELLUYAH ESTHER DARAMOLA/OPAY / Credit",
+      "amount": 1000.0,
+      "type": "credit",
+      "balance_after": 83782.1
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_61",
+      "date": "2025-03-14",
+      "description": "N/A",
+      "amount": -10.75,
+      "type": "debit",
+      "balance_after": 83771.35
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_62",
+      "date": "2025-03-15",
+      "description": "NIP CHARGE + VAT NIP CR/MOB/DANIEL OLUWOLE ABISOGUN/FBN / Transfer NIP CHARGE + VAT",
+      "amount": -2500.0,
+      "type": "debit",
+      "balance_after": 81271.35
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_63",
+      "date": "2025-03-15",
+      "description": "NIP CHARGE + VAT NIP CR/MOB/DANIEL OLUWOLE ABISOGUN/FBN / Transfer NIP CHARGE + VAT",
+      "amount": -10.75,
+      "type": "debit",
+      "balance_after": 81260.6
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_64",
+      "date": "2025-03-15",
+      "description": "NIP CR/MOB/HALELLUYAH ESTHER DARAMOLA/OPAY / Youngin",
+      "amount": 1000.0,
+      "type": "credit",
+      "balance_after": 80260.6
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_65",
+      "date": "2025-03-15",
+      "description": "NIP CHARGE + VAT",
+      "amount": -10.75,
+      "type": "debit",
+      "balance_after": 80249.85
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_66",
+      "date": "2025-03-15",
+      "description": "NIP CR/MOB/Anayo Everistus Ikeh/OPAY / Bread",
+      "amount": 4400.0,
+      "type": "credit",
+      "balance_after": 75849.85
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_67",
+      "date": "2025-03-15",
+      "description": "NIP CHARGE + VAT",
+      "amount": -10.75,
+      "type": "debit",
+      "balance_after": 75839.1
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_68",
+      "date": "2025-03-16",
+      "description": "FGN ELECTRONIC MONEY TRANSFER LEVY",
+      "amount": -50.0,
+      "type": "debit",
+      "balance_after": 75789.1
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_69",
+      "date": "2025-03-16",
+      "description": "NIP CR/MOB/CORALPAY-NextGen PG/STLB / Credit",
+      "amount": 3500.0,
+      "type": "credit",
+      "balance_after": 72289.1
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_70",
+      "date": "2025-03-16",
+      "description": "NIP CHARGE + VAT",
+      "amount": -10.75,
+      "type": "debit",
+      "balance_after": 72278.35
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_71",
+      "date": "2025-03-16",
+      "description": "NIP CR/MOB/SMA VENTURES/ROLEZ/ Withdraw",
+      "amount": 3100.0,
+      "type": "credit",
+      "balance_after": 69178.35
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_72",
+      "date": "2025-03-16",
+      "description": "NIP CHARGE + VAT MC Loc POS Prch-016196285928--T BERECHI",
+      "amount": -10.75,
+      "type": "debit",
+      "balance_after": 69167.6
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_73",
+      "date": "2025-03-16",
+      "description": "NIP CHARGE + VAT MC Loc POS Prch-016196285928--T BERECHI",
+      "amount": -8200.0,
+      "type": "debit",
+      "balance_after": 60967.6
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_74",
+      "date": "2025-03-17",
+      "description": "JUSTIN EZ 000411 2214YC4F NG- NIP CR/MOB/DARAMOLA, SAMUEL NIP CHARGE + VAT OGOMIDE/KUDA / Kudu",
+      "amount": 20000.0,
+      "type": "credit",
+      "balance_after": 40967.6
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_75",
+      "date": "2025-03-17",
+      "description": "JUSTIN EZ 000411 2214YC4F NG- NIP CR/MOB/DARAMOLA, SAMUEL NIP CHARGE + VAT OGOMIDE/KUDA / Kudu",
+      "amount": -26.88,
+      "type": "debit",
+      "balance_after": 40940.72
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_76",
+      "date": "2025-03-19",
+      "description": "Airtime//2348065514361//MTN MC Loc Web Prch-507809300738-- NIP CR/MOB/BASSEY MERCY EFFIONG/GTB / Sugarmummy REM*Remita 3D Lagos NG-",
+      "amount": -200.0,
+      "type": "debit",
+      "balance_after": 40740.72
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_77",
+      "date": "2025-03-19",
+      "description": "Airtime//2348065514361//MTN MC Loc Web Prch-507809300738-- NIP CR/MOB/BASSEY MERCY EFFIONG/GTB / Sugarmummy REM*Remita 3D Lagos NG-",
+      "amount": -3999.0,
+      "type": "debit",
+      "balance_after": 36741.72
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_78",
+      "date": "2025-03-19",
+      "description": "NIP CR/MOB/BASSEY MERCY EFFIONG/GTB / Sugarmummy REM*Remita 3D Lagos NG-",
+      "amount": 10000.0,
+      "type": "credit",
+      "balance_after": 26741.72
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_79",
+      "date": "2025-03-19",
+      "description": "NIP CHARGE + VAT",
+      "amount": -26.88,
+      "type": "debit",
+      "balance_after": 26714.84
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_80",
+      "date": "2025-03-19",
+      "description": "NIP CR/MOB/PROMISE ISREAL DARAMOLA/OPAY / Promise",
+      "amount": 5000.0,
+      "type": "credit",
+      "balance_after": 21714.84
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_81",
+      "date": "2025-03-19",
+      "description": "NIP CHARGE + VAT",
+      "amount": -10.75,
+      "type": "debit",
+      "balance_after": 21704.09
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_82",
+      "date": "2025-03-19",
+      "description": "DARAMOLA/OPAY / Home NIP CHARGE + VAT",
+      "amount": -10.75,
+      "type": "debit",
+      "balance_after": 16693.34
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_83",
+      "date": "2025-03-20",
+      "description": "NIP CR/MOB/GBAKERA HELEN ERDOO/UBA / Big",
+      "amount": 3000.0,
+      "type": "credit",
+      "balance_after": 13693.34
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_84",
+      "date": "2025-03-20",
+      "description": "NIP CHARGE + VAT",
+      "amount": -10.75,
+      "type": "debit",
+      "balance_after": 13682.59
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_85",
+      "date": "2025-03-20",
+      "description": "Airtime//08024103353//airtel",
+      "amount": -3300.0,
+      "type": "debit",
+      "balance_after": 10382.59
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_86",
+      "date": "2025-03-20",
+      "description": "NIP/FBN/DARAMOLA OLABODE JULIUS/FBNMOBILE OGOMIDE S DARAMOLA/YOUR MONEY RETURNEF",
+      "amount": 3500.0,
+      "type": "credit",
+      "balance_after": 13882.59
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_87",
+      "date": "2025-03-20",
+      "description": "NIP CR/MOB/Anayo Everistus Ikeh/OPAY / Bread",
+      "amount": 1500.0,
+      "type": "credit",
+      "balance_after": 12382.59
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_88",
+      "date": "2025-03-20",
+      "description": "NIP CHARGE + VAT",
+      "amount": -10.75,
+      "type": "debit",
+      "balance_after": 12371.84
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_89",
+      "date": "2025-03-20",
+      "description": "Airtime//2348065514361//MTN",
+      "amount": -500.0,
+      "type": "debit",
+      "balance_after": 11871.84
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_90",
+      "date": "2025-03-21",
+      "description": "NIP CR/MOB/Anayo Everistus Ikeh/OPAY / Drink",
+      "amount": 3500.0,
+      "type": "credit",
+      "balance_after": 8371.84
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_91",
+      "date": "2025-03-21",
+      "description": "NIP CHARGE + VAT",
+      "amount": -10.75,
+      "type": "debit",
+      "balance_after": 8361.09
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_92",
+      "date": "2025-03-22",
+      "description": "NIP CR/MOB/Anayo Everistus Ikeh/OPAY / Bread",
+      "amount": 1100.0,
+      "type": "credit",
+      "balance_after": 7261.09
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_93",
+      "date": "2025-03-22",
+      "description": "NIP CHARGE + VAT",
+      "amount": -10.75,
+      "type": "debit",
+      "balance_after": 7250.34
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_94",
+      "date": "2025-03-23",
+      "description": ":ETZ INFLOW 09FG250323122052189TMFB10:AT124_TRF|2 MPT9HPXR|1903770078852857856",
+      "amount": 5000.0,
+      "type": "credit",
+      "balance_after": 12250.34
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_95",
+      "date": "2025-03-24",
+      "description": "NIP CR/MOB/OBIANUJU STELLA NNEBECHI/OPAY / Food",
+      "amount": 3450.0,
+      "type": "credit",
+      "balance_after": 8800.34
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_96",
+      "date": "2025-03-24",
+      "description": "NIP CHARGE + VAT",
+      "amount": -10.75,
+      "type": "debit",
+      "balance_after": 8789.59
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_97",
+      "date": "2025-03-24",
+      "description": "NIP CR/MOB/Anayo Everistus Ikeh/OPAY / Bread",
+      "amount": 1800.0,
+      "type": "credit",
+      "balance_after": 6989.59
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_98",
+      "date": "2025-03-24",
+      "description": "NIP CHARGE + VAT",
+      "amount": -10.75,
+      "type": "debit",
+      "balance_after": 6978.84
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_99",
+      "date": "2025-03-24",
+      "description": "NIP CR/MOB/NGOZI VICTORIA ADIBE/ABN / Dry cleaning",
+      "amount": 3600.0,
+      "type": "credit",
+      "balance_after": 3378.84
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_100",
+      "date": "2025-03-24",
+      "description": "NIP CHARGE + VAT",
+      "amount": -10.75,
+      "type": "debit",
+      "balance_after": 3368.09
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_101",
+      "date": "2025-03-25",
+      "description": "NIP CR/MOB/OBIANUJU STELLA NNEBECHI/OPAY / Food",
+      "amount": 3300.0,
+      "type": "credit",
+      "balance_after": 68.09
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_102",
+      "date": "2025-03-25",
+      "description": "NIP CHARGE + VAT",
+      "amount": -10.75,
+      "type": "debit",
+      "balance_after": 57.34
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_103",
+      "date": "2025-03-25",
+      "description": "NIP/FCMB/AIICO INSURANCE PLC-LIFE II /webTB1cStaff salary for March 2025 LifeOGOMIDE S DARAMOL",
+      "amount": 308005.8,
+      "type": "credit",
+      "balance_after": 308063.14
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_104",
+      "date": "2025-03-25",
+      "description": "USSD SESSION CHARGE",
+      "amount": -6.78,
+      "type": "debit",
+      "balance_after": 308056.36
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_105",
+      "date": "2025-03-25",
+      "description": "OGOMIDE/KUDA / ussd transfer",
+      "amount": 0.0,
+      "type": "debit",
+      "balance_after": 208002.61
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_106",
+      "date": "2025-03-25",
+      "description": "NIP CHARGE + VAT",
+      "amount": -53.75,
+      "type": "debit",
+      "balance_after": 0.0
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_107",
+      "date": "2025-03-25",
+      "description": "NIP CR/MOB/Anayo Everistus Ikeh/OPAY / Transfer",
+      "amount": 5100.0,
+      "type": "credit",
+      "balance_after": 202902.61
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_108",
+      "date": "2025-03-25",
+      "description": "NIP CHARGE + VAT",
+      "amount": -26.88,
+      "type": "debit",
+      "balance_after": 202875.73
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_109",
+      "date": "2025-03-26",
+      "description": "Airtime//2348065514361//MTN NIP CR/MOB/CORALPAY-NextGen",
+      "amount": -500.0,
+      "type": "debit",
+      "balance_after": 202375.73
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_110",
+      "date": "2025-03-26",
+      "description": "PG/STLB / Credit",
+      "amount": 0.0,
+      "type": "debit",
+      "balance_after": 0.0
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_111",
+      "date": "2025-03-26",
+      "description": "NIP CHARGE + VAT",
+      "amount": -10.75,
+      "type": "debit",
+      "balance_after": 197364.98
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_112",
+      "date": "2025-03-27",
+      "description": "NIP CR/MOB/POS Transfer-ISIOMA BLESSING GABRIEL/ROLEZ/ Food",
+      "amount": 3000.0,
+      "type": "credit",
+      "balance_after": 194364.98
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_113",
+      "date": "2025-03-27",
+      "description": "NIP CHARGE + VAT",
+      "amount": -10.75,
+      "type": "debit",
+      "balance_after": 194354.23
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_114",
+      "date": "2025-03-27",
+      "description": "NIP CR/MOB/HALELLUYAH ESTHER DARAMOLA/OPAY / Home",
+      "amount": 1500.0,
+      "type": "credit",
+      "balance_after": 192854.23
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_115",
+      "date": "2025-03-27",
+      "description": "NIP CHARGE + VAT",
+      "amount": -10.75,
+      "type": "debit",
+      "balance_after": 192843.48
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_116",
+      "date": "2025-03-27",
+      "description": "NIP CR/MOB/Anayo Everistus Ikeh/OPAY / Bread",
+      "amount": 1000.0,
+      "type": "credit",
+      "balance_after": 191843.48
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_117",
+      "date": "2025-03-27",
+      "description": "NIP CHARGE + VAT",
+      "amount": -10.75,
+      "type": "debit",
+      "balance_after": 191832.73
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_118",
+      "date": "2025-03-28",
+      "description": "USSD SESSION CHARGE",
+      "amount": -6.78,
+      "type": "debit",
+      "balance_after": 191825.95
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_119",
+      "date": "2025-03-28",
+      "description": "NIP CR/USSD/DARAMOLA, SAMUEL OGOMIDE/KUDA / ussd transfer",
+      "amount": -100000.0,
+      "type": "debit",
+      "balance_after": 91825.95
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_120",
+      "date": "2025-03-28",
+      "description": "NIP CHARGE + VAT",
+      "amount": -53.75,
+      "type": "debit",
+      "balance_after": 91772.2
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_121",
+      "date": "2025-03-28",
+      "description": "NIP CR/MOB/PROMISE ISREAL DARAMOLA/OPAY / Home boy",
+      "amount": -8000.0,
+      "type": "debit",
+      "balance_after": 83772.2
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_122",
+      "date": "2025-03-28",
+      "description": "NIP CHARGE + VAT",
+      "amount": -26.88,
+      "type": "debit",
+      "balance_after": 83745.32
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_123",
+      "date": "2025-03-28",
+      "description": "Food",
+      "amount": 0.0,
+      "type": "debit",
+      "balance_after": 80384.57
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_124",
+      "date": "",
+      "description": "NIP CHARGE + VAT",
+      "amount": -10.75,
+      "type": "debit",
+      "balance_after": 0.0
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_125",
+      "date": "2025-03-29",
+      "description": "SMS CHARGE MARCH 2025",
+      "amount": -588.0,
+      "type": "debit",
+      "balance_after": 79796.57
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_126",
+      "date": "2025-03-29",
+      "description": "NIP CR/MOB/Anayo Everistus Ikeh/OPAY / Eggs",
+      "amount": -2600.0,
+      "type": "debit",
+      "balance_after": 77196.57
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_127",
+      "date": "",
+      "description": "NIP CHARGE + VAT",
+      "amount": -10.75,
+      "type": "debit",
+      "balance_after": 0.0
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_128",
+      "date": "2025-03-29",
+      "description": "MC Loc POS Prch-016289843169--T BERECHI JUSTIN EZ 000555 2214YC4F NG-",
+      "amount": -1000.0,
+      "type": "debit",
+      "balance_after": 72085.82
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_129",
+      "date": "",
+      "description": "MC POS Pyt-743262392735--002ISACG7E-- BAXI---------- LAGOSRRN743262392735 LANG--O",
+      "amount": 0.0,
+      "type": "debit",
+      "balance_after": 72035.82
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_130",
+      "date": "2025-03-30",
+      "description": "FGN ELECTRONIC MONEY TRANSFER LEVY",
+      "amount": -50.0,
+      "type": "debit",
+      "balance_after": 0.0
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_131",
+      "date": "2025-03-30",
+      "description": "NIP CR/MOB/HARVESTERS INTL CHRISTCENTRE/GTB / Offering",
+      "amount": -500.0,
+      "type": "debit",
+      "balance_after": 71535.82
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_132",
+      "date": "2025-03-30",
+      "description": "NIP CHARGE + VAT",
+      "amount": -10.75,
+      "type": "debit",
+      "balance_after": 71525.07
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_133",
+      "date": "2025-03-30",
+      "description": "2025 Qtr 1 MASTER Card Maintenance Fee",
+      "amount": -53.75,
+      "type": "debit",
+      "balance_after": 71471.32
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_134",
+      "date": "2025-03-30",
+      "description": "NIP/OPAY/PROMISE ISREAL DARAMOLA/Transfer from PROMISE ISREAL DARAMOLA",
+      "amount": 1000.0,
+      "type": "credit",
+      "balance_after": 72471.32
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_135",
+      "date": "2025-03-30",
+      "description": "Airtime//08033722591//MTN",
+      "amount": -2000.0,
+      "type": "debit",
+      "balance_after": 70471.32
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_136",
+      "date": "2025-03-31",
+      "description": "NIP CR/MOB/Anayo Everistus Ikeh/OPAY / Water",
+      "amount": -2000.0,
+      "type": "debit",
+      "balance_after": 68471.32
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_137",
+      "date": "2025-03-31",
+      "description": "NIP CHARGE + VAT",
+      "amount": -10.75,
+      "type": "debit",
+      "balance_after": 68460.57
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_138",
+      "date": "2025-04-01",
+      "description": "Airtime//07015571054//airtel",
+      "amount": -2000.0,
+      "type": "debit",
+      "balance_after": 66460.57
+    },
+    {
+      "transaction_id": "txn_doc_20251129_065410_139",
+      "date": "2025-04-01",
+      "description": "Airtime//2348065514361//MTN",
+      "amount": -500.0,
+      "type": "debit",
+      "balance_after": 65960.57
+    }
+  ],
+  "metadata": {
+    "extractor": "docling",
+    "refiner": "gemini-2.0-flash",
+    "processing_chunks": 8,
+    "ingestion_timestamp": "2025-11-29T06:54:10.341490"
+  }
+}

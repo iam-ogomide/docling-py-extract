@@ -1,0 +1,388 @@
+{
+  "document_id": "doc_20251129_175326",
+  "document_type": "bank_statement",
+  "source_system": "docetl",
+  "ingestion_timestamp": "2025-11-29T17:53:26.942563",
+  "account": {
+    "account_number": "5952075116",
+    "account_holder": "EBUBECHUKWU EMMANUEL OKEKE",
+    "bank_name": "UNKNOWN"
+  },
+  "statement_period": {
+    "start_date": "2025-01-01",
+    "end_date": "2025-05-29"
+  },
+  "balances": {
+    "opening_balance": 0.0,
+    "closing_balance": 69206.5,
+    "currency": "NGN"
+  },
+  "transactions": [
+    {
+      "transaction_id": "txn_doc_20251129_175326_0",
+      "date": "2025-02-02",
+      "description": "Transfer from EBUBECHUKWU EMMANUEL OKEKE",
+      "amount": 1000.0,
+      "type": "credit",
+      "balance_after": 1000.0
+    },
+    {
+      "transaction_id": "txn_doc_20251129_175326_1",
+      "date": "2025-02-02",
+      "description": "EBUBECHUKWU EMMANUEL OKEKE TRF",
+      "amount": -1000.0,
+      "type": "debit",
+      "balance_after": 0.0
+    },
+    {
+      "transaction_id": "txn_doc_20251129_175326_2",
+      "date": "2025-02-02",
+      "description": "Transfer from EBUBECHUKWU EMMANUEL OKEKE",
+      "amount": 200.0,
+      "type": "credit",
+      "balance_after": 200.0
+    },
+    {
+      "transaction_id": "txn_doc_20251129_175326_3",
+      "date": "2025-02-16",
+      "description": "QR TRF FRM OKPALAEZE EBERE ESTHER",
+      "amount": 7800.0,
+      "type": "credit",
+      "balance_after": 8000.0
+    },
+    {
+      "transaction_id": "txn_doc_20251129_175326_4",
+      "date": "2025-02-17",
+      "description": "Transfer from SOLOMON OLUWATOSIN NWANKPA",
+      "amount": 47000.0,
+      "type": "credit",
+      "balance_after": 55000.0
+    },
+    {
+      "transaction_id": "txn_doc_20251129_175326_5",
+      "date": "2025-02-17",
+      "description": "Electronic Money Transfer Levy",
+      "amount": -50.0,
+      "type": "debit",
+      "balance_after": 54950.0
+    },
+    {
+      "transaction_id": "txn_doc_20251129_175326_6",
+      "date": "2025-02-17",
+      "description": "webAppService Charge 2025 To MONIEPOINT MICROFINANCE BANK E - FROM FRANVIN COLLECTABLES",
+      "amount": 51000.0,
+      "type": "credit",
+      "balance_after": 105950.0
+    },
+    {
+      "transaction_id": "txn_doc_20251129_175326_7",
+      "date": "2025-02-17",
+      "description": "Electronic Money Transfer Levy",
+      "amount": -50.0,
+      "type": "debit",
+      "balance_after": 105900.0
+    },
+    {
+      "transaction_id": "txn_doc_20251129_175326_8",
+      "date": "2025-02-27",
+      "description": "Ebubechukwu Emmanuel Okeke TRF",
+      "amount": -10010.0,
+      "type": "debit",
+      "balance_after": 95890.0
+    },
+    {
+      "transaction_id": "txn_doc_20251129_175326_9",
+      "date": "2025-03-01",
+      "description": "BABAWO YAHAYA TRF",
+      "amount": -30610.0,
+      "type": "debit",
+      "balance_after": 65280.0
+    },
+    {
+      "transaction_id": "txn_doc_20251129_175326_10",
+      "date": "2025-03-05",
+      "description": "MFDS55120250305191819801242EKHZDR/# /100033250305181818080052852713/#/Mr Anthony ( service charge)/#/Moniepoint Micr/#/8111597500",
+      "amount": 63000.0,
+      "type": "credit",
+      "balance_after": 128280.0
+    },
+    {
+      "transaction_id": "txn_doc_20251129_175326_11",
+      "date": "2025-03-05",
+      "description": "Electronic Money Transfer Levy",
+      "amount": -50.0,
+      "type": "debit",
+      "balance_after": 128230.0
+    },
+    {
+      "transaction_id": "txn_doc_20251129_175326_12",
+      "date": "2025-03-06",
+      "description": "OKECHUKWU FRANKLIN ezeokonkwo|TRF|2MPT8oyo8|1897614977393586176_debit TRF|2MPT8oyo8|1897614977393586176_DEBIT_0",
+      "amount": -35010.0,
+      "type": "debit",
+      "balance_after": 93220.0
+    },
+    {
+      "transaction_id": "txn_doc_20251129_175326_13",
+      "date": "2025-03-06",
+      "description": "NWALI EMMANUEL|TRF|2MPT8oyo8|1897615668924047360_debit TRF|2MPT8oyo8|1897615668924047360_DEBIT_0",
+      "amount": -15010.0,
+      "type": "debit",
+      "balance_after": 78210.0
+    },
+    {
+      "transaction_id": "txn_doc_20251129_175326_14",
+      "date": "2025-03-07",
+      "description": "SERVICE CHARGE - FROM AJAERE , ONYINYECHUKWU EMMANUEL 090267250307211037140101308271_CREDIT_0",
+      "amount": 25500.0,
+      "type": "credit",
+      "balance_after": 103710.0
+    },
+    {
+      "transaction_id": "txn_doc_20251129_175326_15",
+      "date": "2025-03-07",
+      "description": "Electronic Money Transfer Levy 090267250307211037140101308271_CREDIT_0_EMTL_DC_0",
+      "amount": -50.0,
+      "type": "debit",
+      "balance_after": 103660.0
+    },
+    {
+      "transaction_id": "txn_doc_20251129_175326_16",
+      "date": "2025-03-08",
+      "description": "CHIDEBERE MERCY CHIADIAKOBI|TRF|2MPT8oyo8|1898283728638816256_debit TRF|2MPT8oyo8|1898283728638816256_DEBIT_0",
+      "amount": -4010.0,
+      "type": "debit",
+      "balance_after": 99650.0
+    },
+    {
+      "transaction_id": "txn_doc_20251129_175326_17",
+      "date": "2025-03-10",
+      "description": "CHIDEBERE MERCY CHIADIAKOBI|TRF|2MPT8oyo8|1899008208302710784_debit TRF|2MPT8oyo8|1899008208302710784_DEBIT_0",
+      "amount": -5010.0,
+      "type": "debit",
+      "balance_after": 94640.0
+    },
+    {
+      "transaction_id": "txn_doc_20251129_175326_18",
+      "date": "2025-03-10",
+      "description": "TRFFRM UDEH EMMANUEL AMAECHI TO EBUBECHUKWU EMMANUEL OKEKE MIT|HYD|000014250310090426250503881147|1899008434353725440_CREDIT_0",
+      "amount": 3500.0,
+      "type": "credit",
+      "balance_after": 98140.0
+    },
+    {
+      "transaction_id": "txn_doc_20251129_175326_19",
+      "date": "2025-03-19",
+      "description": "Credit Interest for 2025-02 MCJS|INTR|PB_SAV_ACCT_INTEREST|2025-02|3407559991_CREDIT_1",
+      "amount": 256.5,
+      "type": "credit",
+      "balance_after": 98396.5
+    },
+    {
+      "transaction_id": "txn_doc_20251129_175326_20",
+      "date": "2025-03-20",
+      "description": "MOB/UTO/EBUBECHUKWU EM/Amandi ononamad /29396205393 - FROM ANDREW AMANDI ONONAMADU 000004250320080047121245267109_CREDIT_0",
+      "amount": 27000.0,
+      "type": "credit",
+      "balance_after": 125396.5
+    },
+    {
+      "transaction_id": "txn_doc_20251129_175326_21",
+      "date": "2025-03-20",
+      "description": "Electronic Money Transfer Levy 000004250320080047121245267109_CREDIT_0_EMTL_DC_0",
+      "amount": -50.0,
+      "type": "debit",
+      "balance_after": 125346.5
+    },
+    {
+      "transaction_id": "txn_doc_20251129_175326_22",
+      "date": "2025-03-29",
+      "description": "IKECHUKWU JOSHUA OKEKE|TRF|2MPT8oyo8|1905929312247197696_debit TRF|2MPT8oyo8|1905929312247197696_DEBIT_0",
+      "amount": -90010.0,
+      "type": "debit",
+      "balance_after": 35336.5
+    },
+    {
+      "transaction_id": "txn_doc_20251129_175326_23",
+      "date": "2025-04-01",
+      "description": "HALF SERVICE CHARGE - FROM EBUBECHUKWU EMMANUEL OKEKE 090267250401090221355000509729_CREDIT_0",
+      "amount": 20000.0,
+      "type": "credit",
+      "balance_after": 55336.5
+    },
+    {
+      "transaction_id": "txn_doc_20251129_175326_24",
+      "date": "2025-04-01",
+      "description": "Electronic Money Transfer Levy 090267250401090221355000509729_CREDIT_0_EMTL_DC_0",
+      "amount": -50.0,
+      "type": "debit",
+      "balance_after": 55286.5
+    },
+    {
+      "transaction_id": "txn_doc_20251129_175326_25",
+      "date": "2025-04-01",
+      "description": "Transfer from CHINASA URSULA ALIGWEKWE MIT|CRP|100004250401080837129986516796|1906982021635702784_CREDIT_0",
+      "amount": 10000.0,
+      "type": "credit",
+      "balance_after": 65286.5
+    },
+    {
+      "transaction_id": "txn_doc_20251129_175326_26",
+      "date": "2025-04-01",
+      "description": "Electronic Money Transfer Levy MIT|CRP|100004250401080837129986516796|1906982021635702784_CREDIT_0_EMTL_DC_0",
+      "amount": -50.0,
+      "type": "debit",
+      "balance_after": 65236.5
+    },
+    {
+      "transaction_id": "txn_doc_20251129_175326_27",
+      "date": "2025-04-01",
+      "description": "AppBalance of Service charge To MONIEPOINT MICROFINANCE BANK - FROM EZEOKONKWO OKECHUKWU FRANKLIN",
+      "amount": 0.0,
+      "type": "credit",
+      "balance_after": 111236.5
+    },
+    {
+      "transaction_id": "txn_doc_20251129_175326_28",
+      "date": "2025-04-01",
+      "description": "Electronic Money Transfer Levy",
+      "amount": -50.0,
+      "type": "debit",
+      "balance_after": 111186.5
+    },
+    {
+      "transaction_id": "txn_doc_20251129_175326_29",
+      "date": "2025-04-01",
+      "description": "GANIYU ADEOYE|TRF|2MPT8oyo8|1906983356372840448_debit",
+      "amount": -23010.0,
+      "type": "debit",
+      "balance_after": 88176.5
+    },
+    {
+      "transaction_id": "txn_doc_20251129_175326_30",
+      "date": "2025-04-01",
+      "description": "MOHAMMED ABBA|TRF|2MPT8oyo8|1906984087963885568_debit",
+      "amount": -30610.0,
+      "type": "debit",
+      "balance_after": 57566.5
+    },
+    {
+      "transaction_id": "txn_doc_20251129_175326_31",
+      "date": "2025-04-01",
+      "description": "GANIYU ADEOYE|TRF|2MPT8oyo8|1907019489577566208_debit",
+      "amount": -23010.0,
+      "type": "debit",
+      "balance_after": 34556.5
+    },
+    {
+      "transaction_id": "txn_doc_20251129_175326_32",
+      "date": "2025-04-01",
+      "description": "GANIYU ADEOYE|TRF|2MPT8oyo8|1907054827273719808_debit",
+      "amount": -10010.0,
+      "type": "debit",
+      "balance_after": 24546.5
+    },
+    {
+      "transaction_id": "txn_doc_20251129_175326_33",
+      "date": "2025-04-11",
+      "description": "EBUBECHUKWU EMMANUEL - FROM EJIRO CHARITY FREGENE",
+      "amount": 0.0,
+      "type": "credit",
+      "balance_after": 44546.5
+    },
+    {
+      "transaction_id": "txn_doc_20251129_175326_34",
+      "date": "2025-04-11",
+      "description": "Electronic Money Transfer Levy",
+      "amount": -50.0,
+      "type": "debit",
+      "balance_after": 44496.5
+    },
+    {
+      "transaction_id": "txn_doc_20251129_175326_35",
+      "date": "2025-04-14",
+      "description": "MUYIWA SAMUEL AKINTAYO|TRF|2MPT8oyo8|1911715748277248000_debit",
+      "amount": -2510.0,
+      "type": "debit",
+      "balance_after": 41986.5
+    },
+    {
+      "transaction_id": "txn_doc_20251129_175326_36",
+      "date": "2025-04-14",
+      "description": "OKECHUKWU FRANKLIN ezeokonkwo|TRF|2MPT8oyo8|1911883159962505216_debit",
+      "amount": -12010.0,
+      "type": "debit",
+      "balance_after": 29976.5
+    },
+    {
+      "transaction_id": "txn_doc_20251129_175326_37",
+      "date": "2025-04-30",
+      "description": "TRFFRM UDEH EMMANUEL AMAECHI TO EBUBECHUKWU EMMANUEL OKEKE",
+      "amount": 0.0,
+      "type": "credit",
+      "balance_after": 49976.5
+    },
+    {
+      "transaction_id": "txn_doc_20251129_175326_38",
+      "date": "2025-04-30",
+      "description": "Electronic Money Transfer Levy",
+      "amount": -50.0,
+      "type": "debit",
+      "balance_after": 49926.5
+    },
+    {
+      "transaction_id": "txn_doc_20251129_175326_39",
+      "date": "2025-05-01",
+      "description": "TRFService chargeFRM AUGUSTINE ENEMCHUKWU TO EBUBECHUKWU EMMANUEL OKEKE",
+      "amount": 0.0,
+      "type": "credit",
+      "balance_after": 89926.5
+    },
+    {
+      "transaction_id": "txn_doc_20251129_175326_40",
+      "date": "2025-05-01",
+      "description": "Electronic Money Transfer Levy",
+      "amount": -50.0,
+      "type": "debit",
+      "balance_after": 89876.5
+    },
+    {
+      "transaction_id": "txn_doc_20251129_175326_41",
+      "date": "2025-05-01",
+      "description": "IBRAHIM ALI|TRF|2MPT8oyo8|1917986487433437184_debit",
+      "amount": -30610.0,
+      "type": "debit",
+      "balance_after": 59266.5
+    },
+    {
+      "transaction_id": "txn_doc_20251129_175326_42",
+      "date": "2025-05-09",
+      "description": "MOB/UTO/EBUBECHUKWU EM/service charge /30470928674 - FROM NKAMUKE IFEANYI",
+      "amount": 30000.0,
+      "type": "credit",
+      "balance_after": 89266.5
+    },
+    {
+      "transaction_id": "txn_doc_20251129_175326_43",
+      "date": "2025-05-09",
+      "description": "Electronic Money Transfer Levy",
+      "amount": -50.0,
+      "type": "debit",
+      "balance_after": 89216.5
+    },
+    {
+      "transaction_id": "txn_doc_20251129_175326_44",
+      "date": "2025-05-26",
+      "description": "EMMANUEL NWALI|TRF|2MPT8oyo8|1927048675757023232",
+      "amount": -20010.0,
+      "type": "debit",
+      "balance_after": 69206.5
+    }
+  ],
+  "metadata": {
+    "extractor": "docling",
+    "refiner": "gemini-2.0-flash",
+    "processing_chunks": 4,
+    "ingestion_timestamp": "2025-11-29T17:53:26.942563"
+  }
+}

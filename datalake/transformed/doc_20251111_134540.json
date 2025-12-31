@@ -1,0 +1,3932 @@
+{
+  "document_id": "doc_20251111_134540",
+  "document_type": "bank_statement",
+  "source_system": "docetl",
+  "ingestion_timestamp": "2025-11-11T13:45:40.080751",
+  "account": {
+    "account_number": "8951972622",
+    "account_holder": "Kingsley Ibe",
+    "bank_name": "FairMoney MFB"
+  },
+  "statement_period": {
+    "start_date": "2024-11-01",
+    "end_date": "2025-04-30"
+  },
+  "balances": {
+    "opening_balance": 19426.12,
+    "closing_balance": 14959.12,
+    "currency": "NGN"
+  },
+  "transactions": [
+    {
+      "transaction_id": "txn_doc_20251111_134540_0",
+      "date": "2024-11-02",
+      "description": "Interbank Transfer from CREDITCHEK TECHNOLOGIES NIGERIA LIMITED 1030522484",
+      "amount": 500000.0,
+      "type": "credit",
+      "balance_after": 519426.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_1",
+      "date": "2024-11-02",
+      "description": "Fees/Stamp Duty",
+      "amount": -50.0,
+      "type": "debit",
+      "balance_after": 519376.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_2",
+      "date": "2024-11-02",
+      "description": "Fee for Outgoing Transfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 519371.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_3",
+      "date": "2024-11-02",
+      "description": "Refund for Outgoing Transfer Fee",
+      "amount": 5.0,
+      "type": "credit",
+      "balance_after": 519376.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_4",
+      "date": "2024-11-02",
+      "description": "Fee for Outgoing Transfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 519371.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_5",
+      "date": "2024-11-02",
+      "description": "Interbank Transfer to FRANKLYN BASSEY IMOH 8168600528 OPAY 100004",
+      "amount": -10300.0,
+      "type": "debit",
+      "balance_after": 509071.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_6",
+      "date": "2024-11-02",
+      "description": "Fee for Outgoing Transfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 509066.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_7",
+      "date": "2024-11-02",
+      "description": "Interbank Transfer to UNUKPO PATIENCE 3077851342 FIRST BANK OF NIGERIA 000016",
+      "amount": -30000.0,
+      "type": "debit",
+      "balance_after": 479066.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_8",
+      "date": "2024-11-02",
+      "description": "Fee for Outgoing Transfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 479061.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_9",
+      "date": "2024-11-02",
+      "description": "Interbank Transfer to ATANDA OLUWASEYI SUNDAY 3106407540 FIRST BANK OF NIGERIA 000016",
+      "amount": -35000.0,
+      "type": "debit",
+      "balance_after": 444061.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_10",
+      "date": "2024-11-02",
+      "description": "Fee for Outgoing Transfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 444056.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_11",
+      "date": "2024-11-02",
+      "description": "Interbank Transfer to ATANDA OLUWASEYI SUNDAY 3106407540 FIRST BANK OF NIGERIA 000016",
+      "amount": -15000.0,
+      "type": "debit",
+      "balance_after": 429056.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_12",
+      "date": "2024-11-02",
+      "description": "Outgoing FairMoney Transfer Between Own Accounts Kingsley Ibe",
+      "amount": -250000.0,
+      "type": "debit",
+      "balance_after": 179056.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_13",
+      "date": "2024-11-02",
+      "description": "Fee for Outgoing Transfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 179051.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_14",
+      "date": "2024-11-02",
+      "description": "Interbank Transfer to IBE KINGSLEY ONYEDINMA 0123395192 GTBank Plc 000013",
+      "amount": -50000.0,
+      "type": "debit",
+      "balance_after": 129051.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_15",
+      "date": "2024-11-02",
+      "description": "Fee for Outgoing Transfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 129046.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_16",
+      "date": "2024-11-02",
+      "description": "Interbank Transfer to IYANDA MUTIATU TITILOPE 0218379180 GTBank Plc 000013",
+      "amount": -5000.0,
+      "type": "debit",
+      "balance_after": 124046.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_17",
+      "date": "2024-11-02",
+      "description": "Fee for Outgoing Transfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 124041.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_18",
+      "date": "2024-11-02",
+      "description": "Interbank Transfer to STEPHEN AZUBUIKE RAYMOND 4296717018 FCMB 000003",
+      "amount": -10000.0,
+      "type": "debit",
+      "balance_after": 114041.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_19",
+      "date": "2024-11-02",
+      "description": "Fee for Outgoing Transfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 114036.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_20",
+      "date": "2024-11-02",
+      "description": "Interbank Transfer to POS Transfer- CHUKWUNONSO CHRISTOPHER OKEKE 5756829218 MONIEPOINT MICROFINANCE BANK 090405",
+      "amount": -5000.0,
+      "type": "debit",
+      "balance_after": 109036.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_21",
+      "date": "2024-11-04",
+      "description": "Fee for Outgoing Transfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 109031.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_22",
+      "date": "2024-11-04",
+      "description": "Interbank Transfer to\nABU CLETUS\nMUHAMMED\n3026366505 FIRST\nBANK OF NIGERIA\n000016",
+      "amount": -55000.0,
+      "type": "debit",
+      "balance_after": 54031.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_23",
+      "date": "2024-11-04",
+      "description": "Fee for Outgoing\nTransfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 54026.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_24",
+      "date": "2024-11-04",
+      "description": "Interbank Transfer to\nAbifat Global Concept\n8063267244 OPAY\n100004",
+      "amount": -5200.0,
+      "type": "debit",
+      "balance_after": 48826.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_25",
+      "date": "2024-11-04",
+      "description": "Fee for Outgoing\nTransfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 48821.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_26",
+      "date": "2024-11-04",
+      "description": "Interbank Transfer to\nPAUL UZOCHUKWU\nOKEKE 8107444448\nPALMPAY 100033",
+      "amount": -3000.0,
+      "type": "debit",
+      "balance_after": 45821.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_27",
+      "date": "2024-11-05",
+      "description": "Fee for Outgoing\nTransfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 45816.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_28",
+      "date": "2024-11-05",
+      "description": "Interbank Transfer to\nPOS\nTransfer-UCHECHI\nMARYANN NDUBUISI\n5672279184\nMONIEPOINT\nMICROFINANCE\nBANK 090405",
+      "amount": -1900.0,
+      "type": "debit",
+      "balance_after": 43916.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_29",
+      "date": "2024-11-05",
+      "description": "Fee for Outgoing\nTransfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 43911.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_30",
+      "date": "2024-11-05",
+      "description": "Interbank Transfer to\nDANIEL PRINCE\nGODWIN 7019984067\nPALMPAY 100033",
+      "amount": -5000.0,
+      "type": "debit",
+      "balance_after": 38911.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_31",
+      "date": "2024-11-06",
+      "description": "Incoming FairMoney\nTransfer Between\nOwn Accounts\nKingsley Ibe",
+      "amount": 50000.0,
+      "type": "credit",
+      "balance_after": 88911.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_32",
+      "date": "2024-11-06",
+      "description": "Fee for Outgoing\nTransfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 88906.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_33",
+      "date": "2024-11-06",
+      "description": "Interbank Transfer to\nIBE KINGSLEY\nONYEDINMA\n0123395192 GTBank\nPlc 000013",
+      "amount": -50000.0,
+      "type": "debit",
+      "balance_after": 38906.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_34",
+      "date": "2024-11-06",
+      "description": "Fee for Outgoing\nTransfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 38901.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_35",
+      "date": "2024-11-06",
+      "description": "Refund for Outgoing\nTransfer Fee",
+      "amount": 5.0,
+      "type": "credit",
+      "balance_after": 38906.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_36",
+      "date": "2024-11-06",
+      "description": "Fee for Outgoing\nTransfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 38901.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_37",
+      "date": "2024-11-06",
+      "description": "Refund for Outgoing\nTransfer Fee",
+      "amount": 5.0,
+      "type": "credit",
+      "balance_after": 38906.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_38",
+      "date": "2024-11-07",
+      "description": "Fee for Outgoing\nTransfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 38901.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_39",
+      "date": "2024-11-07",
+      "description": "Interbank Transfer to\nIBE KINGSLEY\nONYEDINMA\n0123395192 GTBank\nPlc 000013",
+      "amount": -38000.0,
+      "type": "debit",
+      "balance_after": 901.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_40",
+      "date": "2024-11-08",
+      "description": "Incoming FairMoney\nTransfer Between\nOwn Accounts\nKingsley Ibe",
+      "amount": 40000.0,
+      "type": "credit",
+      "balance_after": 40901.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_41",
+      "date": "2024-11-08",
+      "description": "Fee for Outgoing\nTransfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 40896.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_42",
+      "date": "2024-11-08",
+      "description": "Interbank Transfer to\nPATIENCE UNWA\nCLEMENT\n8186201028 OPAY\n100004",
+      "amount": -40000.0,
+      "type": "debit",
+      "balance_after": 896.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_43",
+      "date": "2024-11-08",
+      "description": "Incoming FairMoney\nTransfer Between\nOwn Accounts\nKingsley Ibe",
+      "amount": 20000.0,
+      "type": "credit",
+      "balance_after": 20896.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_44",
+      "date": "2024-11-08",
+      "description": "Fee for Outgoing\nTransfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 20891.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_45",
+      "date": "2024-11-08",
+      "description": "414469728 - Interbank Transfer to OMITOGUN OLATOYE ISKILU 0043792862 ACCESS BANK PLC (DIAMOND) 000005",
+      "amount": -10000.0,
+      "type": "debit",
+      "balance_after": 10891.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_46",
+      "date": "2024-11-08",
+      "description": "414471692 - Fee for Outgoing Transfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 10886.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_47",
+      "date": "2024-11-08",
+      "description": "414471732 + Refund for Outgoing Transfer Fee",
+      "amount": 5.0,
+      "type": "credit",
+      "balance_after": 10891.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_48",
+      "date": "2024-11-10",
+      "description": "415830720 - Fee for Outgoing Transfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 10886.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_49",
+      "date": "2024-11-10",
+      "description": "415830737 - Interbank Transfer to IBE KINGSLEY ONYEDINMA 0123395192 GTBank Plc 000013",
+      "amount": -10000.0,
+      "type": "debit",
+      "balance_after": 886.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_50",
+      "date": "2024-11-10",
+      "description": "415948460 + Incoming FairMoney Transfer Between Own Accounts Kingsley Ibe",
+      "amount": 10000.0,
+      "type": "credit",
+      "balance_after": 10886.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_51",
+      "date": "2024-11-10",
+      "description": "415948727 - Fee for Outgoing Transfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 10881.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_52",
+      "date": "2024-11-10",
+      "description": "415948732 - Interbank Transfer to BUENA SANTE NIGERIA LIMITED - 2 1021387777 VFD MFB 090110",
+      "amount": -1100.0,
+      "type": "debit",
+      "balance_after": 9781.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_53",
+      "date": "2024-11-11",
+      "description": "416564718 - Fee for Outgoing Transfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 9776.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_54",
+      "date": "2024-11-11",
+      "description": "416564749 - Interbank Transfer to KINGSLEY ONYEDINMA IBE 8144062114 OPAY 100004",
+      "amount": -1000.0,
+      "type": "debit",
+      "balance_after": 8776.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_55",
+      "date": "2024-11-11",
+      "description": "416588314 + Incoming FairMoney Transfer Between Own Accounts Kingsley Ibe",
+      "amount": 20000.0,
+      "type": "credit",
+      "balance_after": 28776.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_56",
+      "date": "2024-11-11",
+      "description": "416588954 - Fee for Outgoing Transfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 28771.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_57",
+      "date": "2024-11-11",
+      "description": "416588969 - Interbank Transfer to ISAAC YAHI NKEKI 9018666533 OPAY 100004",
+      "amount": -18650.0,
+      "type": "debit",
+      "balance_after": 10121.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_58",
+      "date": "2024-11-13",
+      "description": "418085372 + Incoming FairMoney Transfer Between Own Accounts Kingsley Ibe",
+      "amount": 13300.0,
+      "type": "credit",
+      "balance_after": 23421.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_59",
+      "date": "2024-11-13",
+      "description": "418085736 - Fee for Outgoing Transfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 23416.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_60",
+      "date": "2024-11-13",
+      "description": "418085746 - Interbank Transfer to Compra Enterprise - Compramart Supermarket 8230218292 MONIEPOINT MICROFINANCE BANK 090405",
+      "amount": -13300.0,
+      "type": "debit",
+      "balance_after": 10116.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_61",
+      "date": "2024-11-13",
+      "description": "418098591 + Interbank Transfer from olatoye iskilu omitogun 8027700084",
+      "amount": 10000.0,
+      "type": "credit",
+      "balance_after": 20116.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_62",
+      "date": "2024-11-13",
+      "description": "418098846 - Fees/Stamp Duty",
+      "amount": -50.0,
+      "type": "debit",
+      "balance_after": 20066.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_63",
+      "date": "2024-11-13",
+      "description": "418177387 + Interbank Transfer from IBE KINGSLEY ONYEDINMA 0123395192",
+      "amount": 1000000.0,
+      "type": "credit",
+      "balance_after": 1020066.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_64",
+      "date": "2024-11-13",
+      "description": "418177510 - Fees/Stamp Duty",
+      "amount": -50.0,
+      "type": "debit",
+      "balance_after": 1020016.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_65",
+      "date": "2024-11-13",
+      "description": "418178946 - Fee for Outgoing Transfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 1020011.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_66",
+      "date": "2024-11-13",
+      "description": "418178966 - Interbank Transfer to CREDITCHEK TECHNOLOGIES NIGERIA LIMITED 1030522484 VFD MFB 090110",
+      "amount": -545700.0,
+      "type": "debit",
+      "balance_after": 474311.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_67",
+      "date": "2024-11-13",
+      "description": "418208198 + Interbank Transfer from IBE KINGSLEY ONYEDINMA 0123395192",
+      "amount": 800000.0,
+      "type": "credit",
+      "balance_after": 1274311.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_68",
+      "date": "2024-11-13",
+      "description": "418208391 - Fees/Stamp Duty",
+      "amount": -50.0,
+      "type": "debit",
+      "balance_after": 1274261.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_69",
+      "date": "2024-11-13",
+      "description": "418235211 - Fee for Outgoing Transfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 1274256.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_70",
+      "date": "2024-11-13",
+      "description": "418235223 - Interbank Transfer to AYOMIDE STEPHEN MEREGINI 8143452002 OPAY 100004",
+      "amount": -20000.0,
+      "type": "debit",
+      "balance_after": 1254256.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_71",
+      "date": "2024-11-13",
+      "description": "Fee for Outgoing Transfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 1254251.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_72",
+      "date": "2024-11-13",
+      "description": "Interbank Transfer to VELENTINE  EDEH 8102463081 OPAY 100004",
+      "amount": -61500.0,
+      "type": "debit",
+      "balance_after": 1192751.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_73",
+      "date": "2024-11-13",
+      "description": "Fee for Outgoing Transfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 1192746.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_74",
+      "date": "2024-11-13",
+      "description": "Interbank Transfer to Compra Enterprise - Compramart Supermarket 8230218292 MONIEPOINT MICROFINANCE BANK 090405",
+      "amount": -240000.0,
+      "type": "debit",
+      "balance_after": 952746.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_75",
+      "date": "2024-11-14",
+      "description": "Fee for Outgoing Transfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 952741.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_76",
+      "date": "2024-11-14",
+      "description": "Interbank Transfer to MICHAEL CHUKWUEMEKA ANIACHIME 2089332313 UNITED BANK FOR AFRICA 000004",
+      "amount": -725000.0,
+      "type": "debit",
+      "balance_after": 227741.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_77",
+      "date": "2024-11-14",
+      "description": "Fee for Outgoing Transfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 227736.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_78",
+      "date": "2024-11-14",
+      "description": "Refund for Outgoing Transfer Fee",
+      "amount": 5.0,
+      "type": "credit",
+      "balance_after": 227741.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_79",
+      "date": "2024-11-14",
+      "description": "Fee for Outgoing Transfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 227736.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_80",
+      "date": "2024-11-14",
+      "description": "Interbank Transfer to THANK-GOD MATTHEW ECHENG 6102043822 OPAY 100004",
+      "amount": -1000.0,
+      "type": "debit",
+      "balance_after": 226736.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_81",
+      "date": "2024-11-14",
+      "description": "Fee for Outgoing Transfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 226731.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_82",
+      "date": "2024-11-14",
+      "description": "Interbank Transfer to SAMUEL CHINEDU OKOLI 7060877494 OPAY 100004",
+      "amount": -9000.0,
+      "type": "debit",
+      "balance_after": 217731.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_83",
+      "date": "2024-11-14",
+      "description": "Fee for Outgoing Transfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 217726.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_84",
+      "date": "2024-11-14",
+      "description": "Interbank Transfer to KINGSLEY ONYEDINMA IBE 8144062114 OPAY 100004",
+      "amount": -70000.0,
+      "type": "debit",
+      "balance_after": 147726.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_85",
+      "date": "2024-11-15",
+      "description": "Fee for Outgoing Transfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 147721.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_86",
+      "date": "2024-11-15",
+      "description": "Interbank Transfer to PATIENCE UNWA CLEMENT 8186201028 OPAY 100004",
+      "amount": -40500.0,
+      "type": "debit",
+      "balance_after": 107221.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_87",
+      "date": "2024-11-15",
+      "description": "Fee for Outgoing Transfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 107216.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_88",
+      "date": "2024-11-15",
+      "description": "Interbank Transfer to POS Transfer- CHUKWUNONSO CHRISTOPHER OKEKE 5756829218 MONIEPOINT MICROFINANCE BANK 090405",
+      "amount": -5000.0,
+      "type": "debit",
+      "balance_after": 102216.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_89",
+      "date": "2024-11-15",
+      "description": "Incoming FairMoney Transfer Between Own Accounts Kingsley Ibe",
+      "amount": 121500.0,
+      "type": "credit",
+      "balance_after": 223716.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_90",
+      "date": "2024-11-15",
+      "description": "Interbank Transfer from KINGSLEY ONYEDINMA IBE 8144062114",
+      "amount": 10000.0,
+      "type": "credit",
+      "balance_after": 233716.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_91",
+      "date": "2024-11-15",
+      "description": "Fees/Stamp Duty",
+      "amount": -50.0,
+      "type": "debit",
+      "balance_after": 233666.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_92",
+      "date": "2024-11-15",
+      "description": "Loan repayment",
+      "amount": -224556.0,
+      "type": "debit",
+      "balance_after": 9110.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_93",
+      "date": "2024-11-19",
+      "description": "Fee for Outgoing Transfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 9105.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_94",
+      "date": "2024-11-19",
+      "description": "Interbank Transfer to\nPAUL UZOCHUKWU\nOKEKE 8107444448\nPALMPAY 100033",
+      "amount": -4000.0,
+      "type": "debit",
+      "balance_after": 5105.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_95",
+      "date": "2024-11-22",
+      "description": "Fee for Outgoing Transfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 5100.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_96",
+      "date": "2024-11-22",
+      "description": "Interbank Transfer to\nOZZYY\nSUPERSTORES -\nOZZYY SUPER\nSTORES 8236915177\nMONIEPOINT\nMICROFINANCE\nBANK 090405",
+      "amount": -3800.0,
+      "type": "debit",
+      "balance_after": 1300.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_97",
+      "date": "2024-11-23",
+      "description": "Interbank Transfer\nfrom ATTAH,\nKENECHI ERIC\n2062254719",
+      "amount": 30000.0,
+      "type": "credit",
+      "balance_after": 31300.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_98",
+      "date": "2024-11-23",
+      "description": "Fees/Stamp Duty",
+      "amount": -50.0,
+      "type": "debit",
+      "balance_after": 31250.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_99",
+      "date": "2024-11-24",
+      "description": "Fee for Outgoing Transfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 31245.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_100",
+      "date": "2024-11-24",
+      "description": "Interbank Transfer to\nHELEN  NNENNA\nOGBONNA\n2057087182 UNITED\nBANK FOR AFRICA\n000004",
+      "amount": -5200.0,
+      "type": "debit",
+      "balance_after": 26045.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_101",
+      "date": "2024-11-24",
+      "description": "Fee for Outgoing Transfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 26040.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_102",
+      "date": "2024-11-24",
+      "description": "Interbank Transfer to\nHELEN  NNENNA\nOGBONNA\n2057087182 UNITED\nBANK FOR AFRICA\n000004",
+      "amount": -8000.0,
+      "type": "debit",
+      "balance_after": 18040.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_103",
+      "date": "2024-11-25",
+      "description": "Card Topup",
+      "amount": 200000.0,
+      "type": "credit",
+      "balance_after": 218040.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_104",
+      "date": "2024-11-25",
+      "description": "Outgoing FairMoney\nTransfer Between\nOwn Accounts\nKingsley Ibe",
+      "amount": -200000.0,
+      "type": "debit",
+      "balance_after": 18040.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_105",
+      "date": "2024-11-26",
+      "description": "Card Topup",
+      "amount": 200000.0,
+      "type": "credit",
+      "balance_after": 218040.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_106",
+      "date": "2024-11-26",
+      "description": "Outgoing FairMoney\nTransfer Between\nOwn Accounts\nKingsley Ibe",
+      "amount": -200000.0,
+      "type": "debit",
+      "balance_after": 18040.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_107",
+      "date": "2024-11-27",
+      "description": "Incoming FairMoney\nTransfer Between\nOwn Accounts\nKingsley Ibe",
+      "amount": 118800.0,
+      "type": "credit",
+      "balance_after": 136840.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_108",
+      "date": "2024-11-27",
+      "description": "Fee for Outgoing Transfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 136835.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_109",
+      "date": "2024-11-27",
+      "description": "Interbank Transfer to\nHELEN  NNENNA\nOGBONNA\n2057087182 UNITED\nBANK FOR AFRICA\n000004",
+      "amount": -118800.0,
+      "type": "debit",
+      "balance_after": 18035.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_110",
+      "date": "2024-11-27",
+      "description": "Fee for Outgoing Transfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 18030.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_111",
+      "date": "2024-11-27",
+      "description": "Interbank Transfer to\nPOS\nTransfer-UCHECHI\nMARYANN NDUBUISI\n5672279184\nMONIEPOINT\nMICROFINANCE\nBANK 090405",
+      "amount": -2100.0,
+      "type": "debit",
+      "balance_after": 15930.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_112",
+      "date": "2024-11-27",
+      "description": "Fee for Outgoing Transfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 15925.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_113",
+      "date": "2024-11-27",
+      "description": "Interbank Transfer to\nPATIENCE OMOLARA\nAIGBOBO\n0717167805 Access\nBank 000014",
+      "amount": -14500.0,
+      "type": "debit",
+      "balance_after": 1425.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_114",
+      "date": "2024-11-27",
+      "description": "Fee for Outgoing Transfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 1420.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_115",
+      "date": "2024-11-27",
+      "description": "Interbank Transfer to\nPOS\nTransfer-CHUKWUN\nONSO CHRISTOPHER\nOKEKE 5755054471\nMONIEPOINT\nMICROFINANCE\nBANK 090405",
+      "amount": -1300.0,
+      "type": "debit",
+      "balance_after": 120.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_116",
+      "date": "2024-11-28",
+      "description": "Incoming FairMoney Transfer Between Own Accounts",
+      "amount": 5000.0,
+      "type": "credit",
+      "balance_after": 5120.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_117",
+      "date": "2024-11-28",
+      "description": "Bill Payment",
+      "amount": -1940.0,
+      "type": "debit",
+      "balance_after": 3180.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_118",
+      "date": "2024-11-29",
+      "description": "Incoming FairMoney Transfer Between Own Accounts",
+      "amount": 100000.0,
+      "type": "credit",
+      "balance_after": 103180.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_119",
+      "date": "2024-11-29",
+      "description": "Fee for Outgoing Transfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 103175.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_120",
+      "date": "2024-11-29",
+      "description": "Interbank Transfer to HELEN  NNENNA OGBONNA",
+      "amount": -100000.0,
+      "type": "debit",
+      "balance_after": 3175.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_121",
+      "date": "2024-11-29",
+      "description": "Interbank Transfer from NESSIE BOKOWE OFOR",
+      "amount": 15000.0,
+      "type": "credit",
+      "balance_after": 18175.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_122",
+      "date": "2024-11-29",
+      "description": "Fees/Stamp Duty",
+      "amount": -50.0,
+      "type": "debit",
+      "balance_after": 18125.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_123",
+      "date": "2024-11-30",
+      "description": "Interbank Transfer from SAMUEL OLADELE OLADIPUPO",
+      "amount": 25000.0,
+      "type": "credit",
+      "balance_after": 43125.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_124",
+      "date": "2024-11-30",
+      "description": "Fees/Stamp Duty",
+      "amount": -50.0,
+      "type": "debit",
+      "balance_after": 43075.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_125",
+      "date": "2024-12-01",
+      "description": "Fee for Outgoing Transfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 43070.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_126",
+      "date": "2024-12-01",
+      "description": "Interbank Transfer to KINGSLEY ONYEDINMA IBE",
+      "amount": -30000.0,
+      "type": "debit",
+      "balance_after": 13070.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_127",
+      "date": "2024-12-01",
+      "description": "Bill Payment",
+      "amount": -2910.0,
+      "type": "debit",
+      "balance_after": 10160.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_128",
+      "date": "2024-12-05",
+      "description": "Fee for Outgoing Transfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 10155.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_129",
+      "date": "2024-12-05",
+      "description": "Refund for Outgoing Transfer Fee",
+      "amount": 5.0,
+      "type": "credit",
+      "balance_after": 10160.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_130",
+      "date": "2024-12-06",
+      "description": "Incoming FairMoney Transfer Between Own Accounts",
+      "amount": 30500.0,
+      "type": "credit",
+      "balance_after": 40660.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_131",
+      "date": "2024-12-06",
+      "description": "Fee for Outgoing Transfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 40655.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_132",
+      "date": "2024-12-06",
+      "description": "Interbank Transfer to HELEN  NNENNA OGBONNA",
+      "amount": -30500.0,
+      "type": "debit",
+      "balance_after": 10155.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_133",
+      "date": "2024-12-07",
+      "description": "Fee for Outgoing Transfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 10150.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_134",
+      "date": "2024-12-07",
+      "description": "Interbank Transfer to KINGSLEY ONYEDINMA IBE",
+      "amount": -10000.0,
+      "type": "debit",
+      "balance_after": 150.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_135",
+      "date": "2024-12-07",
+      "description": "Incoming FairMoney Transfer Between Own Accounts",
+      "amount": 20000.0,
+      "type": "credit",
+      "balance_after": 20150.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_136",
+      "date": "2024-12-07",
+      "description": "Fee for Outgoing Transfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 20145.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_137",
+      "date": "2024-12-07",
+      "description": "Interbank Transfer to KINGSLEY ONYEDINMA IBE",
+      "amount": -20000.0,
+      "type": "debit",
+      "balance_after": 145.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_138",
+      "date": "2024-12-08",
+      "description": "Incoming FairMoney Transfer Between Own Accounts",
+      "amount": 15000.0,
+      "type": "credit",
+      "balance_after": 15145.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_139",
+      "date": "2024-12-08",
+      "description": "Fee for Outgoing Transfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 15140.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_140",
+      "date": "2024-12-08",
+      "description": "Interbank Transfer to ALBERT HASSAN AKPAN",
+      "amount": -8000.0,
+      "type": "debit",
+      "balance_after": 7140.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_141",
+      "date": "2024-12-08",
+      "description": "Fee for Outgoing Transfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 7135.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_142",
+      "date": "2024-12-08",
+      "description": "Interbank Transfer to\nHELEN  NNENNA\nOGBONNA\n2057087182 UNITED\nBANK FOR AFRICA\n000004",
+      "amount": -2500.0,
+      "type": "debit",
+      "balance_after": 4635.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_143",
+      "date": "2024-12-08",
+      "description": "Incoming FairMoney\nTransfer Between\nOwn Accounts\nKingsley Ibe",
+      "amount": 20000.0,
+      "type": "credit",
+      "balance_after": 24635.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_144",
+      "date": "2024-12-08",
+      "description": "Fee for Outgoing\nTransfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 24630.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_145",
+      "date": "2024-12-08",
+      "description": "Interbank Transfer to\nCHIPPER CASH / IBE\nKINGSLEY\n6055276580 9\npayment service Bank\n120001",
+      "amount": -20000.0,
+      "type": "debit",
+      "balance_after": 4630.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_146",
+      "date": "2024-12-09",
+      "description": "Incoming FairMoney\nTransfer Between\nOwn Accounts\nKingsley Ibe",
+      "amount": 13000.0,
+      "type": "credit",
+      "balance_after": 17630.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_147",
+      "date": "2024-12-09",
+      "description": "Fee for Outgoing\nTransfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 17625.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_148",
+      "date": "2024-12-09",
+      "description": "Refund for Outgoing\nTransfer Fee",
+      "amount": 5.0,
+      "type": "credit",
+      "balance_after": 17630.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_149",
+      "date": "2024-12-09",
+      "description": "Fee for Outgoing\nTransfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 17625.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_150",
+      "date": "2024-12-09",
+      "description": "Refund for Outgoing\nTransfer Fee",
+      "amount": 5.0,
+      "type": "credit",
+      "balance_after": 17630.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_151",
+      "date": "2024-12-09",
+      "description": "Fee for Outgoing\nTransfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 17625.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_152",
+      "date": "2024-12-09",
+      "description": "Refund for Outgoing\nTransfer Fee",
+      "amount": 5.0,
+      "type": "credit",
+      "balance_after": 17630.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_153",
+      "date": "2024-12-09",
+      "description": "Fee for Outgoing\nTransfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 17625.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_154",
+      "date": "2024-12-09",
+      "description": "Interbank Transfer to\nPAUL UZOCHUKWU\nOKEKE 8107444448\nOPAY 100004",
+      "amount": -13000.0,
+      "type": "debit",
+      "balance_after": 4625.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_155",
+      "date": "2024-12-11",
+      "description": "Incoming FairMoney\nTransfer Between\nOwn Accounts\nKingsley Ibe",
+      "amount": 10000.0,
+      "type": "credit",
+      "balance_after": 14625.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_156",
+      "date": "2024-12-11",
+      "description": "Fee for Outgoing\nTransfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 14620.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_157",
+      "date": "2024-12-11",
+      "description": "Interbank Transfer to\ngodwin exco umunze\n8022235435 OPAY\n100004",
+      "amount": -9000.0,
+      "type": "debit",
+      "balance_after": 5620.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_158",
+      "date": "2024-12-11",
+      "description": "Incoming FairMoney\nTransfer Between\nOwn Accounts\nKingsley Ibe",
+      "amount": 35000.0,
+      "type": "credit",
+      "balance_after": 40620.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_159",
+      "date": "2024-12-11",
+      "description": "Fee for Outgoing\nTransfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 40615.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_160",
+      "date": "2024-12-11",
+      "description": "Interbank Transfer to\nNAD-NOVOI AUTO\nDETAILING FIRM -\nNovoi Auto Detailing\n8156663038\nMONIEPOINT\nMICROFINANCE\nBANK 090405",
+      "amount": -35000.0,
+      "type": "debit",
+      "balance_after": 5615.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_161",
+      "date": "2024-12-12",
+      "description": "Incoming FairMoney\nTransfer Between\nOwn Accounts\nKingsley Ibe",
+      "amount": 6000.0,
+      "type": "credit",
+      "balance_after": 11615.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_162",
+      "date": "2024-12-12",
+      "description": "Fee for Outgoing\nTransfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 11610.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_163",
+      "date": "2024-12-12",
+      "description": "Interbank Transfer to\nESTHER HAPPINESS\nGODWIN 8104672156\nOPAY 100004",
+      "amount": -6000.0,
+      "type": "debit",
+      "balance_after": 5610.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_164",
+      "date": "2024-12-12",
+      "description": "Incoming FairMoney Transfer Between Own Accounts Kingsley Ibe",
+      "amount": 7000.0,
+      "type": "credit",
+      "balance_after": 12610.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_165",
+      "date": "2024-12-12",
+      "description": "Fee for Outgoing Transfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 12605.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_166",
+      "date": "2024-12-12",
+      "description": "Interbank Transfer to ALBERT HASSAN AKPAN 2322500707 UNITED BANK FOR AFRICA 000004",
+      "amount": -7000.0,
+      "type": "debit",
+      "balance_after": 5605.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_167",
+      "date": "2024-12-12",
+      "description": "Interbank Transfer from IBE KINGSLEY ONYEDINMA 0123395192",
+      "amount": 50000.0,
+      "type": "credit",
+      "balance_after": 55605.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_168",
+      "date": "2024-12-12",
+      "description": "Fees/Stamp Duty",
+      "amount": -50.0,
+      "type": "debit",
+      "balance_after": 55555.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_169",
+      "date": "2024-12-12",
+      "description": "Fee for Outgoing Transfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 55550.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_170",
+      "date": "2024-12-12",
+      "description": "Interbank Transfer to HELEN NNENNA OGBONNA 8101862789 OPAY 100004",
+      "amount": -40000.0,
+      "type": "debit",
+      "balance_after": 15550.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_171",
+      "date": "2024-12-12",
+      "description": "Fee for Outgoing Transfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 15545.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_172",
+      "date": "2024-12-12",
+      "description": "Interbank Transfer to OPEYEMI JAMES OMOFOYE 7036715331 OPAY 100004",
+      "amount": -3700.0,
+      "type": "debit",
+      "balance_after": 11845.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_173",
+      "date": "2024-12-13",
+      "description": "Fee for Outgoing Transfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 11840.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_174",
+      "date": "2024-12-13",
+      "description": "Interbank Transfer to godwin exco umunze 8022235435 OPAY 100004",
+      "amount": -5000.0,
+      "type": "debit",
+      "balance_after": 6840.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_175",
+      "date": "2024-12-14",
+      "description": "Interbank Transfer from IBE KINGSLEY ONYEDINMA 0123395192",
+      "amount": 30000.0,
+      "type": "credit",
+      "balance_after": 36840.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_176",
+      "date": "2024-12-14",
+      "description": "Fees/Stamp Duty",
+      "amount": -50.0,
+      "type": "debit",
+      "balance_after": 36790.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_177",
+      "date": "2024-12-14",
+      "description": "Fee for Outgoing Transfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 36785.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_178",
+      "date": "2024-12-14",
+      "description": "Interbank Transfer to CHIAMAKA JOY OKPEKE 0789739634 Access Bank 000014",
+      "amount": -20000.0,
+      "type": "debit",
+      "balance_after": 16785.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_179",
+      "date": "2024-12-15",
+      "description": "Fee for Outgoing Transfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 16780.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_180",
+      "date": "2024-12-15",
+      "description": "Interbank Transfer to HELEN NNENNA OGBONNA 8101862789 OPAY 100004",
+      "amount": -7000.0,
+      "type": "debit",
+      "balance_after": 9780.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_181",
+      "date": "2024-12-17",
+      "description": "Fee for Outgoing Transfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 9775.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_182",
+      "date": "2024-12-17",
+      "description": "Interbank Transfer to KINGSLEY ONYEDINMA IBE 8144062114 OPAY 100004",
+      "amount": -6000.0,
+      "type": "debit",
+      "balance_after": 3775.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_183",
+      "date": "2024-12-18",
+      "description": "Incoming FairMoney Transfer Between Own Accounts Kingsley Ibe",
+      "amount": 20000.0,
+      "type": "credit",
+      "balance_after": 23775.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_184",
+      "date": "2024-12-18",
+      "description": "Fee for Outgoing Transfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 23770.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_185",
+      "date": "2024-12-18",
+      "description": "Interbank Transfer to KINGSLEY ONYEDINMA IBE 8144062114 OPAY 100004",
+      "amount": -10000.0,
+      "type": "debit",
+      "balance_after": 13770.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_186",
+      "date": "2024-12-19",
+      "description": "Fee for Outgoing Transfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 13765.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_187",
+      "date": "2024-12-19",
+      "description": "Interbank Transfer to KINGSLEY ONYEDINMA IBE 8144062114 OPAY 100004",
+      "amount": -13000.0,
+      "type": "debit",
+      "balance_after": 765.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_188",
+      "date": "2024-12-21",
+      "description": "Interbank Transfer from IBE KINGSLEY ONYEDINMA 0123395192",
+      "amount": 500000.0,
+      "type": "credit",
+      "balance_after": 500765.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_189",
+      "date": "2024-12-21",
+      "description": "Fees/Stamp Duty",
+      "amount": -50.0,
+      "type": "debit",
+      "balance_after": 500715.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_190",
+      "date": "2024-12-21",
+      "description": "Fee for Outgoing Transfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 500710.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_191",
+      "date": "2024-12-21",
+      "description": "Interbank Transfer to IDRIS OLADAPO A. 0005562374 Access Bank 000014",
+      "amount": -20000.0,
+      "type": "debit",
+      "balance_after": 480710.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_192",
+      "date": "2024-12-21",
+      "description": "Fee for Outgoing Transfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 480705.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_193",
+      "date": "2024-12-21",
+      "description": "Interbank Transfer to godwin exco umunze 8022235435 OPAY 100004",
+      "amount": -2000.0,
+      "type": "debit",
+      "balance_after": 478705.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_194",
+      "date": "2024-12-21",
+      "description": "Fee for Outgoing Transfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 478700.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_195",
+      "date": "2024-12-21",
+      "description": "Interbank Transfer to KINGSLEY ONYEDINMA IBE 8144062114 OPAY 100004",
+      "amount": -120000.0,
+      "type": "debit",
+      "balance_after": 358700.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_196",
+      "date": "2024-12-22",
+      "description": "Fee for Outgoing Transfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 358695.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_197",
+      "date": "2024-12-22",
+      "description": "Interbank Transfer to KINGSLEY ONYEDINMA IBE 8144062114 OPAY 100004",
+      "amount": -100000.0,
+      "type": "debit",
+      "balance_after": 258695.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_198",
+      "date": "2024-12-22",
+      "description": "Interbank Transfer from ERIC KENECHUKWU ATTAH 0026443178",
+      "amount": 25000.0,
+      "type": "credit",
+      "balance_after": 283695.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_199",
+      "date": "2024-12-22",
+      "description": "Fees/Stamp Duty",
+      "amount": -50.0,
+      "type": "debit",
+      "balance_after": 283645.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_200",
+      "date": "2024-12-23",
+      "description": "Fee for Outgoing Transfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 283640.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_201",
+      "date": "2024-12-23",
+      "description": "Interbank Transfer to BLESSING  NGOZI OGBONNA 0013379054 Access Bank 000014",
+      "amount": -50000.0,
+      "type": "debit",
+      "balance_after": 233640.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_202",
+      "date": "2024-12-23",
+      "description": "Fee for Outgoing Transfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 233635.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_203",
+      "date": "2024-12-23",
+      "description": "Interbank Transfer to BAJIE VERA ENEH 2122053051 ECOBANK BANK 000010",
+      "amount": -72000.0,
+      "type": "debit",
+      "balance_after": 161635.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_204",
+      "date": "2024-12-23",
+      "description": "Fee for Outgoing Transfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 161630.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_205",
+      "date": "2024-12-23",
+      "description": "Interbank Transfer to CASPER GADGETS SOLUTION 1305717387 PROVIDUS BANK 000023",
+      "amount": -96000.0,
+      "type": "debit",
+      "balance_after": 65630.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_206",
+      "date": "2024-12-23",
+      "description": "Fee for Outgoing Transfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 65625.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_207",
+      "date": "2024-12-23",
+      "description": "Interbank Transfer to NWANKWO OZIOMA DANIEL 3083633857 FIRST BANK OF NIGERIA 000016",
+      "amount": -35000.0,
+      "type": "debit",
+      "balance_after": 30625.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_208",
+      "date": "2024-12-23",
+      "description": "Interbank Transfer from IBE KINGSLEY ONYEDINMA 0123395192",
+      "amount": 200000.0,
+      "type": "credit",
+      "balance_after": 230625.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_209",
+      "date": "2024-12-23",
+      "description": "Fees/Stamp Duty",
+      "amount": -50.0,
+      "type": "debit",
+      "balance_after": 230575.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_210",
+      "date": "2024-12-23",
+      "description": "Fee for Outgoing Transfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 230570.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_211",
+      "date": "2024-12-23",
+      "description": "Interbank Transfer to LOVETH EYO NSIMA 9076357756 OPAY 100004",
+      "amount": -25000.0,
+      "type": "debit",
+      "balance_after": 205570.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_212",
+      "date": "2024-12-24",
+      "description": "Fee for Outgoing Transfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 205565.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_213",
+      "date": "2024-12-24",
+      "description": "Interbank Transfer to HELEN  NNENNA OGBONNA 2057087182 UNITED BANK FOR AFRICA 000004",
+      "amount": -100000.0,
+      "type": "debit",
+      "balance_after": 105565.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_214",
+      "date": "2024-12-24",
+      "description": "Fee for Outgoing Transfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 105560.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_215",
+      "date": "2024-12-24",
+      "description": "Interbank Transfer to HELEN  NNENNA OGBONNA 2057087182 UNITED BANK FOR AFRICA 000004",
+      "amount": -45000.0,
+      "type": "debit",
+      "balance_after": 60560.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_216",
+      "date": "2024-12-24",
+      "description": "Fee for Outgoing Transfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 60555.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_217",
+      "date": "2024-12-24",
+      "description": "Interbank Transfer to OGBODO IDAH CHRISTIAN 2114055552 UNITED BANK FOR AFRICA 000004",
+      "amount": -6000.0,
+      "type": "debit",
+      "balance_after": 54555.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_218",
+      "date": "2024-12-24",
+      "description": "Fee for Outgoing Transfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 54550.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_219",
+      "date": "2024-12-24",
+      "description": "Interbank Transfer to IBE KINGSLEY ONYEDINMA 0123395192 GTBank Plc 000013",
+      "amount": -20000.0,
+      "type": "debit",
+      "balance_after": 34550.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_220",
+      "date": "2024-12-24",
+      "description": "Fee for Outgoing Transfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 34545.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_221",
+      "date": "2024-12-24",
+      "description": "Interbank Transfer to HELEN  NNENNA OGBONNA 2057087182 UNITED BANK FOR AFRICA 000004",
+      "amount": -20000.0,
+      "type": "debit",
+      "balance_after": 14545.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_222",
+      "date": "2024-12-25",
+      "description": "Interbank Transfer from NESSIE BOKOWE OFOR 1865961365",
+      "amount": 35000.0,
+      "type": "credit",
+      "balance_after": 49545.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_223",
+      "date": "2024-12-25",
+      "description": "Fees/Stamp Duty",
+      "amount": -50.0,
+      "type": "debit",
+      "balance_after": 49495.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_224",
+      "date": "2024-12-26",
+      "description": "Fee for Outgoing Transfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 49490.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_225",
+      "date": "2024-12-26",
+      "description": "Interbank Transfer to godwin exco umunze 8022235435 OPAY 100004",
+      "amount": -10000.0,
+      "type": "debit",
+      "balance_after": 39490.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_226",
+      "date": "2024-12-27",
+      "description": "Interbank Transfer from SAMUEL OLADELE OLADIPUPO 8093118675",
+      "amount": 25000.0,
+      "type": "credit",
+      "balance_after": 64490.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_227",
+      "date": "2024-12-27",
+      "description": "Fees/Stamp Duty",
+      "amount": -50.0,
+      "type": "debit",
+      "balance_after": 64440.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_228",
+      "date": "2024-12-27",
+      "description": "Fee for Outgoing Transfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 64435.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_229",
+      "date": "2024-12-27",
+      "description": "Interbank Transfer to MONDAY SYLVESTER OGBE 2175541111 UNITED BANK FOR AFRICA 000004",
+      "amount": -5000.0,
+      "type": "debit",
+      "balance_after": 59435.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_230",
+      "date": "2024-12-28",
+      "description": "Bill Payment",
+      "amount": -2910.0,
+      "type": "debit",
+      "balance_after": 56525.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_231",
+      "date": "2024-12-28",
+      "description": "Interbank Transfer from IBE KINGSLEY ONYEDINMA 0123395192",
+      "amount": 500000.0,
+      "type": "credit",
+      "balance_after": 556525.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_232",
+      "date": "2024-12-28",
+      "description": "Fees/Stamp Duty",
+      "amount": -50.0,
+      "type": "debit",
+      "balance_after": 556475.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_233",
+      "date": "2024-12-29",
+      "description": "Fee for Outgoing Transfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 556470.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_234",
+      "date": "2024-12-29",
+      "description": "Interbank Transfer to KINGSLEY ONYEDINMA IBE 8144062114 OPAY 100004",
+      "amount": -100000.0,
+      "type": "debit",
+      "balance_after": 456470.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_235",
+      "date": "2024-12-29",
+      "description": "Outgoing FairMoney Transfer Between Own Accounts Kingsley Ibe",
+      "amount": -400000.0,
+      "type": "debit",
+      "balance_after": 56470.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_236",
+      "date": "2024-12-29",
+      "description": "Fee for Outgoing Transfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 56465.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_237",
+      "date": "2024-12-29",
+      "description": "Interbank Transfer to KINGSLEY ONYEDINMA IBE 8144062114 OPAY",
+      "amount": -30000.0,
+      "type": "debit",
+      "balance_after": 26465.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_238",
+      "date": "2024-12-30",
+      "description": "Fee for Outgoing Transfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 26460.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_239",
+      "date": "2024-12-30",
+      "description": "Interbank Transfer to OZZYY OPERATIONS ACCOUNT2 5401603423 PROVIDUS BANK",
+      "amount": -15401.0,
+      "type": "debit",
+      "balance_after": 11059.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_240",
+      "date": "2024-12-30",
+      "description": "Fee for Outgoing Transfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 11054.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_241",
+      "date": "2024-12-30",
+      "description": "Interbank Transfer to ILOANUGO TOCHUKWU HENRY 3065935472 FIRST BANK OF NIGERIA",
+      "amount": -5000.0,
+      "type": "debit",
+      "balance_after": 6054.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_242",
+      "date": "2024-12-31",
+      "description": "Incoming FairMoney Transfer Between Own Accounts",
+      "amount": 50000.0,
+      "type": "credit",
+      "balance_after": 56054.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_243",
+      "date": "2024-12-31",
+      "description": "Fee for Outgoing Transfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 56049.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_244",
+      "date": "2024-12-31",
+      "description": "Interbank Transfer to LOVETH EYO NSIMA 9076357756 OPAY",
+      "amount": -50000.0,
+      "type": "debit",
+      "balance_after": 6049.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_245",
+      "date": "2024-12-31",
+      "description": "Incoming FairMoney Transfer Between Own Accounts",
+      "amount": 200000.0,
+      "type": "credit",
+      "balance_after": 206049.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_246",
+      "date": "2024-12-31",
+      "description": "Fee for Outgoing Transfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 206044.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_247",
+      "date": "2024-12-31",
+      "description": "Interbank Transfer to KINGSLEY ONYEDINMA IBE 8144062114 OPAY",
+      "amount": -200000.0,
+      "type": "debit",
+      "balance_after": 6044.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_248",
+      "date": "2025-01-02",
+      "description": "Incoming FairMoney Transfer Between Own Accounts",
+      "amount": 50000.0,
+      "type": "credit",
+      "balance_after": 56044.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_249",
+      "date": "2025-01-02",
+      "description": "Fee for Outgoing Transfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 56039.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_250",
+      "date": "2025-01-02",
+      "description": "Interbank Transfer to KINGSLEY ONYEDINMA IBE 8144062114 OPAY",
+      "amount": -50000.0,
+      "type": "debit",
+      "balance_after": 6039.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_251",
+      "date": "2025-01-02",
+      "description": "Incoming FairMoney Transfer Between Own Accounts",
+      "amount": 50000.0,
+      "type": "credit",
+      "balance_after": 56039.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_252",
+      "date": "2025-01-02",
+      "description": "Fee for Outgoing Transfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 56034.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_253",
+      "date": "2025-01-02",
+      "description": "Interbank Transfer to KINGSLEY ONYEDINMA IBE 8144062114 OPAY",
+      "amount": -50000.0,
+      "type": "debit",
+      "balance_after": 6034.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_254",
+      "date": "2025-01-03",
+      "description": "Interbank Transfer from IBE KINGSLEY ONYEDINMA 0123395192",
+      "amount": 300000.0,
+      "type": "credit",
+      "balance_after": 306034.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_255",
+      "date": "2025-01-03",
+      "description": "Fees/Stamp Duty",
+      "amount": -50.0,
+      "type": "debit",
+      "balance_after": 305984.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_256",
+      "date": "2025-01-03",
+      "description": "Outgoing FairMoney Transfer Between Own Accounts Kingsley Ibe",
+      "amount": -300000.0,
+      "type": "debit",
+      "balance_after": 5984.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_257",
+      "date": "2025-01-03",
+      "description": "Interbank Transfer from IBE KINGSLEY ONYEDINMA 0123395192",
+      "amount": 100000.0,
+      "type": "credit",
+      "balance_after": 105984.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_258",
+      "date": "2025-01-03",
+      "description": "Fees/Stamp Duty",
+      "amount": -50.0,
+      "type": "debit",
+      "balance_after": 105934.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_259",
+      "date": "2025-01-04",
+      "description": "Incoming FairMoney Transfer Between Own Accounts Kingsley Ibe",
+      "amount": 320000.0,
+      "type": "credit",
+      "balance_after": 425934.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_260",
+      "date": "2025-01-04",
+      "description": "Fee for Outgoing Transfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 425929.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_261",
+      "date": "2025-01-04",
+      "description": "Interbank Transfer to ARCHWOOD SCHOOLS LIMITED 1007377472 KEYSTONE BANK 000002",
+      "amount": -320000.0,
+      "type": "debit",
+      "balance_after": 105929.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_262",
+      "date": "2025-01-04",
+      "description": "Fee for Outgoing Transfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 105924.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_263",
+      "date": "2025-01-04",
+      "description": "Interbank Transfer to DAVID NWABUEZE OGBONNA 8036844193 OPAY 100004",
+      "amount": -52000.0,
+      "type": "debit",
+      "balance_after": 53924.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_264",
+      "date": "2025-01-04",
+      "description": "Fee for Outgoing Transfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 53919.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_265",
+      "date": "2025-01-04",
+      "description": "Interbank Transfer to KINGSLEY ONYEDINMA IBE 8144062114 OPAY 100004",
+      "amount": -50000.0,
+      "type": "debit",
+      "balance_after": 3919.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_266",
+      "date": "2025-01-04",
+      "description": "Fee for Card Issuance",
+      "amount": -1000.0,
+      "type": "debit",
+      "balance_after": 2919.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_267",
+      "date": "2025-01-04",
+      "description": "Fee for Card Delivery",
+      "amount": -2000.0,
+      "type": "debit",
+      "balance_after": 919.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_268",
+      "date": "2025-01-04",
+      "description": "Incoming FairMoney Transfer Between Own Accounts Kingsley Ibe",
+      "amount": 31000.0,
+      "type": "credit",
+      "balance_after": 31919.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_269",
+      "date": "2025-01-04",
+      "description": "Fee for Outgoing Transfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 31914.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_270",
+      "date": "2025-01-04",
+      "description": "Interbank Transfer to KINGSLEY ONYEDINMA IBE 8144062114 OPAY 100004",
+      "amount": -31000.0,
+      "type": "debit",
+      "balance_after": 914.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_271",
+      "date": "2025-01-09",
+      "description": "Interbank Transfer from IBE KINGSLEY ONYEDINMA 0123395192",
+      "amount": 100000.0,
+      "type": "credit",
+      "balance_after": 100914.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_272",
+      "date": "2025-01-09",
+      "description": "Fees/Stamp Duty",
+      "amount": -50.0,
+      "type": "debit",
+      "balance_after": 100864.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_273",
+      "date": "2025-01-09",
+      "description": "Fee for Outgoing Transfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 100859.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_274",
+      "date": "2025-01-09",
+      "description": "Interbank Transfer to KINGSLEY ONYEDINMA IBE 8144062114 OPAY 100004",
+      "amount": -100000.0,
+      "type": "debit",
+      "balance_after": 859.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_275",
+      "date": "2025-01-15",
+      "description": "Interbank Transfer from IBE KINGSLEY ONYEDINMA 0123395192",
+      "amount": 100000.0,
+      "type": "credit",
+      "balance_after": 100859.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_276",
+      "date": "2025-01-15",
+      "description": "Fees/Stamp Duty",
+      "amount": -50.0,
+      "type": "debit",
+      "balance_after": 100809.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_277",
+      "date": "2025-01-15",
+      "description": "Fee for Outgoing Transfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 100804.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_278",
+      "date": "2025-01-15",
+      "description": "Interbank Transfer to SOLIU TEMITAYO ADENIJI 8124617259 OPAY 100004",
+      "amount": -20500.0,
+      "type": "debit",
+      "balance_after": 80304.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_279",
+      "date": "2025-01-15",
+      "description": "Fee for Outgoing Transfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 80299.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_280",
+      "date": "2025-01-15",
+      "description": "Interbank Transfer to JONES OLIVIA PRECIOUS 2107079493 UNITED BANK FOR AFRICA 000004",
+      "amount": -6000.0,
+      "type": "debit",
+      "balance_after": 74299.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_281",
+      "date": "2025-01-15",
+      "description": "Fee for Outgoing Transfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 74294.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_282",
+      "date": "2025-01-15",
+      "description": "Interbank Transfer to POS Transfer - CHRISTIAN MOSES 5512230748 MONIEPOINT MICROFINANCE BANK 090405",
+      "amount": -5200.0,
+      "type": "debit",
+      "balance_after": 69094.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_283",
+      "date": "2025-01-16",
+      "description": "Fee for Outgoing Transfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 69089.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_284",
+      "date": "2025-01-16",
+      "description": "Interbank Transfer to ABEL AANU HUNGAVU 9077843879 OPAY 100004",
+      "amount": -15000.0,
+      "type": "debit",
+      "balance_after": 54089.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_285",
+      "date": "2025-01-16",
+      "description": "Fee for Outgoing Transfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 54084.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_286",
+      "date": "2025-01-16",
+      "description": "Interbank Transfer to godwin exco umunze 8022235435 OPAY 100004",
+      "amount": -7500.0,
+      "type": "debit",
+      "balance_after": 46584.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_287",
+      "date": "2025-01-17",
+      "description": "Bill Payment",
+      "amount": -2910.0,
+      "type": "debit",
+      "balance_after": 43674.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_288",
+      "date": "2025-01-18",
+      "description": "Fee for Outgoing Transfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 43669.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_289",
+      "date": "2025-01-18",
+      "description": "Interbank Transfer to SILAS TOCHUKWU MONYE 7017342993 OPAY 100004",
+      "amount": -37000.0,
+      "type": "debit",
+      "balance_after": 6669.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_290",
+      "date": "2025-01-19",
+      "description": "Fee for Outgoing Transfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 6664.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_291",
+      "date": "2025-01-19",
+      "description": "Interbank Transfer to John Micheal Kpokanu 8152418698 OPAY 100004",
+      "amount": -2000.0,
+      "type": "debit",
+      "balance_after": 4664.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_292",
+      "date": "2025-01-19",
+      "description": "Interbank Transfer from IBE KINGSLEY ONYEDINMA 0123395192",
+      "amount": 50000.0,
+      "type": "credit",
+      "balance_after": 54664.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_293",
+      "date": "2025-01-19",
+      "description": "Fees/Stamp Duty",
+      "amount": -50.0,
+      "type": "debit",
+      "balance_after": 54614.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_294",
+      "date": "2025-01-19",
+      "description": "Fee for Outgoing Transfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 54609.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_295",
+      "date": "2025-01-19",
+      "description": "Interbank Transfer to KINGSLEY ONYEDINMA IBE 8144062114 OPAY 100004",
+      "amount": -40000.0,
+      "type": "debit",
+      "balance_after": 14609.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_296",
+      "date": "2025-01-22",
+      "description": "Fee for Outgoing Transfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 14604.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_297",
+      "date": "2025-01-22",
+      "description": "Interbank Transfer to PETER OLUWOLE OGUNDELE 0027946863 STANBICIBTC BANK 000012",
+      "amount": -10000.0,
+      "type": "debit",
+      "balance_after": 4604.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_298",
+      "date": "2025-01-23",
+      "description": "Bill Payment",
+      "amount": -2910.0,
+      "type": "debit",
+      "balance_after": 1694.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_299",
+      "date": "2025-01-23",
+      "description": "Interbank Transfer from ERIC KENECHI ATTAH 2268494348",
+      "amount": 30000.0,
+      "type": "credit",
+      "balance_after": 31694.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_300",
+      "date": "2025-01-23",
+      "description": "Fees/Stamp Duty",
+      "amount": -50.0,
+      "type": "debit",
+      "balance_after": 31644.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_301",
+      "date": "2025-01-25",
+      "description": "Card Topup",
+      "amount": 500000.0,
+      "type": "credit",
+      "balance_after": 531644.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_302",
+      "date": "2025-01-25",
+      "description": "Outgoing FairMoney Transfer Between Own Accounts Kingsley Ibe",
+      "amount": -500000.0,
+      "type": "debit",
+      "balance_after": 31644.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_303",
+      "date": "2025-01-25",
+      "description": "Incoming FairMoney Transfer Between Own Accounts Kingsley Ibe",
+      "amount": 168000.0,
+      "type": "credit",
+      "balance_after": 199644.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_304",
+      "date": "2025-01-25",
+      "description": "Fee for Outgoing Transfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 199639.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_305",
+      "date": "2025-01-25",
+      "description": "Refund for Outgoing Transfer Fee",
+      "amount": 5.0,
+      "type": "credit",
+      "balance_after": 199644.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_306",
+      "date": "2025-01-25",
+      "description": "Fee for Outgoing Transfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 199639.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_307",
+      "date": "2025-01-25",
+      "description": "Refund for Outgoing Transfer Fee",
+      "amount": 5.0,
+      "type": "credit",
+      "balance_after": 199644.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_308",
+      "date": "2025-01-26",
+      "description": "Fee for Outgoing Transfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 199639.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_309",
+      "date": "2025-01-26",
+      "description": "Refund for Outgoing Transfer Fee",
+      "amount": 5.0,
+      "type": "credit",
+      "balance_after": 199644.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_310",
+      "date": "2025-01-29",
+      "description": "Fee for Outgoing Transfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 199639.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_311",
+      "date": "2025-01-29",
+      "description": "Interbank Transfer to\nCLETUS ABUH",
+      "amount": -63500.0,
+      "type": "debit",
+      "balance_after": 136139.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_312",
+      "date": "2025-01-29",
+      "description": "Fee for Outgoing\nTransfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 136134.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_313",
+      "date": "2025-01-29",
+      "description": "Interbank Transfer to\nKINGSLEY\nONYEDINMA IBE",
+      "amount": -50000.0,
+      "type": "debit",
+      "balance_after": 86134.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_314",
+      "date": "2025-01-30",
+      "description": "Fee for Outgoing\nTransfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 86129.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_315",
+      "date": "2025-01-30",
+      "description": "Interbank Transfer to\nKINGSLEY\nONYEDINMA IBE",
+      "amount": -50000.0,
+      "type": "debit",
+      "balance_after": 36129.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_316",
+      "date": "2025-02-01",
+      "description": "Interbank Transfer\nfrom SAMUEL\nOLADELE\nOLADIPUPO",
+      "amount": 30000.0,
+      "type": "credit",
+      "balance_after": 66129.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_317",
+      "date": "2025-02-01",
+      "description": "Fees/Stamp Duty",
+      "amount": -50.0,
+      "type": "debit",
+      "balance_after": 66079.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_318",
+      "date": "2025-02-01",
+      "description": "Fee for Outgoing\nTransfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 66074.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_319",
+      "date": "2025-02-01",
+      "description": "Interbank Transfer to\nKINGSLEY\nONYEDINMA IBE",
+      "amount": -50000.0,
+      "type": "debit",
+      "balance_after": 16074.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_320",
+      "date": "2025-02-01",
+      "description": "Incoming FairMoney\nTransfer Between\nOwn Accounts\nKingsley Ibe",
+      "amount": 30000.0,
+      "type": "credit",
+      "balance_after": 46074.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_321",
+      "date": "2025-02-01",
+      "description": "Fee for Outgoing\nTransfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 46069.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_322",
+      "date": "2025-02-01",
+      "description": "Interbank Transfer to\nKINGSLEY\nONYEDINMA IBE",
+      "amount": -30000.0,
+      "type": "debit",
+      "balance_after": 16069.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_323",
+      "date": "2025-02-01",
+      "description": "Card Topup",
+      "amount": 100000.0,
+      "type": "credit",
+      "balance_after": 116069.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_324",
+      "date": "2025-02-01",
+      "description": "Card Topup",
+      "amount": 50000.0,
+      "type": "credit",
+      "balance_after": 166069.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_325",
+      "date": "2025-02-01",
+      "description": "Fee for Outgoing\nTransfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 166064.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_326",
+      "date": "2025-02-01",
+      "description": "Interbank Transfer to\nJohn Micheal\nKpokanu",
+      "amount": -3000.0,
+      "type": "debit",
+      "balance_after": 163064.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_327",
+      "date": "2025-02-01",
+      "description": "Fee for Outgoing\nTransfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 163059.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_328",
+      "date": "2025-02-01",
+      "description": "Interbank Transfer to\nDAVIDSON AMAECHI\nEMMANUEL",
+      "amount": -115000.0,
+      "type": "debit",
+      "balance_after": 48059.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_329",
+      "date": "2025-02-02",
+      "description": "Fee for Outgoing\nTransfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 48054.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_330",
+      "date": "2025-02-02",
+      "description": "Interbank Transfer to\nJEMIMAH EMELEBO\nAGBE",
+      "amount": -15000.0,
+      "type": "debit",
+      "balance_after": 33054.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_331",
+      "date": "2025-02-02",
+      "description": "Interbank Transfer\nfrom NESSIE\nBOKOWE OFOR",
+      "amount": 30000.0,
+      "type": "credit",
+      "balance_after": 63054.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_332",
+      "date": "2025-02-02",
+      "description": "Fees/Stamp Duty",
+      "amount": -50.0,
+      "type": "debit",
+      "balance_after": 63004.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_333",
+      "date": "2025-02-02",
+      "description": "Fee for Outgoing\nTransfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 62999.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_334",
+      "date": "2025-02-02",
+      "description": "Interbank Transfer to\nKINGSLEY\nONYEDINMA IBE\n8144062114 OPAY\n100004",
+      "amount": -10000.0,
+      "type": "debit",
+      "balance_after": 52999.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_335",
+      "date": "2025-02-03",
+      "description": "Fee for Outgoing\nTransfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 52994.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_336",
+      "date": "2025-02-03",
+      "description": "Interbank Transfer to\nAUSTINE UDO DAN\n0693511434 Access\nBank 000014",
+      "amount": -20000.0,
+      "type": "debit",
+      "balance_after": 32994.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_337",
+      "date": "2025-02-05",
+      "description": "Fee for Outgoing\nTransfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 32989.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_338",
+      "date": "2025-02-05",
+      "description": "Interbank Transfer to\nKINGSLEY\nONYEDINMA IBE\n8144062114 OPAY\n100004",
+      "amount": -20000.0,
+      "type": "debit",
+      "balance_after": 12989.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_339",
+      "date": "2025-02-06",
+      "description": "Incoming FairMoney\nTransfer Between\nOwn Accounts\nKingsley Ibe",
+      "amount": 100000.0,
+      "type": "credit",
+      "balance_after": 112989.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_340",
+      "date": "2025-02-06",
+      "description": "Fee for Outgoing\nTransfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 112984.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_341",
+      "date": "2025-02-06",
+      "description": "Interbank Transfer to\nKINGSLEY\nONYEDINMA IBE\n8144062114 OPAY\n100004",
+      "amount": -50000.0,
+      "type": "debit",
+      "balance_after": 62984.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_342",
+      "date": "2025-02-07",
+      "description": "Fee for Outgoing\nTransfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 62979.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_343",
+      "date": "2025-02-07",
+      "description": "Interbank Transfer to\ngodwin exco umunze\n8022235435 OPAY\n100004",
+      "amount": -6000.0,
+      "type": "debit",
+      "balance_after": 56979.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_344",
+      "date": "2025-02-08",
+      "description": "Incoming FairMoney\nTransfer Between\nOwn Accounts\nKingsley Ibe",
+      "amount": 100000.0,
+      "type": "credit",
+      "balance_after": 156979.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_345",
+      "date": "2025-02-08",
+      "description": "Fee for Outgoing\nTransfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 156974.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_346",
+      "date": "2025-02-08",
+      "description": "Interbank Transfer to\nOLUBOLAKUNMI\nFAVOUR OLAOSUN\n8107800584 OPAY\n100004",
+      "amount": -15500.0,
+      "type": "debit",
+      "balance_after": 141474.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_347",
+      "date": "2025-02-08",
+      "description": "Fee for Outgoing\nTransfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 141469.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_348",
+      "date": "2025-02-08",
+      "description": "Interbank Transfer to\nKINGSLEY\nONYEDINMA IBE\n8144062114 OPAY\n100004",
+      "amount": -100000.0,
+      "type": "debit",
+      "balance_after": 41469.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_349",
+      "date": "2025-02-08",
+      "description": "Fee for Outgoing\nTransfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 41464.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_350",
+      "date": "2025-02-08",
+      "description": "Interbank Transfer to\nCHIPPER CASH / IBE\nKINGSLEY\n6055276580 9\npayment service Bank\n120001",
+      "amount": -20000.0,
+      "type": "debit",
+      "balance_after": 21464.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_351",
+      "date": "2025-02-18",
+      "description": "Bill Payment",
+      "amount": -582.0,
+      "type": "debit",
+      "balance_after": 20882.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_352",
+      "date": "2025-02-18",
+      "description": "Refund for failed bill\npayment",
+      "amount": 582.0,
+      "type": "credit",
+      "balance_after": 21464.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_353",
+      "date": "2025-02-18",
+      "description": "Bill Payment",
+      "amount": -4850.0,
+      "type": "debit",
+      "balance_after": 16614.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_354",
+      "date": "2025-02-20",
+      "description": "Fee for Outgoing\nTransfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 16609.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_355",
+      "date": "2025-02-20",
+      "description": "Interbank Transfer to\nAKINTUNDE\nAYODELE\nAKINGBEHIN\n9036700739 OPAY\n100004",
+      "amount": -9000.0,
+      "type": "debit",
+      "balance_after": 7609.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_356",
+      "date": "2025-02-20",
+      "description": "Incoming FairMoney\nTransfer Between\nOwn Accounts\nKingsley Ibe",
+      "amount": 50000.0,
+      "type": "credit",
+      "balance_after": 57609.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_357",
+      "date": "2025-02-20",
+      "description": "Incoming FairMoney\nTransfer Between\nOwn Accounts\nKingsley Ibe",
+      "amount": 50000.0,
+      "type": "credit",
+      "balance_after": 107609.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_358",
+      "date": "2025-02-20",
+      "description": "Fee for Outgoing\nTransfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 107604.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_359",
+      "date": "2025-02-20",
+      "description": "Interbank Transfer to KINGSLEY ONYEDINMA IBE 8144062114 OPAY 100004",
+      "amount": -100000.0,
+      "type": "debit",
+      "balance_after": 7604.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_360",
+      "date": "2025-02-21",
+      "description": "Card Topup",
+      "amount": 200000.0,
+      "type": "credit",
+      "balance_after": 207604.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_361",
+      "date": "2025-02-21",
+      "description": "Fee for Outgoing Transfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 207599.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_362",
+      "date": "2025-02-21",
+      "description": "Interbank Transfer to KINGSLEY ONYEDINMA IBE 8144062114 OPAY 100004",
+      "amount": -100000.0,
+      "type": "debit",
+      "balance_after": 107599.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_363",
+      "date": "2025-02-21",
+      "description": "Fee for Outgoing Transfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 107594.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_364",
+      "date": "2025-02-21",
+      "description": "Interbank Transfer to DAVID NWABUEZE OGBONNA 8036844193 OPAY 100004",
+      "amount": -30000.0,
+      "type": "debit",
+      "balance_after": 77594.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_365",
+      "date": "2025-02-22",
+      "description": "Fee for Outgoing Transfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 77589.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_366",
+      "date": "2025-02-22",
+      "description": "Interbank Transfer to godwin exco umunze 8022235435 OPAY 100004",
+      "amount": -3000.0,
+      "type": "debit",
+      "balance_after": 74589.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_367",
+      "date": "2025-02-23",
+      "description": "Card Topup",
+      "amount": 150000.0,
+      "type": "credit",
+      "balance_after": 224589.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_368",
+      "date": "2025-02-23",
+      "description": "Fee for Outgoing Transfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 224584.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_369",
+      "date": "2025-02-23",
+      "description": "Interbank Transfer to KINGSLEY ONYEDINMA IBE 8144062114 OPAY 100004",
+      "amount": -200000.0,
+      "type": "debit",
+      "balance_after": 24584.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_370",
+      "date": "2025-02-28",
+      "description": "Interbank Transfer from SAMUEL OLADELE OLADIPUPO 8093118675",
+      "amount": 30000.0,
+      "type": "credit",
+      "balance_after": 54584.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_371",
+      "date": "2025-02-28",
+      "description": "Fees/Stamp Duty",
+      "amount": -50.0,
+      "type": "debit",
+      "balance_after": 54534.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_372",
+      "date": "2025-03-02",
+      "description": "Card Topup",
+      "amount": 500000.0,
+      "type": "credit",
+      "balance_after": 554534.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_373",
+      "date": "2025-03-02",
+      "description": "Outgoing FairMoney Transfer Between Own Accounts",
+      "amount": -500000.0,
+      "type": "debit",
+      "balance_after": 54534.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_374",
+      "date": "2025-03-03",
+      "description": "Fee for Outgoing Transfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 54529.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_375",
+      "date": "2025-03-03",
+      "description": "Interbank Transfer to HAVILAH HOSPITAL 5020046581 FIDELITY BANK 000007",
+      "amount": -10000.0,
+      "type": "debit",
+      "balance_after": 44529.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_376",
+      "date": "2025-03-03",
+      "description": "Incoming FairMoney Transfer Between Own Accounts",
+      "amount": 150000.0,
+      "type": "credit",
+      "balance_after": 194529.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_377",
+      "date": "2025-03-03",
+      "description": "Fee for Outgoing Transfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 194524.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_378",
+      "date": "2025-03-03",
+      "description": "Interbank Transfer to KINGSLEY ONYEDINMA IBE 8144062114 OPAY 100004",
+      "amount": -150000.0,
+      "type": "debit",
+      "balance_after": 44524.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_379",
+      "date": "2025-03-04",
+      "description": "Fee for Outgoing Transfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 44519.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_380",
+      "date": "2025-03-04",
+      "description": "Interbank Transfer to KINGSLEY ONYEDINMA IBE 8144062114 OPAY 100004",
+      "amount": -40000.0,
+      "type": "debit",
+      "balance_after": 4519.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_381",
+      "date": "2025-03-05",
+      "description": "Incoming FairMoney Transfer Between Own Accounts",
+      "amount": 165000.0,
+      "type": "credit",
+      "balance_after": 169519.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_382",
+      "date": "2025-03-05",
+      "description": "Fee for Outgoing Transfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 169514.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_383",
+      "date": "2025-03-05",
+      "description": "Interbank Transfer to HELEN NNENNA OGBONNA 8101862789 OPAY 100004",
+      "amount": -165000.0,
+      "type": "debit",
+      "balance_after": 4514.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_384",
+      "date": "2025-03-06",
+      "description": "Interbank Transfer from NESSIE",
+      "amount": 30000.0,
+      "type": "credit",
+      "balance_after": 34514.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_385",
+      "date": "2025-03-06",
+      "description": "Fees/Stamp Duty",
+      "amount": -50.0,
+      "type": "debit",
+      "balance_after": 34464.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_386",
+      "date": "2025-03-06",
+      "description": "Interbank Transfer from ATTAH, KENECHI ERIC 2062254719",
+      "amount": 30000.0,
+      "type": "credit",
+      "balance_after": 64464.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_387",
+      "date": "2025-03-06",
+      "description": "Fees/Stamp Duty",
+      "amount": -50.0,
+      "type": "debit",
+      "balance_after": 64414.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_388",
+      "date": "2025-03-07",
+      "description": "Fee for Outgoing Transfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 64409.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_389",
+      "date": "2025-03-07",
+      "description": "Interbank Transfer to godwin exco umunze 8022235435 OPAY 100004",
+      "amount": -4000.0,
+      "type": "debit",
+      "balance_after": 60409.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_390",
+      "date": "2025-03-10",
+      "description": "Fee for Outgoing Transfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 60404.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_391",
+      "date": "2025-03-10",
+      "description": "Interbank Transfer to IBE PRECIOUS CHIAMAKA 2127804538 UNITED BANK FOR AFRICA 000004",
+      "amount": -25000.0,
+      "type": "debit",
+      "balance_after": 35404.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_392",
+      "date": "2025-03-10",
+      "description": "Fee for Outgoing Transfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 35399.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_393",
+      "date": "2025-03-10",
+      "description": "Interbank Transfer to JANE AMARACHI EZETAH 0004248203 ACCESS BANK PLC (DIAMOND) 000005",
+      "amount": -20000.0,
+      "type": "debit",
+      "balance_after": 15399.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_394",
+      "date": "2025-03-11",
+      "description": "Fee for Outgoing Transfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 15394.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_395",
+      "date": "2025-03-11",
+      "description": "Interbank Transfer to HELEN NNENNA OGBONNA 8101862789 OPAY 100004",
+      "amount": -13000.0,
+      "type": "debit",
+      "balance_after": 2394.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_396",
+      "date": "2025-03-11",
+      "description": "Incoming FairMoney Transfer Between Own Accounts Kingsley Ibe",
+      "amount": 10000.0,
+      "type": "credit",
+      "balance_after": 12394.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_397",
+      "date": "2025-03-11",
+      "description": "Fee for Outgoing Transfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 12389.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_398",
+      "date": "2025-03-11",
+      "description": "Interbank Transfer to KINGSLEY ONYEDINMA IBE 8144062114 OPAY 100004",
+      "amount": -10000.0,
+      "type": "debit",
+      "balance_after": 2389.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_399",
+      "date": "2025-03-14",
+      "description": "Incoming FairMoney Transfer Between Own Accounts Kingsley Ibe",
+      "amount": 20000.0,
+      "type": "credit",
+      "balance_after": 22389.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_400",
+      "date": "2025-03-14",
+      "description": "Fee for Outgoing Transfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 22384.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_401",
+      "date": "2025-03-14",
+      "description": "Interbank Transfer to KINGSLEY ONYEDINMA IBE 8144062114 OPAY 100004",
+      "amount": -20000.0,
+      "type": "debit",
+      "balance_after": 2384.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_402",
+      "date": "2025-03-15",
+      "description": "Incoming FairMoney Transfer Between Own Accounts Kingsley Ibe",
+      "amount": 25000.0,
+      "type": "credit",
+      "balance_after": 27384.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_403",
+      "date": "2025-03-15",
+      "description": "Fee for Outgoing Transfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 27379.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_404",
+      "date": "2025-03-15",
+      "description": "Interbank Transfer to IBE PRECIOUS CHIAMAKA 2127804538 UNITED BANK FOR AFRICA 000004",
+      "amount": -20000.0,
+      "type": "debit",
+      "balance_after": 7379.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_405",
+      "date": "2025-03-16",
+      "description": "Incoming FairMoney Transfer Between Own Accounts Kingsley Ibe",
+      "amount": 20000.0,
+      "type": "credit",
+      "balance_after": 27379.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_406",
+      "date": "2025-03-16",
+      "description": "Fee for Outgoing Transfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 27374.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_407",
+      "date": "2025-03-16",
+      "description": "Interbank Transfer to\nAGWUNCHA CHIOMA",
+      "amount": -20000.0,
+      "type": "debit",
+      "balance_after": 7374.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_408",
+      "date": "2025-03-18",
+      "description": "Incoming FairMoney\nTransfer Between\nOwn Accounts\nKingsley Ibe",
+      "amount": 10000.0,
+      "type": "credit",
+      "balance_after": 17374.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_409",
+      "date": "2025-03-18",
+      "description": "Fee for Outgoing\nTransfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 17369.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_410",
+      "date": "2025-03-18",
+      "description": "Interbank Transfer to\nAYOMIDE STEPHEN\nMEREGINI",
+      "amount": -10000.0,
+      "type": "debit",
+      "balance_after": 7369.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_411",
+      "date": "2025-03-18",
+      "description": "Incoming FairMoney\nTransfer Between\nOwn Accounts\nKingsley Ibe",
+      "amount": 10000.0,
+      "type": "credit",
+      "balance_after": 17369.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_412",
+      "date": "2025-03-18",
+      "description": "Incoming FairMoney\nTransfer Between\nOwn Accounts\nKingsley Ibe",
+      "amount": 20000.0,
+      "type": "credit",
+      "balance_after": 37369.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_413",
+      "date": "2025-03-18",
+      "description": "Fee for Outgoing\nTransfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 37364.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_414",
+      "date": "2025-03-18",
+      "description": "Interbank Transfer to\nKINGSLEY\nONYEDINMA IBE",
+      "amount": -30000.0,
+      "type": "debit",
+      "balance_after": 7364.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_415",
+      "date": "2025-03-18",
+      "description": "Incoming FairMoney\nTransfer Between\nOwn Accounts\nKingsley Ibe",
+      "amount": 20000.0,
+      "type": "credit",
+      "balance_after": 27364.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_416",
+      "date": "2025-03-18",
+      "description": "Fee for Outgoing\nTransfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 27359.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_417",
+      "date": "2025-03-18",
+      "description": "Interbank Transfer to\nKINGSLEY\nONYEDINMA IBE",
+      "amount": -20000.0,
+      "type": "debit",
+      "balance_after": 7359.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_418",
+      "date": "2025-03-19",
+      "description": "Incoming FairMoney\nTransfer Between\nOwn Accounts\nKingsley Ibe",
+      "amount": 30000.0,
+      "type": "credit",
+      "balance_after": 37359.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_419",
+      "date": "2025-03-19",
+      "description": "Fee for Outgoing\nTransfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 37354.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_420",
+      "date": "2025-03-19",
+      "description": "Interbank Transfer to\nHELEN NNENNA\nOGBONNA",
+      "amount": -35000.0,
+      "type": "debit",
+      "balance_after": 2354.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_421",
+      "date": "2025-03-24",
+      "description": "Incoming FairMoney\nTransfer Between\nOwn Accounts\nKingsley Ibe",
+      "amount": 26500.0,
+      "type": "credit",
+      "balance_after": 28854.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_422",
+      "date": "2025-03-24",
+      "description": "Fee for Outgoing\nTransfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 28849.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_423",
+      "date": "2025-03-24",
+      "description": "Interbank Transfer to\nKINGSLEY\nONYEDINMA IBE",
+      "amount": -28500.0,
+      "type": "debit",
+      "balance_after": 349.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_424",
+      "date": "2025-03-24",
+      "description": "Loan Disbursal",
+      "amount": 10000.0,
+      "type": "credit",
+      "balance_after": 10349.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_425",
+      "date": "2025-03-24",
+      "description": "Fee for Outgoing\nTransfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 10344.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_426",
+      "date": "2025-03-24",
+      "description": "Interbank Transfer to\nKINGSLEY\nONYEDINMA IBE",
+      "amount": -10000.0,
+      "type": "debit",
+      "balance_after": 344.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_427",
+      "date": "2025-03-26",
+      "description": "Interbank Transfer\nfrom IBE KINGSLEY\nONYEDINMA",
+      "amount": 500000.0,
+      "type": "credit",
+      "balance_after": 500344.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_428",
+      "date": "2025-03-26",
+      "description": "Fees/Stamp Duty",
+      "amount": -50.0,
+      "type": "debit",
+      "balance_after": 500294.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_429",
+      "date": "2025-03-26",
+      "description": "Interbank Transfer\nfrom SAMUEL\nOLADELE\nOLADIPUPO",
+      "amount": 30000.0,
+      "type": "credit",
+      "balance_after": 530294.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_430",
+      "date": "2025-03-26",
+      "description": "Fee for Outgoing Transfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 530289.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_431",
+      "date": "2025-03-26",
+      "description": "Interbank Transfer to KINGSLEY ONYEDINMA IBE 8144062114 OPAY 100004",
+      "amount": -50000.0,
+      "type": "debit",
+      "balance_after": 480289.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_432",
+      "date": "2025-03-26",
+      "description": "Fees/Stamp Duty",
+      "amount": -50.0,
+      "type": "debit",
+      "balance_after": 480239.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_433",
+      "date": "2025-03-26",
+      "description": "Outgoing FairMoney Transfer Between Own Accounts Kingsley Ibe",
+      "amount": -350000.0,
+      "type": "debit",
+      "balance_after": 130239.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_434",
+      "date": "2025-03-27",
+      "description": "Loan repayment",
+      "amount": -12250.0,
+      "type": "debit",
+      "balance_after": 117989.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_435",
+      "date": "2025-03-28",
+      "description": "Interbank Transfer from NESSIE FRANKLIN ISABELLA 2059689298",
+      "amount": 18000.0,
+      "type": "credit",
+      "balance_after": 135989.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_436",
+      "date": "2025-03-28",
+      "description": "Fees/Stamp Duty",
+      "amount": -50.0,
+      "type": "debit",
+      "balance_after": 135939.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_437",
+      "date": "2025-03-29",
+      "description": "Interbank Transfer from PRECIOUS CHIEDOZIE IDOKO 8124769256",
+      "amount": 30000.0,
+      "type": "credit",
+      "balance_after": 165939.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_438",
+      "date": "2025-03-29",
+      "description": "Fees/Stamp Duty",
+      "amount": -50.0,
+      "type": "debit",
+      "balance_after": 165889.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_439",
+      "date": "2025-03-30",
+      "description": "Fee for Outgoing Transfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 165884.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_440",
+      "date": "2025-03-30",
+      "description": "Interbank Transfer to KINGSLEY ONYEDINMA IBE 8144062114 OPAY 100004",
+      "amount": -160000.0,
+      "type": "debit",
+      "balance_after": 5884.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_441",
+      "date": "2025-03-31",
+      "description": "Fee for Outgoing Transfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 5879.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_442",
+      "date": "2025-03-31",
+      "description": "Interbank Transfer to KINGSLEY ONYEDINMA IBE 8144062114 OPAY 100004",
+      "amount": -5000.0,
+      "type": "debit",
+      "balance_after": 879.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_443",
+      "date": "2025-03-31",
+      "description": "Card Topup",
+      "amount": 100000.0,
+      "type": "credit",
+      "balance_after": 100879.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_444",
+      "date": "2025-04-02",
+      "description": "Card Topup",
+      "amount": 200000.0,
+      "type": "credit",
+      "balance_after": 300879.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_445",
+      "date": "2025-04-02",
+      "description": "Outgoing FairMoney Transfer Between Own Accounts Kingsley Ibe",
+      "amount": -200000.0,
+      "type": "debit",
+      "balance_after": 100879.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_446",
+      "date": "2025-04-02",
+      "description": "Fee for Outgoing Transfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 100874.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_447",
+      "date": "2025-04-02",
+      "description": "Interbank Transfer to MAO-FHEL ATTORNEYS 6060330122 FIDELITY BANK 000007",
+      "amount": -15000.0,
+      "type": "debit",
+      "balance_after": 85874.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_448",
+      "date": "2025-04-04",
+      "description": "Fee for Outgoing Transfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 85869.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_449",
+      "date": "2025-04-04",
+      "description": "Interbank Transfer to KINGSLEY ONYEDINMA IBE 8144062114 OPAY 100004",
+      "amount": -20000.0,
+      "type": "debit",
+      "balance_after": 65869.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_450",
+      "date": "2025-04-05",
+      "description": "Fee for Outgoing Transfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 65864.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_451",
+      "date": "2025-04-05",
+      "description": "Interbank Transfer to MONDAY SYLVESTER OGBE 2175541111 UNITED BANK FOR AFRICA 000004",
+      "amount": -50000.0,
+      "type": "debit",
+      "balance_after": 15864.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_452",
+      "date": "2025-04-06",
+      "description": "Fee for Outgoing Transfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 15859.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_453",
+      "date": "2025-04-06",
+      "description": "Interbank Transfer to AKPAN  UDUAK 9162900679 OPAY 100004",
+      "amount": -5000.0,
+      "type": "debit",
+      "balance_after": 10859.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_454",
+      "date": "2025-04-06",
+      "description": "Incoming FairMoney Transfer Between Own Accounts Kingsley Ibe",
+      "amount": 100000.0,
+      "type": "credit",
+      "balance_after": 110859.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_455",
+      "date": "2025-04-06",
+      "description": "Fee for Outgoing Transfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 110854.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_456",
+      "date": "2025-04-06",
+      "description": "Interbank Transfer to KINGSLEY ONYEDINMA IBE 8144062114 OPAY 100004",
+      "amount": -100000.0,
+      "type": "debit",
+      "balance_after": 10854.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_457",
+      "date": "2025-04-08",
+      "description": "Incoming FairMoney Transfer Between Own Accounts Kingsley Ibe",
+      "amount": 208100.0,
+      "type": "credit",
+      "balance_after": 218954.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_458",
+      "date": "2025-04-12",
+      "description": "Interbank Transfer from NESSIE BOKOWE OFOR 1865961365",
+      "amount": 12000.0,
+      "type": "credit",
+      "balance_after": 230954.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_459",
+      "date": "2025-04-12",
+      "description": "Fees/Stamp Duty",
+      "amount": -50.0,
+      "type": "debit",
+      "balance_after": 230904.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_460",
+      "date": "2025-04-15",
+      "description": "Fee for Outgoing Transfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 230899.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_461",
+      "date": "2025-04-15",
+      "description": "Interbank Transfer to FRIDAY OGAR AGU 8037265359 OPAY 100004",
+      "amount": -137200.0,
+      "type": "debit",
+      "balance_after": 93699.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_462",
+      "date": "2025-04-16",
+      "description": "Fee for Outgoing Transfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 93694.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_463",
+      "date": "2025-04-16",
+      "description": "Interbank Transfer to KINGSLEY ONYEDINMA IBE 8144062114 OPAY 100004",
+      "amount": -90000.0,
+      "type": "debit",
+      "balance_after": 3694.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_464",
+      "date": "2025-04-18",
+      "description": "Incoming FairMoney Transfer Between Own Accounts Kingsley Ibe",
+      "amount": 30000.0,
+      "type": "credit",
+      "balance_after": 33694.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_465",
+      "date": "2025-04-18",
+      "description": "Fee for Outgoing Transfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 33689.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_466",
+      "date": "2025-04-18",
+      "description": "Interbank Transfer to POS Transfer - NKIRUKA DIKE 8272697439 MONIEPOINT MICROFINANCE BANK 090405",
+      "amount": -28500.0,
+      "type": "debit",
+      "balance_after": 5189.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_467",
+      "date": "2025-04-18",
+      "description": "Incoming FairMoney Transfer Between Own Accounts Kingsley Ibe",
+      "amount": 20000.0,
+      "type": "credit",
+      "balance_after": 25189.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_468",
+      "date": "2025-04-18",
+      "description": "Fee for Outgoing Transfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 25184.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_469",
+      "date": "2025-04-18",
+      "description": "Interbank Transfer to FRIDAY OGAR AGU 8037265359 OPAY 100004",
+      "amount": -21100.0,
+      "type": "debit",
+      "balance_after": 4084.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_470",
+      "date": "2025-04-18",
+      "description": "Incoming FairMoney Transfer Between Own Accounts Kingsley Ibe",
+      "amount": 40000.0,
+      "type": "credit",
+      "balance_after": 44084.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_471",
+      "date": "2025-04-18",
+      "description": "Fee for Outgoing Transfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 44079.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_472",
+      "date": "2025-04-18",
+      "description": "Interbank Transfer to SAMSON DADA OGUNTUYO 0066548253 ACCESS BANK PLC (DIAMOND) 000005",
+      "amount": -35000.0,
+      "type": "debit",
+      "balance_after": 9079.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_473",
+      "date": "2025-04-21",
+      "description": "Incoming FairMoney Transfer Between Own Accounts Kingsley Ibe",
+      "amount": 20000.0,
+      "type": "credit",
+      "balance_after": 29079.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_474",
+      "date": "2025-04-21",
+      "description": "Fee for Outgoing Transfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 29074.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_475",
+      "date": "2025-04-21",
+      "description": "Interbank Transfer to KINGSLEY ONYEDINMA IBE 8144062114 OPAY 100004",
+      "amount": -20000.0,
+      "type": "debit",
+      "balance_after": 9074.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_476",
+      "date": "2025-04-21",
+      "description": "Incoming FairMoney Transfer Between Own Accounts Kingsley Ibe",
+      "amount": 50000.0,
+      "type": "credit",
+      "balance_after": 59074.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_477",
+      "date": "2025-04-21",
+      "description": "Fee for Outgoing Transfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 59069.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_478",
+      "date": "2025-04-21",
+      "description": "Interbank Transfer to KINGSLEY ONYEDINMA IBE 8144062114 OPAY 100004",
+      "amount": -50000.0,
+      "type": "debit",
+      "balance_after": 9069.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_479",
+      "date": "2025-04-23",
+      "description": "Incoming FairMoney Transfer Between Own Accounts",
+      "amount": 75000.0,
+      "type": "credit",
+      "balance_after": 84069.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_480",
+      "date": "2025-04-23",
+      "description": "Fee for Outgoing Transfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 84064.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_481",
+      "date": "2025-04-23",
+      "description": "Interbank Transfer to KINGSLEY ONYEDINMA IBE 8144062114 OPAY 100004",
+      "amount": -75000.0,
+      "type": "debit",
+      "balance_after": 9064.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_482",
+      "date": "2025-04-26",
+      "description": "Interbank Transfer from SAMUEL OLADELE OLADIPUPO 8093118675",
+      "amount": 30000.0,
+      "type": "credit",
+      "balance_after": 39064.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_483",
+      "date": "2025-04-26",
+      "description": "Fees/Stamp Duty",
+      "amount": -50.0,
+      "type": "debit",
+      "balance_after": 39014.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_484",
+      "date": "2025-04-26",
+      "description": "Fee for Outgoing Transfer",
+      "amount": -5.0,
+      "type": "debit",
+      "balance_after": 39009.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_485",
+      "date": "2025-04-26",
+      "description": "Interbank Transfer to KINGSLEY ONYEDINMA IBE 8144062114 OPAY 100004",
+      "amount": -39000.0,
+      "type": "debit",
+      "balance_after": 9.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_486",
+      "date": "2025-04-30",
+      "description": "Interbank Transfer from NESSIE BOKOWE OFOR 1865961365",
+      "amount": 15000.0,
+      "type": "credit",
+      "balance_after": 15009.12
+    },
+    {
+      "transaction_id": "txn_doc_20251111_134540_487",
+      "date": "2025-04-30",
+      "description": "Fees/Stamp Duty",
+      "amount": -50.0,
+      "type": "debit",
+      "balance_after": 14959.12
+    }
+  ],
+  "metadata": {
+    "extractor": "docling",
+    "refiner": "gemini-2.0-flash",
+    "processing_chunks": 21,
+    "ingestion_timestamp": "2025-11-11T13:45:40.080751"
+  }
+}

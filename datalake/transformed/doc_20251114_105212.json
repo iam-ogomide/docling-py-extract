@@ -1,0 +1,1420 @@
+{
+  "document_id": "doc_20251114_105212",
+  "document_type": "bank_statement",
+  "source_system": "docetl",
+  "ingestion_timestamp": "2025-11-14T10:52:12.066836",
+  "account": {
+    "account_number": "5401536989",
+    "account_holder": "LINGUATOPIA INTERNATIONAL",
+    "bank_name": "UNKNOWN"
+  },
+  "statement_period": {
+    "start_date": "2024-11-01",
+    "end_date": "2025-01-27"
+  },
+  "balances": {
+    "opening_balance": 10330358.61,
+    "closing_balance": 6519954.22,
+    "currency": "NGN"
+  },
+  "transactions": [
+    {
+      "transaction_id": "txn_doc_20251114_105212_0",
+      "date": "2024-11-01",
+      "description": "TRANSFER BETWEEN CUSTOMERS TRZL-ADEDIRAN HAKEEM ADEDOKUN|TO: ADEDIRAN HAKEEM ADEDOKUN/",
+      "amount": -20000.0,
+      "type": "debit",
+      "balance_after": 10310358.61
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_1",
+      "date": "2024-11-01",
+      "description": "OUTWARD TRANSFER (N) TRZL-TO STERLING BANK| OLATUNJI OLABOSIPO ADEKALA|TRF/000023241101182719001127609674",
+      "amount": -11600.0,
+      "type": "debit",
+      "balance_after": 10298758.61
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_2",
+      "date": "2024-11-01",
+      "description": "COMMISSION TRZL-TO STERLING BANK| OLATUNJI OLABOSIPO ADEKALA|TRF/000023241101182719001127609674",
+      "amount": -25.0,
+      "type": "debit",
+      "balance_after": 10298733.61
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_3",
+      "date": "2024-11-01",
+      "description": "VAT TRZL-TO STERLING BANK| OLATUNJI OLABOSIPO ADEKALA|TRF/000023241101182719001127609674",
+      "amount": -1.88,
+      "type": "debit",
+      "balance_after": 10298731.73
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_4",
+      "date": "2024-11-01",
+      "description": "OUTWARD TRANSFER (N) TRZL-TO GTBANK PLC| EKEOMA CHIOMA|TRF/000023241101182737001127609741",
+      "amount": -60000.0,
+      "type": "debit",
+      "balance_after": 10238731.73
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_5",
+      "date": "2024-11-01",
+      "description": "COMMISSION TRZL-TO GTBANK PLC| EKEOMA CHIOMA|TRF/000023241101182737001127609741",
+      "amount": -50.0,
+      "type": "debit",
+      "balance_after": 10238681.73
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_6",
+      "date": "2024-11-01",
+      "description": "VAT TRZL-TO GTBANK PLC| EKEOMA CHIOMA|TRF/000023241101182737001127609741",
+      "amount": -3.75,
+      "type": "debit",
+      "balance_after": 10238677.98
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_7",
+      "date": "2024-11-04",
+      "description": "INWARD TRANSFER (N)FROMWEMA/MUHAMMED ISU-PROVIDUS-/000017241102192234287152974601",
+      "amount": 0.0,
+      "type": "credit",
+      "balance_after": 10286677.98
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_8",
+      "date": "2024-11-04",
+      "description": "ELECTRONIC MONEY TRANSFER LEVY FROM WEMA/MUHAMMED ISU-PROVIDUS-/000017241102192234287152974601",
+      "amount": -50.0,
+      "type": "debit",
+      "balance_after": 10286627.98
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_9",
+      "date": "2024-11-04",
+      "description": "OUTWARD TRANSFER (N) TRZL-TO STERLING BANK| OLATUNJI OLABOSIPO ADEKALA|TRF/000023241104135327001128029461",
+      "amount": -104400.0,
+      "type": "debit",
+      "balance_after": 10182227.98
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_10",
+      "date": "2024-11-04",
+      "description": "COMMISSION TRZL-TO STERLING BANK| OLATUNJI OLABOSIPO ADEKALA|TRF/000023241104135327001128029461",
+      "amount": -50.0,
+      "type": "debit",
+      "balance_after": 10182177.98
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_11",
+      "date": "2024-11-04",
+      "description": "VAT TRZL-TO STERLING BANK| OLATUNJI OLABOSIPO ADEKALA|TRF/000023241104135327001128029461",
+      "amount": -3.75,
+      "type": "debit",
+      "balance_after": 10182174.23
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_12",
+      "date": "2024-11-04",
+      "description": "INWARD TRANSFER (N) FROM STANBIC/ IFUNANYA STEPHANIE NSOFOR-FRENCH CLASSES/000012241104213655064486698903",
+      "amount": 0.0,
+      "type": "credit",
+      "balance_after": 10230174.23
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_13",
+      "date": "2024-11-04",
+      "description": "ELECTRONIC MONEY TRANSFER LEVY FROM STANBIC/ IFUNANYA STEPHANIE NSOFOR-FRENCH CLASSES/000012241104213655064486698903",
+      "amount": -50.0,
+      "type": "debit",
+      "balance_after": 10230124.23
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_14",
+      "date": "2024-11-05",
+      "description": "OUTWARD TRANSFER (N) TRZL-TO FIRST CITY MONUMENT BANK| IMAJI SUNDAY ENEOJO|TRF/000023241105155925001128232276",
+      "amount": -19500.0,
+      "type": "debit",
+      "balance_after": 10210624.23
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_15",
+      "date": "2024-11-05",
+      "description": "COMMISSION TRZL-TO FIRST CITY MONUMENT BANK| IMAJI SUNDAY ENEOJO|TRF/000023241105155925001128232276",
+      "amount": -25.0,
+      "type": "debit",
+      "balance_after": 10210599.23
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_16",
+      "date": "2024-11-05",
+      "description": "VAT TRZL-TO FIRST CITY MONUMENT BANK| IMAJI SUNDAY ENEOJO|TRF/000023241105155925001128232276",
+      "amount": -1.88,
+      "type": "debit",
+      "balance_after": 10210597.35
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_17",
+      "date": "2024-11-06",
+      "description": "OUTWARD TRANSFER (N) TO GUARANTY TRUST BANK PLC | SUINNER FEIGN BIOLA /000023241106193203002128449443",
+      "amount": -100000.0,
+      "type": "debit",
+      "balance_after": 10110597.35
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_18",
+      "date": "2024-11-06",
+      "description": "COMMISSION TO GUARANTY TRUST BANK PLC | SUINNER FEIGN BIOLA /000023241106193203002128449443",
+      "amount": -50.0,
+      "type": "debit",
+      "balance_after": 10110547.35
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_19",
+      "date": "2024-11-06",
+      "description": "VAT TO GUARANTY TRUST BANK PLC | SUINNER FEIGN BIOLA /000023241106193203002128449443",
+      "amount": -3.75,
+      "type": "debit",
+      "balance_after": 10110543.6
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_20",
+      "date": "2024-11-07",
+      "description": "OUTWARD TRANSFER (N) TO GTBANK PLC | RACHELS WELL LIMITED LAWANSON HOUSE REPAIRS/000023241107215847002128623033",
+      "amount": -200000.0,
+      "type": "debit",
+      "balance_after": 9910543.6
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_21",
+      "date": "2024-11-07",
+      "description": "COMMISSION TO GTBANK PLC | RACHELS WELL LIMITED LAWANSON HOUSE REPAIRS/000023241107215847002128623033",
+      "amount": -50.0,
+      "type": "debit",
+      "balance_after": 9910493.6
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_22",
+      "date": "2024-11-07",
+      "description": "VAT TO GTBANK PLC | RACHELS WELL LIMITED LAWANSON HOUSE REPAIRS/000023241107215847002128623033",
+      "amount": -3.75,
+      "type": "debit",
+      "balance_after": 9910489.85
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_23",
+      "date": "2024-11-08",
+      "description": "OUTWARD TRANSFER (N) TO OPAY | KENECHUKWU BENEDICT OLUMIDE RELOCATION BOXES/000023241108164409002128733788",
+      "amount": -68590.0,
+      "type": "debit",
+      "balance_after": 9841899.85
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_24",
+      "date": "2024-11-08",
+      "description": "COMMISSION TO OPAY | KENECHUKWU BENEDICT OLUMIDE RELOCATION BOXES/000023241108164409002128733788",
+      "amount": -50.0,
+      "type": "debit",
+      "balance_after": 9841849.85
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_25",
+      "date": "2024-11-08",
+      "description": "VAT TO OPAY | KENECHUKWU BENEDICT OLUMIDE RELOCATION BOXES/000023241108164409002128733788",
+      "amount": -3.75,
+      "type": "debit",
+      "balance_after": 9841846.1
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_26",
+      "date": "2024-11-08",
+      "description": "OUTWARD TRANSFER (N) TO MONIEPOINT MICROFINANCE BANK | VOYAGE ACCESSORIES LIMITED - VOYAGE ACCESSORIES SUITCASE SET - BLACK/000023241108164833002128734638",
+      "amount": -98000.0,
+      "type": "debit",
+      "balance_after": 9743846.1
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_27",
+      "date": "2024-11-08",
+      "description": "COMMISSION TO MONIEPOINT MICROFINANCE BANK | VOYAGE ACCESSORIES LIMITED - VOYAGE ACCESSORIES SUITCASE SET - BLACK/000023241108164833002128734638",
+      "amount": -50.0,
+      "type": "debit",
+      "balance_after": 9743796.1
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_28",
+      "date": "2024-11-08",
+      "description": "VAT TO MONIEPOINT MICROFINANCE BANK | VOYAGE ACCESSORIES LIMITED - VOYAGE ACCESSORIES SUITCASE SET - BLACK/000023241108164833002128734638",
+      "amount": -3.75,
+      "type": "debit",
+      "balance_after": 9743792.35
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_29",
+      "date": "2024-11-11",
+      "description": "OUTWARD TRANSFER (N) TO FIRST CITY MONUMENT BANK | QUEENSBRIDGE NIGERIA LIMITED PART PAYMENT FOR SOUVENIRS AND PRINTING/000023241109135610002128840342",
+      "amount": -250000.0,
+      "type": "debit",
+      "balance_after": 9493792.35
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_30",
+      "date": "2024-11-11",
+      "description": "COMMISSION TO FIRST CITY MONUMENT BANK | QUEENSBRIDGE NIGERIA LIMITED PART PAYMENT FOR SOUVENIRS AND PRINTING/000023241109135610002128840342",
+      "amount": -50.0,
+      "type": "debit",
+      "balance_after": 9493742.35
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_31",
+      "date": "2024-11-11",
+      "description": "VAT TO FIRST CITY MONUMENT BANK | QUEENSBRIDGE NIGERIA LIMITED PART PAYMENT FOR SOUVENIRS AND PRINTING/000023241109135610002128840342",
+      "amount": -3.75,
+      "type": "debit",
+      "balance_after": 9493738.6
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_32",
+      "date": "2024-11-11",
+      "description": "OUTWARD TRANSFER (N) TO GTBANK PLC JINADU TOLULOPE ENIOLA /000023241109150308002128849049",
+      "amount": -51000.0,
+      "type": "debit",
+      "balance_after": 9442738.6
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_33",
+      "date": "2024-11-11",
+      "description": "COMMISSION TO GTBANK PLC JINADU TOLULOPE ENIOLA /000023241109150308002128849049",
+      "amount": -50.0,
+      "type": "debit",
+      "balance_after": 9442688.6
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_34",
+      "date": "2024-11-11",
+      "description": "VAT TO GTBANK PLC JINADU TOLULOPE ENIOLA /000023241109150308002128849049",
+      "amount": -3.75,
+      "type": "debit",
+      "balance_after": 9442684.85
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_35",
+      "date": "2024-11-11",
+      "description": "OUTWARD TRANSFER (N) TO GUARANTY TRUST BANK PLC SUINNER FEIGN BIOLA SALARY/000023241110125928002128941058",
+      "amount": -100000.0,
+      "type": "debit",
+      "balance_after": 9342684.85
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_36",
+      "date": "2024-11-11",
+      "description": "COMMISSION TO GUARANTY TRUST BANK PLC SUINNER FEIGN BIOLA SALARY/000023241110125928002128941058",
+      "amount": -50.0,
+      "type": "debit",
+      "balance_after": 9342634.85
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_37",
+      "date": "2024-11-11",
+      "description": "VAT TO GUARANTY TRUST BANK PLC SUINNER FEIGN BIOLA",
+      "amount": -3.75,
+      "type": "debit",
+      "balance_after": 9342631.1
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_38",
+      "date": "2024-11-11",
+      "description": "INWARD TRANSFER (N) FROM UNION/ ALUKO OLUFUNMILOLA OLUWAFOLAKEMI-MOBILE/UNION TRANSFER FROM ALUKO OLUFUNMILOLA OLUWAFOLAKEMI - S/000018241110211122000837248621",
+      "amount": 38700.0,
+      "type": "credit",
+      "balance_after": 9381331.1
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_39",
+      "date": "2024-11-11",
+      "description": "ELECTRONIC MONEY TRANSFER LEVY FROM UNION/ ALUKO OLUFUNMILOLA OLUWAFOLAKEMI-MOBILE/UNION TRANSFER FROM ALUKO OLUFUNMILOLA OLUWAFOLAKEMI - S/000018241110211122000837248621",
+      "amount": -50.0,
+      "type": "debit",
+      "balance_after": 9381281.1
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_40",
+      "date": "2024-11-11",
+      "description": "INWARD TRANSFER(H) FROM GTBANK/OKONJI ELIZABETH NWAMAKA/OKONJI TO LINGUATOPIA INTERNATIONAL. 000013241110220535000150141256/0000132411102205350 00150141256",
+      "amount": 144000.0,
+      "type": "credit",
+      "balance_after": 9525281.1
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_41",
+      "date": "2024-11-11",
+      "description": "ELECTRONIC MONEY TRANSFER LEVY FROM GTBANK/OKONJI ELIZABETH NWAMAKA/OKONJI TO LINGUATOPIA INTERNATIONAL. 000013241110220535000150141256/0000132411102205350 00150141256",
+      "amount": -50.0,
+      "type": "debit",
+      "balance_after": 9525231.1
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_42",
+      "date": "2024-11-11",
+      "description": "INWARD TRANSFER (N) FROM STANBIC/ OLUWABUKOLA LATIFAT ODUNAIYA-FRENCH DESIRE/000012241111154134651502698982",
+      "amount": 20000.0,
+      "type": "credit",
+      "balance_after": 9545231.1
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_43",
+      "date": "2024-11-11",
+      "description": "ELECTRONIC MONEY TRANSFER LEVY FROM STANBIC/ OLUWABUKOLA LATIFAT ODUNAIYA-FRENCH DESIRE/000012241111154134651502698982",
+      "amount": -50.0,
+      "type": "debit",
+      "balance_after": 9545181.1
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_44",
+      "date": "2024-11-11",
+      "description": "OUTWARD TRANSFER (N) TO GUARANTY TRUST BANK PLC SUINNER FEIGN BIOLA 4 NIGHTS ACCOMODATION AT PRESKEN-/000023241111185018002129089851",
+      "amount": -161500.0,
+      "type": "debit",
+      "balance_after": 9383681.1
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_45",
+      "date": "2024-11-11",
+      "description": "COMMISSION TO GUARANTY TRUST BANK PLC SUINNER FEIGN BIOLA 4 NIGHTS ACCOMODATION AT PRESKEN-/000023241111185018002129089851",
+      "amount": -50.0,
+      "type": "debit",
+      "balance_after": 9383631.1
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_46",
+      "date": "2024-11-11",
+      "description": "VAT TO GUARANTY TRUST BANK PLC SUINNER FEIGN BIOLA 4 NIGHTS ACCOMODATION AT PRESKEN-/000023241111185018002129089851",
+      "amount": -3.75,
+      "type": "debit",
+      "balance_after": 9383627.35
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_47",
+      "date": "2024-11-11",
+      "description": "OUTWARD TRANSFER (N) TO GUARANTY TRUST BANK PLC | SUINNER FEIGN BIOLA /000023241111194022002129096082",
+      "amount": -50000.0,
+      "type": "debit",
+      "balance_after": 9333627.35
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_48",
+      "date": "2024-11-11",
+      "description": "COMMISSION TO GUARANTY TRUST BANK PLC | SUINNER FEIGN BIOLA /000023241111194022002129096082",
+      "amount": -25.0,
+      "type": "debit",
+      "balance_after": 9333602.35
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_49",
+      "date": "2024-11-11",
+      "description": "VAT TO GUARANTY TRUST BANK PLC | SUINNER FEIGN BIOLA /000023241111194022002129096082",
+      "amount": -1.88,
+      "type": "debit",
+      "balance_after": 9333600.47
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_50",
+      "date": "2024-11-12",
+      "description": "OUTWARD TRANSFER (N) TO ECOBANK | THE ECCLESIA HILLS CHURCH /000023241112003415002129118384",
+      "amount": -1000000.0,
+      "type": "debit",
+      "balance_after": 8333600.47
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_51",
+      "date": "2024-11-12",
+      "description": "COMMISSION TO ECOBANK | THE ECCLESIA HILLS CHURCH /000023241112003415002129118384",
+      "amount": -50.0,
+      "type": "debit",
+      "balance_after": 8333550.47
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_52",
+      "date": "2024-11-12",
+      "description": "VAT TO ECOBANK | THE ECCLESIA HILLS CHURCH /000023241112003415002129118384",
+      "amount": -3.75,
+      "type": "debit",
+      "balance_after": 8333546.72
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_53",
+      "date": "2024-11-12",
+      "description": "OUTWARD TRANSFER (N) TO FIRST BANK OF NIGERIA | AROKOYO ORILOYE CAESER PART PAYMENT - INTERPRETATION EQUIPMENT SET UP GHS/000023241112194351002129226533",
+      "amount": -925000.0,
+      "type": "debit",
+      "balance_after": 7408546.72
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_54",
+      "date": "2024-11-12",
+      "description": "COMMISSION TO FIRST BANK OF NIGERIA | AROKOYO ORILOYE CAESER PART PAYMENT - INTERPRETATION EQUIPMENT SET UP GHS/000023241112194351002129226533",
+      "amount": -50.0,
+      "type": "debit",
+      "balance_after": 7408496.72
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_55",
+      "date": "2024-11-12",
+      "description": "VAT TO FIRST BANK OF NIGERIA | AROKOYO ORILOYE CAESER PART PAYMENT - INTERPRETATION EQUIPMENT SET UP GHS/000023241112194351002129226533",
+      "amount": -3.75,
+      "type": "debit",
+      "balance_after": 7408492.97
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_56",
+      "date": "2024-11-12",
+      "description": "OUTWARD TRANSFER (N) TO ZENITH BANK | DR.SUNDAY ADETUNJI BAMISILE PORTUGUESE INTERPRETATION - 2024/000023241112194758002129226968",
+      "amount": -250000.0,
+      "type": "debit",
+      "balance_after": 7158492.97
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_57",
+      "date": "2024-11-12",
+      "description": "COMMISSION TO ZENITH BANK | DR.SUNDAY ADETUNJI BAMISILE PORTUGUESE INTERPRETATION - 2024/000023241112194758002129226968",
+      "amount": -50.0,
+      "type": "debit",
+      "balance_after": 7158442.97
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_58",
+      "date": "2024-11-12",
+      "description": "VAT TO ZENITH BANK | DR.SUNDAY ADETUNJI BAMISILE PORTUGUESE INTERPRETATION - 2024/000023241112194758002129226968",
+      "amount": -3.75,
+      "type": "debit",
+      "balance_after": 7158439.22
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_59",
+      "date": "2024-11-12",
+      "description": "OUTWARD TRANSFER (N) TO ZENITH BANK | ABUBAKAR ADELOWO BAMGBADE PORTUGUESE INTERPRETATION NOV 2024/000023241112195043002129227228",
+      "amount": -250000.0,
+      "type": "debit",
+      "balance_after": 6908439.22
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_60",
+      "date": "2024-11-12",
+      "description": "COMMISSION TO ZENITH BANK | ABUBAKAR ADELOWO BAMGBADE PORTUGUESE INTERPRETATION NOV 2024/000023241112195043002129227228",
+      "amount": -50.0,
+      "type": "debit",
+      "balance_after": 6908389.22
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_61",
+      "date": "2024-11-12",
+      "description": "VAT TO ZENITH BANK | ABUBAKAR ADELOWO BAMGBADE PORTUGUESE INTERPRETATION NOV 2024/000023241112195043002129227228",
+      "amount": -3.75,
+      "type": "debit",
+      "balance_after": 6908385.47
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_62",
+      "date": "2024-11-13",
+      "description": "OUTWARD TRANSFER (N) TO GUARANTY TRUST BANK PLC SUINNER FEIGN BIOLA FUEL/000023241113220710002129368939",
+      "amount": -50000.0,
+      "type": "debit",
+      "balance_after": 6858385.47
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_63",
+      "date": "2024-11-13",
+      "description": "COMMISSION TO GUARANTY TRUST BANK PLC SUINNER FEIGN BIOLA FUEL/000023241113220710002129368939",
+      "amount": -25.0,
+      "type": "debit",
+      "balance_after": 6858360.47
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_64",
+      "date": "2024-11-13",
+      "description": "VAT TO GUARANTY TRUST BANK PLC SUINNER FEIGN BIOLA FUEL/000023241113220710002129368939",
+      "amount": -1.88,
+      "type": "debit",
+      "balance_after": 6858358.59
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_65",
+      "date": "2024-11-14",
+      "description": "OUTWARD TRANSFER (N) TO GUARANTY TRUST BANK PLC EKURI EZEKIEL EFFA PAYMENT ADVANCE - GHSC NOVEMBER/000023241114183626002129472770",
+      "amount": -250000.0,
+      "type": "debit",
+      "balance_after": 6608358.59
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_66",
+      "date": "2024-11-14",
+      "description": "COMMISSION TO GUARANTY TRUST BANK PLC EKURI EZEKIEL EFFA PAYMENT ADVANCE - GHSC NOVEMBER/000023241114183626002129472770",
+      "amount": -50.0,
+      "type": "debit",
+      "balance_after": 6608308.59
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_67",
+      "date": "2024-11-14",
+      "description": "VAT TO GUARANTY TRUST BANK PLC EKURI EZEKIEL EFFA PAYMENT ADVANCE - GHSC NOVEMBER/000023241114183626002129472770",
+      "amount": -3.75,
+      "type": "debit",
+      "balance_after": 6608304.84
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_68",
+      "date": "2024-11-14",
+      "description": "OUTWARD TRANSFER (N) TO FIRST CITY MONUMENT BANK QUEENSBRIDGE NIGERIA LIMITED BALANCE PAYMENT FOR SOUVENIRS/000023241114235057002129500927",
+      "amount": -56150.0,
+      "type": "debit",
+      "balance_after": 6552154.84
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_69",
+      "date": "2024-11-14",
+      "description": "COMMISSION TO FIRST CITY MONUMENT BANK QUEENSBRIDGE NIGERIA LIMITED BALANCE PAYMENT FOR SOUVENIRS/000023241114235057002129500927",
+      "amount": -50.0,
+      "type": "debit",
+      "balance_after": 6552104.84
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_70",
+      "date": "2024-11-14",
+      "description": "VAT TO FIRST CITY MONUMENT BANK QUEENSBRIDGE NIGERIA LIMITED BALANCE PAYMENT FOR SOUVENIRS/000023241114235057002129500927",
+      "amount": -3.75,
+      "type": "debit",
+      "balance_after": 6552101.09
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_71",
+      "date": "2024-11-14",
+      "description": "OUTWARD TRANSFER (N) TO GUARANTY TRUST BANK PLC SUINNER FEIGN BIOLA ELECTRICITY/000023241114235919002129501255",
+      "amount": -25000.0,
+      "type": "debit",
+      "balance_after": 6527101.09
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_72",
+      "date": "2024-11-14",
+      "description": "COMMISSION TO GUARANTY TRUST BANK PLC SUINNER FEIGN BIOLA ELECTRICITY/000023241114235919002129501255",
+      "amount": -25.0,
+      "type": "debit",
+      "balance_after": 6527076.09
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_73",
+      "date": "2024-11-14",
+      "description": "VAT TO GUARANTY TRUST BANK PLC SUINNER FEIGN BIOLA ELECTRICITY/000023241114235919002129501255",
+      "amount": -1.88,
+      "type": "debit",
+      "balance_after": 6527074.21
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_74",
+      "date": "2024-11-14",
+      "description": "MISC. STAMP DUTY ON FCY 13 NOV 2024",
+      "amount": -50.0,
+      "type": "debit",
+      "balance_after": 6527024.21
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_75",
+      "date": "2024-11-15",
+      "description": "OUTWARD TRANSFER (N) TO GUARANTY TRUST BANK PLC OLOUDAMILARE EBENIZA INTERPRTATION- GHSCS NOVEMBER 13-15TH/000023241115171439002129587531",
+      "amount": -1237500.0,
+      "type": "debit",
+      "balance_after": 5289524.21
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_76",
+      "date": "2024-11-15",
+      "description": "COMMISSION TO GUARANTY TRUST BANK PLC OLOUDAMILARE EBENIZA INTERPRTATION- GHSCS NOVEMBER 13-15TH/000023241115171439002129587531",
+      "amount": -50.0,
+      "type": "debit",
+      "balance_after": 5289474.21
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_77",
+      "date": "2024-11-15",
+      "description": "VAT TO GUARANTY TRUST BANK PLC OLOUDAMILARE EBENIZA INTERPRTATION- GHSCS NOVEMBER 13-15TH/000023241115171439002129587531",
+      "amount": -3.75,
+      "type": "debit",
+      "balance_after": 5289470.46
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_78",
+      "date": "2024-11-15",
+      "description": "OUTWARD TRANSFER (N) TO GUARANTY TRUST BANK PLC EKURI EZEKIEL EFFA BALANCE FEES FOR INTERPRTATION- GHSCS NOVEMBER 13-15TH/000023241115171659002129587914",
+      "amount": -987500.0,
+      "type": "debit",
+      "balance_after": 4301970.46
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_79",
+      "date": "2024-11-15",
+      "description": "COMMISSION TO GUARANTY TRUST BANK PLC EKURI EZEKIEL EFFA BALANCE FEES FOR INTERPRTATION- GHSCS NOVEMBER 13-15TH/000023241115171659002129587914",
+      "amount": -50.0,
+      "type": "debit",
+      "balance_after": 4301920.46
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_80",
+      "date": "2024-11-15",
+      "description": "VAT TO GUARANTY TRUST BANK PLC | EKURI EZEKIEL EFFA BALANCE FEES FOR INTERPRTATION- GHSCS NOVEMBER 13-15TH/000023241115171659002129587914",
+      "amount": -3.75,
+      "type": "debit",
+      "balance_after": 4301916.71
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_81",
+      "date": "2024-11-15",
+      "description": "OUTWARD TRANSFER (N) TO FIRST BANK OF NIGERIA | KALU CHRIS EMMANUEL FEES FOR INTERPRTATION- GHSCS NOVEMBER 13-15TH/000023241115172545002129589157",
+      "amount": -510000.0,
+      "type": "debit",
+      "balance_after": 3791916.71
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_82",
+      "date": "2024-11-15",
+      "description": "COMMISSION TO FIRST BANK OF NIGERIA | KALU CHRIS EMMANUEL FEES FOR INTERPRTATION- GHSCS NOVEMBER 13-15TH/000023241115172545002129589157",
+      "amount": -50.0,
+      "type": "debit",
+      "balance_after": 3791866.71
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_83",
+      "date": "2024-11-15",
+      "description": "VAT TO FIRST BANK OF NIGERIA | KALU CHRIS EMMANUEL FEES FOR INTERPRTATION- GHSCS NOVEMBER 13-15TH/000023241115172545002129589157",
+      "amount": -3.75,
+      "type": "debit",
+      "balance_after": 3791862.96
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_84",
+      "date": "2024-11-15",
+      "description": "OUTWARD TRANSFER (N) TO GTBANK PLC | BROWN JOSEPH EBONYI PART FEES FOR INTERPRETING EQUIPMENT GHSCS NOVEMBER 13-15TH/000023241115173104002129589915",
+      "amount": -3000000.0,
+      "type": "debit",
+      "balance_after": 791862.96
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_85",
+      "date": "2024-11-15",
+      "description": "COMMISSION TO GTBANK PLC | BROWN JOSEPH EBONYI PART FEES FOR INTERPRETING EQUIPMENT GHSCS NOVEMBER 13-15TH/000023241115173104002129589915",
+      "amount": -50.0,
+      "type": "debit",
+      "balance_after": 791812.96
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_86",
+      "date": "2024-11-15",
+      "description": "VAT TO GTBANK PLC | BROWN JOSEPH EBONYI PART FEES FOR INTERPRETING EQUIPMENT GHSCS NOVEMBER 13-15TH/000023241115173104002129589915",
+      "amount": -3.75,
+      "type": "debit",
+      "balance_after": 791809.21
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_87",
+      "date": "2024-11-15",
+      "description": "OUTWARD TRANSFER (N) TO FIRST BANK OF NIGERIA PLC | AROKOYO ORILOYE CAESER VILLAGE REACH INTERPRTATION EQUIPMENT NOV 12TH/000023241115175717002129593966",
+      "amount": -300000.0,
+      "type": "debit",
+      "balance_after": 491809.21
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_88",
+      "date": "2024-11-15",
+      "description": "COMMISSION TO FIRST BANK OF NIGERIA PLC | AROKOYO ORILOYE CAESER VILLAGE REACH INTERPRTATION EQUIPMENT NOV 12TH/000023241115175717002129593966",
+      "amount": -50.0,
+      "type": "debit",
+      "balance_after": 491759.21
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_89",
+      "date": "2024-11-15",
+      "description": "VAT TO FIRST BANK OF NIGERIA PLC | AROKOYO ORILOYE CAESER VILLAGE REACH INTERPRTATION EQUIPMENT NOV 12TH/000023241115175717002129593966",
+      "amount": -3.75,
+      "type": "debit",
+      "balance_after": 491755.46
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_90",
+      "date": "2024-11-18",
+      "description": "REVERSAL OF ENTRY 000023241115171439002129587531:TOGUARANTYTRUS TBANKPLC|OLOUDAMILAREEBENIZAINTERPRTATI ON-",
+      "amount": 53.75,
+      "type": "credit",
+      "balance_after": 491809.21
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_91",
+      "date": "2024-11-18",
+      "description": "REVERSAL OF ENTRY 000023241115171439002129587531:TOGUARANTYTRUS TBANKPLC|OLOUDAMILAREEBENIZAINTERPRTATI ON-",
+      "amount": 1237500.0,
+      "type": "credit",
+      "balance_after": 1729309.21
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_92",
+      "date": "2024-11-18",
+      "description": "REVERSAL OF ENTRY 000023241115171659002129587914:TOGUARANTYTRUS TBANKPLC|EKURIEZEKIELEFFABALANCEFEESFOR",
+      "amount": 53.75,
+      "type": "credit",
+      "balance_after": 1729362.96
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_93",
+      "date": "2024-11-18",
+      "description": "REVERSAL OF ENTRY 000023241115171659002129587914:TOGUARANTYTRUS TBANKPLC|EKURIEZEKIELEFFABALANCEFEESFOR",
+      "amount": 987500.0,
+      "type": "credit",
+      "balance_after": 2716862.96
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_94",
+      "date": "2024-11-18",
+      "description": "REVERSAL OF ENTRY 000023241115175717002129593966:TOFIRSTBANKOFNI GERIAPLC|AROKOYOORILOYECAESERVILLAGEREA",
+      "amount": 53.75,
+      "type": "credit",
+      "balance_after": 2716916.71
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_95",
+      "date": "2024-11-18",
+      "description": "REVERSAL OF ENTRY 000023241115175717002129593966:TOFIRSTBANKOFNI GERIAPLC|AROKOYOORILOYECAESERVILLAGEREA",
+      "amount": 300000.0,
+      "type": "credit",
+      "balance_after": 3016916.71
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_96",
+      "date": "2024-11-18",
+      "description": "REVERSAL OF ENTRY 000023241115172545002129589157:TOFIRSTBANKOFNI GERIA|KALUCHRISEMMANUELFEESFORINTERPRT",
+      "amount": 53.75,
+      "type": "credit",
+      "balance_after": 3016970.46
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_97",
+      "date": "2024-11-18",
+      "description": "REVERSAL OF ENTRY 000023241115172545002129589157:TOFIRSTBANKOFNI GERIA|KALUCHRISEMMANUELFEESFORINTERPRT",
+      "amount": 510000.0,
+      "type": "credit",
+      "balance_after": 3526970.46
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_98",
+      "date": "2024-11-18",
+      "description": "OUTWARD TRANSFER (N) TO ACCESS BANK NIGERIA LTD | EBENIZA OLUDAMILARE 13-15TH NOVEMBER GHSCS/000023241116142048002129683556",
+      "amount": -1237500.0,
+      "type": "debit",
+      "balance_after": 2289470.46
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_99",
+      "date": "2024-11-18",
+      "description": "COMMISSION TO ACCESS BANK NIGERIA LTD | EBENIZA OLUDAMILARE 13-15TH NOVEMBER GHSCS/000023241116142048002129683556",
+      "amount": -50.0,
+      "type": "debit",
+      "balance_after": 2289420.46
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_100",
+      "date": "2024-11-18",
+      "description": "VAT TO ACCESS BANK NIGERIA LTD | EBENIZA OLUDAMILARE 13-15TH NOVEMBER GHSCS/000023241116142048002129683556",
+      "amount": -3.75,
+      "type": "debit",
+      "balance_after": 2289416.71
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_101",
+      "date": "2024-11-18",
+      "description": "OUTWARD TRANSFER (N) TO FIRST CITY MONUMENT BANK | KALU CHRIS EMMANUEL 13-15TH NOVEMBER GHACS/000023241116142558002129684111",
+      "amount": -510000.0,
+      "type": "debit",
+      "balance_after": 1779416.71
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_102",
+      "date": "2024-11-18",
+      "description": "COMMISSION TO FIRST CITY MONUMENT BANK | KALU CHRIS EMMANUEL 13-15TH NOVEMBER GHACS/000023241116142558002129684111",
+      "amount": -50.0,
+      "type": "debit",
+      "balance_after": 1779366.71
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_103",
+      "date": "2024-11-18",
+      "description": "VAT TO FIRST CITY MONUMENT BANK | KALU CHRIS EMMANUEL 13-15TH NOVEMBER GHACS/000023241116142558002129684111",
+      "amount": -3.75,
+      "type": "debit",
+      "balance_after": 1779362.96
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_104",
+      "date": "2024-11-18",
+      "description": "OUTWARD TRANSFER (N) TO UNITED BANK FOR AFRICA | EKURI EZEKIEL EFFA 13TH -15TH NOVEMBER GHCS/000023241116143547002129685273",
+      "amount": -987500.0,
+      "type": "debit",
+      "balance_after": 791862.96
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_105",
+      "date": "2024-11-18",
+      "description": "COMMISSION TO UNITED BANK FOR AFRICA | EKURI EZEKIEL EFFA 13TH -15TH NOVEMBER GHCS/000023241116143547002129685273",
+      "amount": -50.0,
+      "type": "debit",
+      "balance_after": 791812.96
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_106",
+      "date": "2024-11-18",
+      "description": "VAT TO UNITED BANK FOR AFRICA | EKURI EZEKIEL EFFA 13TH -15TH NOVEMBER GHCS/000023241116143547002129685273",
+      "amount": -3.75,
+      "type": "debit",
+      "balance_after": 791809.21
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_107",
+      "date": "2024-11-18",
+      "description": "OUTWARD TRANSFER (N) TO GUARANTY TRUST BANK PLC | SUINNER FEIGN BIOLA FUEL/000023241116144526002129686346",
+      "amount": -30000.0,
+      "type": "debit",
+      "balance_after": 761809.21
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_108",
+      "date": "2024-11-18",
+      "description": "COMMISSION TO GUARANTY TRUST BANK PLC | SUINNER FEIGN BIOLA FUEL/000023241116144526002129686346",
+      "amount": -25.0,
+      "type": "debit",
+      "balance_after": 761784.21
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_109",
+      "date": "2024-11-18",
+      "description": "VAT TO GUARANTY TRUST BANK PLC | SUINNER FEIGN BIOLA FUEL/000023241116144526002129686346",
+      "amount": -1.88,
+      "type": "debit",
+      "balance_after": 761782.33
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_110",
+      "date": "2024-11-18",
+      "description": "OUTWARD TRANSFER (N) TO FIRST BANK OF NIGERIA PLC | AROKOYO ORILOYE CAESER VILLAGE REACH INTERPRETERS EQUIPMENT- 12TH NOVEMBER/000023241116185638002129715692",
+      "amount": -300000.0,
+      "type": "debit",
+      "balance_after": 461782.33
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_111",
+      "date": "2024-11-18",
+      "description": "COMMISSION TO FIRST BANK OF NIGERIA PLC | AROKOYO ORILOYE CAESER VILLAGE REACH INTERPRETERS EQUIPMENT- 12TH NOVEMBER/000023241116185638002129715692",
+      "amount": -50.0,
+      "type": "debit",
+      "balance_after": 461732.33
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_112",
+      "date": "2024-11-18",
+      "description": "VAT TO FIRST BANK OF NIGERIA PLC | AROKOYO ORILOYE CAESER VILLAGE REACH INTERPRETERS EQUIPMENT- 12TH NOVEMBER/000023241116185638002129715692",
+      "amount": -3.75,
+      "type": "debit",
+      "balance_after": 461728.58
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_113",
+      "date": "2024-11-18",
+      "description": "OUTWARD TRANSFER (N) TO OPAY | KENECHUKWU BENEDICT OLUMIDE LOGISITCS SUPPORT/000023241116190519002129716770",
+      "amount": -30000.0,
+      "type": "debit",
+      "balance_after": 431728.58
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_114",
+      "date": "2024-11-18",
+      "description": "COMMISSION TO OPAY | KENECHUKWU BENEDICT OLUMIDE LOGISITCS SUPPORT/000023241116190519002129716770",
+      "amount": -25.0,
+      "type": "debit",
+      "balance_after": 431703.58
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_115",
+      "date": "2024-11-18",
+      "description": "VAT TO OPAY | KENECHUKWU BENEDICT OLUMIDE LOGISITCS SUPPORT/000023241116190519002129716770",
+      "amount": -1.88,
+      "type": "debit",
+      "balance_after": 431701.7
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_116",
+      "date": "2024-11-18",
+      "description": "OUTWARD TRANSFER (N) TO ACCESS BANK NIGERIA LTD | ADAEZE JAELOLAJUMOKE EGBOH LOGISTICS SUPPORT/000023241116190957002129717297",
+      "amount": -30000.0,
+      "type": "debit",
+      "balance_after": 401701.7
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_117",
+      "date": "2024-11-18",
+      "description": "COMMISSION TO ACCESS BANK NIGERIA LTD | ADAEZE JAELOLAJUMOKE EGBOH LOGISTICS SUPPORT/000023241116190957002129717297",
+      "amount": -25.0,
+      "type": "debit",
+      "balance_after": 401676.7
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_118",
+      "date": "2024-11-18",
+      "description": "VAT TO ACCESS BANK NIGERIA LTD | ADAEZE JAELOLAJUMOKE EGBOH LOGISTICS SUPPORT/000023241116190957002129717297",
+      "amount": -1.88,
+      "type": "debit",
+      "balance_after": 401674.82
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_119",
+      "date": "2024-11-18",
+      "description": "OUTWARD TRANSFER (N) TO GUARANTY TRUST BANK PLC | SUINNER FEIGN BIOLA COTONOU BUS FARE/000023241118145557002129880534",
+      "amount": -100000.0,
+      "type": "debit",
+      "balance_after": 301674.82
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_120",
+      "date": "2024-11-18",
+      "description": "COMMISSION TO GUARANTY TRUST BANK PLC | SUINNER FEIGN BIOLA COTONOU BUS FARE/000023241118145557002129880534",
+      "amount": -50.0,
+      "type": "debit",
+      "balance_after": 301624.82
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_121",
+      "date": "2024-11-18",
+      "description": "VAT TO GUARANTY TRUST BANK PLC | SUINNER FEIGN BIOLA COTONOU BUS",
+      "amount": -3.75,
+      "type": "debit",
+      "balance_after": 301621.07
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_122",
+      "date": "2024-11-19",
+      "description": "OUTWARD TRANSFER (N) TO GUARANTY TRUST BANK PLC | SUINNER FEIGN BIOLA LOGISTICS - COTONOU/000023241119222552002130109662",
+      "amount": -50000.0,
+      "type": "debit",
+      "balance_after": 251621.07
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_123",
+      "date": "2024-11-19",
+      "description": "COMMISSION TO GUARANTY TRUST BANK PLC | SUINNER FEIGN BIOLA LOGISTICS - COTONOU/000023241119222552002130109662",
+      "amount": -25.0,
+      "type": "debit",
+      "balance_after": 251596.07
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_124",
+      "date": "2024-11-19",
+      "description": "VAT TO GUARANTY TRUST BANK PLC | SUINNER FEIGN BIOLA LOGISTICS - COTONOU/000023241119222552002130109662",
+      "amount": -1.88,
+      "type": "debit",
+      "balance_after": 251594.19
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_125",
+      "date": "2024-11-21",
+      "description": "OUTWARD TRANSFER (N) TO GUARANTY TRUST BANK PLC | SUINNER FEIGN BIOLA LOGISTICS / COTONOU/000023241121074107002130266556",
+      "amount": -50000.0,
+      "type": "debit",
+      "balance_after": 201594.19
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_126",
+      "date": "2024-11-21",
+      "description": "COMMISSION TO GUARANTY TRUST BANK PLC | SUINNER FEIGN BIOLA LOGISTICS / COTONOU/000023241121074107002130266556",
+      "amount": -25.0,
+      "type": "debit",
+      "balance_after": 201569.19
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_127",
+      "date": "2024-11-21",
+      "description": "VAT TO GUARANTY TRUST BANK PLC | SUINNER FEIGN BIOLA LOGISTICS / COTONOU/000023241121074107002130266556",
+      "amount": -1.88,
+      "type": "debit",
+      "balance_after": 201567.31
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_128",
+      "date": "2024-11-26",
+      "description": "INWARD TRANSFER (N) FROM ZENITH/ HUGOVICE LEKKI ENTERPRISE-LINGUATOPIA/00001524112612401500000 2662940",
+      "amount": 2255500.0,
+      "type": "credit",
+      "balance_after": 2457067.31
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_129",
+      "date": "2024-11-26",
+      "description": "ELECTRONIC MONEY TRANSFER LEVY FROM ZENITH/ HUGOVICE LEKKI ENTERPRISE-LINGUATOPIA/00001524112612401500000 2662940",
+      "amount": -50.0,
+      "type": "debit",
+      "balance_after": 2457017.31
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_130",
+      "date": "2024-11-26",
+      "description": "OUTWARD TRANSFER (N) TO FIRST BANK OF NIGERIA PLC | AROKOYO ORILOYE CAESER BALANCE PAYMENT - GHSC 2024/000023241126124159002131034759",
+      "amount": -925000.0,
+      "type": "debit",
+      "balance_after": 1532017.31
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_131",
+      "date": "2024-11-26",
+      "description": "COMMISSION TO FIRST BANK OF NIGERIA PLC | AROKOYO ORILOYE CAESER BALANCE PAYMENT - GHSC 2024/000023241126124159002131034759",
+      "amount": -50.0,
+      "type": "debit",
+      "balance_after": 1531967.31
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_132",
+      "date": "2024-11-26",
+      "description": "VAT TO FIRST BANK OF NIGERIA PLC | AROKOYO ORILOYE CAESER BALANCE PAYMENT - GHSC 2024/000023241126124159002131034759",
+      "amount": -3.75,
+      "type": "debit",
+      "balance_after": 1531963.56
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_133",
+      "date": "2024-11-26",
+      "description": "OUTWARD TRANSFER (N) TO GUARANTY TRUST BANK PLC | BROWN JOSEPH EBONYI BALANCE PAYMENT GHSC 2024/000023241126124330002131035020",
+      "amount": -900000.0,
+      "type": "debit",
+      "balance_after": 631963.56
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_134",
+      "date": "2024-11-26",
+      "description": "COMMISSION TO GUARANTY TRUST BANK PLC | BROWN JOSEPH EBONYI BALANCE PAYMENT GHSC 2024/000023241126124330002131035020",
+      "amount": -50.0,
+      "type": "debit",
+      "balance_after": 631913.56
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_135",
+      "date": "2024-11-26",
+      "description": "VAT TO GUARANTY TRUST BANK PLC | BROWN JOSEPH EBONYI BALANCE PAYMENT GHSC 2024/000023241126124330002131035020",
+      "amount": -3.75,
+      "type": "debit",
+      "balance_after": 631909.81
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_136",
+      "date": "2024-11-26",
+      "description": "OUTWARD TRANSFER (N) TO UNITED BANK FOR AFRICA PLC EKURI EZEKIEL EFFA BALANCE PAYMENT GHSCS 2024/000023241126124518002131035335",
+      "amount": -412500.0,
+      "type": "debit",
+      "balance_after": 219409.81
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_137",
+      "date": "2024-11-26",
+      "description": "COMMISSION TO UNITED BANK FOR AFRICA PLC EKURI EZEKIEL EFFA BALANCE PAYMENT GHSCS 2024/000023241126124518002131035335",
+      "amount": -50.0,
+      "type": "debit",
+      "balance_after": 219359.81
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_138",
+      "date": "2024-11-26",
+      "description": "VAT TO UNITED BANK FOR AFRICA PLC EKURI EZEKIEL EFFA BALANCE PAYMENT GHSCS 2024/000023241126124518002131035335",
+      "amount": -3.75,
+      "type": "debit",
+      "balance_after": 219356.06
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_139",
+      "date": "2024-11-26",
+      "description": "INWARD TRANSFER(H) FROM GTBANK/SUINNER FEIGN BIOLA/NIP TRANSFER TO LINGUATOPIA INTERNATIONAL. 000013241126163947000174934240/0000132411261639470 00174934240",
+      "amount": 41425.0,
+      "type": "credit",
+      "balance_after": 260781.06
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_140",
+      "date": "2024-11-26",
+      "description": "ELECTRONIC MONEY TRANSFER LEVY FROM GTBANK/SUINNER FEIGN BIOLA/NIP TRANSFER TO LINGUATOPIA INTERNATIONAL. 000013241126163947000174934240/0000132411261639470 00174934240",
+      "amount": -50.0,
+      "type": "debit",
+      "balance_after": 260731.06
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_141",
+      "date": "2024-11-26",
+      "description": "REVERSAL OF ENTRY 000023241126124159002131034759:TOFIRSTBANKOFNI",
+      "amount": 925000.0,
+      "type": "credit",
+      "balance_after": 1185731.06
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_142",
+      "date": "2024-11-26",
+      "description": "REVERSAL OF ENTRY 000023241126124159002131034759:TOFIRSTBANKOFNI GERIAPLC|AROKOYOORILOYECAESERBALANCEPA Y",
+      "amount": 53.75,
+      "type": "credit",
+      "balance_after": 1185784.81
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_143",
+      "date": "2024-11-26",
+      "description": "OUTWARD TRANSFER (N) TO FIRST BANK OF NIGERIA PLC AROKOYO ORILOYE CAESER BALANCE PAYMENT- SIS EQUIPMENT GHSC/000023241126174435002131092669",
+      "amount": -925000.0,
+      "type": "debit",
+      "balance_after": 260784.81
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_144",
+      "date": "2024-11-26",
+      "description": "COMMISSION TO FIRST BANK OF NIGERIA PLC AROKOYO ORILOYE CAESER BALANCE PAYMENT- SIS EQUIPMENT GHSC/000023241126174435002131092669",
+      "amount": -50.0,
+      "type": "debit",
+      "balance_after": 260734.81
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_145",
+      "date": "2024-11-26",
+      "description": "VAT TO FIRST BANK OF NIGERIA PLC AROKOYO ORILOYE CAESER BALANCE PAYMENT- SIS EQUIPMENT GHSC/000023241126174435002131092669",
+      "amount": -3.75,
+      "type": "debit",
+      "balance_after": 260731.06
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_146",
+      "date": "2024-11-28",
+      "description": "INWARD TRANSFER (N) FROM ZENITH/ MOYOSOREOLUWA- DARASIMI OGUNSEINDE/000015241128073056000000593157",
+      "amount": 144000.0,
+      "type": "credit",
+      "balance_after": 404731.06
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_147",
+      "date": "2024-11-28",
+      "description": "ELECTRONIC MONEY TRANSFER LEVY FROM ZENITH/ MOYOSOREOLUWA- DARASIMI OGUNSEINDE/000015241128073056000000593157",
+      "amount": -50.0,
+      "type": "debit",
+      "balance_after": 404681.06
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_148",
+      "date": "2024-11-29",
+      "description": "OUTWARD TRANSFER (N) TO GUARANTY TRUST BANK PLC | EKEOMA CHIOMA IGBO CLASSES NOVEMBER PAYMENT/000023241129114524002131550324",
+      "amount": -80000.0,
+      "type": "debit",
+      "balance_after": 324681.06
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_149",
+      "date": "2024-11-29",
+      "description": "COMMISSION TO GUARANTY TRUST BANK PLC | EKEOMA CHIOMA IGBO CLASSES NOVEMBER PAYMENT/000023241129114524002131550324",
+      "amount": -50.0,
+      "type": "debit",
+      "balance_after": 324631.06
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_150",
+      "date": "2024-11-29",
+      "description": "VAT TO GUARANTY TRUST BANK PLC | EKEOMA CHIOMA IGBO CLASSES NOVEMBER PAYMENT/000023241129114524002131550324",
+      "amount": -3.75,
+      "type": "debit",
+      "balance_after": 324627.31
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_151",
+      "date": "2024-11-29",
+      "description": "OUTWARD TRANSFER (N) TO STERLING BANK PLC. | OLATUNJI OLABOSIPO ADEKALA SEYEMI AND OBIS NOVEMBER PAYMENT/000023241129115122002131551440",
+      "amount": -60000.0,
+      "type": "debit",
+      "balance_after": 264627.31
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_152",
+      "date": "2024-11-29",
+      "description": "COMMISSION TO STERLING BANK PLC. | OLATUNJI OLABOSIPO ADEKALA SEYEMI AND OBIS NOVEMBER PAYMENT/000023241129115122002131551440",
+      "amount": -50.0,
+      "type": "debit",
+      "balance_after": 264577.31
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_153",
+      "date": "2024-11-29",
+      "description": "VAT TO STERLING BANK PLC. | OLATUNJI OLABOSIPO ADEKALA SEYEMI AND OBIS NOVEMBER PAYMENT/000023241129115122002131551440",
+      "amount": -3.75,
+      "type": "debit",
+      "balance_after": 264573.56
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_154",
+      "date": "2024-11-29",
+      "description": "29-11-2024 MISC. SMS ALERT CHARGE FOR 1ST - 29THNOV 2024",
+      "amount": -240.0,
+      "type": "debit",
+      "balance_after": 264333.56
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_155",
+      "date": "2024-12-02",
+      "description": "OUTWARD TRANSFER (N) TO GUARANTY TRUST BANK PLC | SUINNER FEIGN BIOLA FUEL/000023241130160215002131801993",
+      "amount": -50000.0,
+      "type": "debit",
+      "balance_after": 214333.56
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_156",
+      "date": "2024-12-02",
+      "description": "COMMISSION TO GUARANTY TRUST BANK PLC | SUINNER FEIGN BIOLA FUEL/000023241130160215002131801993",
+      "amount": -25.0,
+      "type": "debit",
+      "balance_after": 214308.56
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_157",
+      "date": "2024-12-02",
+      "description": "VAT TO GUARANTY TRUST BANK PLC | SUINNER FEIGN BIOLA FUEL/000023241130160215002131801993",
+      "amount": -1.88,
+      "type": "debit",
+      "balance_after": 214306.68
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_158",
+      "date": "2024-12-02",
+      "description": "OUTWARD TRANSFER (N) TO STERLING BANK PLC. | OLATUNJI OLABOSIPO ADEKALA VI/ IKOYI/ ONLINE CLASSES- NOVEMBER PAYMENT 2024/000023241130234900002131872889",
+      "amount": -80000.0,
+      "type": "debit",
+      "balance_after": 134306.68
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_159",
+      "date": "2024-12-02",
+      "description": "COMMISSION TO STERLING BANK PLC. | OLATUNJI OLABOSIPO ADEKALA VI/ IKOYI/ ONLINE CLASSES- NOVEMBER PAYMENT 2024/000023241130234900002131872889",
+      "amount": -50.0,
+      "type": "debit",
+      "balance_after": 134256.68
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_160",
+      "date": "2024-12-02",
+      "description": "VAT TO STERLING BANK PLC. | OLATUNJI OLABOSIPO ADEKALA VI/ IKOYI/ ONLINE CLASSES- NOVEMBER PAYMENT 2024/000023241130234900002131872889",
+      "amount": -3.75,
+      "type": "debit",
+      "balance_after": 134252.93
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_161",
+      "date": "2024-12-30",
+      "description": "COMMISSION TO GUARANTY TRUST BANK PLC | SUINNER FEIGN BIOLA LOAN/000023241228154910002135659314",
+      "amount": -50.0,
+      "type": "debit",
+      "balance_after": 6506007.66
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_162",
+      "date": "2024-12-30",
+      "description": "VAT TO GUARANTY TRUST BANK PLC | SUINNER FEIGN BIOLA LOAN/000023241228154910002135659314",
+      "amount": -3.75,
+      "type": "debit",
+      "balance_after": 6506003.91
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_163",
+      "date": "2024-12-30",
+      "description": "OUTWARD TRANSFER (N) TO GUARANTY TRUST BANK PLC | SUINNER FEIGN BIOLA FUEL/000023241229122140002135738369",
+      "amount": -50000.0,
+      "type": "debit",
+      "balance_after": 6456003.91
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_164",
+      "date": "2024-12-30",
+      "description": "COMMISSION TO GUARANTY TRUST BANK PLC | SUINNER FEIGN BIOLA FUEL/000023241229122140002135738369",
+      "amount": -25.0,
+      "type": "debit",
+      "balance_after": 6455978.91
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_165",
+      "date": "2024-12-30",
+      "description": "VAT TO GUARANTY TRUST BANK PLC | SUINNER FEIGN BIOLA FUEL/000023241229122140002135738369",
+      "amount": -1.88,
+      "type": "debit",
+      "balance_after": 6455977.03
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_166",
+      "date": "2024-12-30",
+      "description": "30-12-2024 MISC. STAMP DUTY CHARGE SEPT 1 TO DEC 13 2024 | 30-12-2024 MISC. STAMP DUTY CHARGE SEPT 1 TO DEC 13 2024",
+      "amount": -50.0,
+      "type": "debit",
+      "balance_after": 6455927.03
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_167",
+      "date": "2024-12-30",
+      "description": "OUTWARD TRANSFER (N) TO GUARANTY TRUST BANK PLC | SUINNER FEIGN BIOLA LOAN/000023241230113101002135829562",
+      "amount": -50000.0,
+      "type": "debit",
+      "balance_after": 6405927.03
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_168",
+      "date": "2024-12-30",
+      "description": "COMMISSION TO GUARANTY TRUST BANK PLC | SUINNER FEIGN BIOLA LOAN/000023241230113101002135829562",
+      "amount": -25.0,
+      "type": "debit",
+      "balance_after": 6405902.03
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_169",
+      "date": "2024-12-30",
+      "description": "VAT TO GUARANTY TRUST BANK PLC | SUINNER FEIGN BIOLA LOAN/000023241230113101002135829562",
+      "amount": -1.88,
+      "type": "debit",
+      "balance_after": 6405900.15
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_170",
+      "date": "2024-12-31",
+      "description": "OUTWARD TRANSFER (N) TO GTBANK PLC |OWUNA EMMANUEL INALEGWU FLAT VIEWING/000023241231150520002135998935",
+      "amount": -20000.0,
+      "type": "debit",
+      "balance_after": 6385900.15
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_171",
+      "date": "2024-12-31",
+      "description": "COMMISSION TO GTBANK PLC |OWUNA EMMANUEL INALEGWU FLAT VIEWING/000023241231150520002135998935",
+      "amount": -25.0,
+      "type": "debit",
+      "balance_after": 6385875.15
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_172",
+      "date": "2024-12-31",
+      "description": "VAT TO GTBANK PLC |OWUNAEMMANUEL INALEGWU FLAT VIEWING/000023241231150520002135998935",
+      "amount": -1.88,
+      "type": "debit",
+      "balance_after": 6385873.27
+    },
+    {
+      "transaction_id": "txn_doc_20251114_105212_173",
+      "date": "2024-12-31",
+      "description": "MISC. SMS ALERT CHARGE FOR 1ST - 31STDEC 2024",
+      "amount": -152.0,
+      "type": "debit",
+      "balance_after": 6385721.27
+    }
+  ],
+  "metadata": {
+    "extractor": "docling",
+    "refiner": "gemini-2.0-flash",
+    "processing_chunks": 24,
+    "ingestion_timestamp": "2025-11-14T10:52:12.066836"
+  }
+}

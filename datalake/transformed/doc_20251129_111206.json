@@ -1,0 +1,372 @@
+{
+  "document_id": "doc_20251129_111206",
+  "document_type": "bank_statement",
+  "source_system": "docetl",
+  "ingestion_timestamp": "2025-11-29T11:12:06.502836",
+  "account": {
+    "account_number": "138****023",
+    "account_holder": "OLANREWAJU AKOREDE OLATUNJI",
+    "bank_name": "ACCESS BANK PLC"
+  },
+  "statement_period": {
+    "start_date": "2024-12-01",
+    "end_date": "2024-12-31"
+  },
+  "balances": {
+    "opening_balance": 7155.39,
+    "closing_balance": 557.38,
+    "currency": "NGN"
+  },
+  "transactions": [
+    {
+      "transaction_id": "txn_doc_20251129_111206_0",
+      "date": "2024-12-01",
+      "description": "TRF//FRM OLANREWAJU AKOREDE OLATUNJI TO RECTUP LIMITED - C03",
+      "amount": -2510.75,
+      "type": "debit",
+      "balance_after": 4644.64
+    },
+    {
+      "transaction_id": "txn_doc_20251129_111206_1",
+      "date": "2024-12-03",
+      "description": "MTN/DebitSessionCharge/MenuTelcoFeefor2348147 179014",
+      "amount": -6.98,
+      "type": "debit",
+      "balance_after": 4637.66
+    },
+    {
+      "transaction_id": "txn_doc_20251129_111206_2",
+      "date": "2024-12-03",
+      "description": "901 Data purchase/+2348147179014/USSD544f4061bc87bdd 4e8393e2c",
+      "amount": -600.0,
+      "type": "debit",
+      "balance_after": 4037.66
+    },
+    {
+      "transaction_id": "txn_doc_20251129_111206_3",
+      "date": "2024-12-04",
+      "description": "TRF//FRM OLANREWAJU AKOREDE OLATUNJI TO sunday benjamin bamikole- C03",
+      "amount": -2210.75,
+      "type": "debit",
+      "balance_after": 1826.91
+    },
+    {
+      "transaction_id": "txn_doc_20251129_111206_4",
+      "date": "2024-12-04",
+      "description": "TRF//FRM OLANREWAJU AKOREDE OLATUNJI TO JEREMIAH CHIDIEBERE IGWE- B99",
+      "amount": -1610.75,
+      "type": "debit",
+      "balance_after": 216.16
+    },
+    {
+      "transaction_id": "txn_doc_20251129_111206_5",
+      "date": "2024-12-04",
+      "description": "NIP Transfer to OLANREWAJU AKOREDE OLATUNJI. 000013241204204710000011934221",
+      "amount": 1000.0,
+      "type": "credit",
+      "balance_after": 1216.16
+    },
+    {
+      "transaction_id": "txn_doc_20251129_111206_6",
+      "date": "2024-12-04",
+      "description": "TRF//FRM OLANREWAJU AKOREDE OLATUNJI TO RECTUP LIMITED - C03",
+      "amount": -710.75,
+      "type": "debit",
+      "balance_after": 505.41
+    },
+    {
+      "transaction_id": "txn_doc_20251129_111206_7",
+      "date": "2024-12-05",
+      "description": "MTN/DebitSessionCharge/MenuTelcoFeefor2348147 179014",
+      "amount": -6.98,
+      "type": "debit",
+      "balance_after": 498.43
+    },
+    {
+      "transaction_id": "txn_doc_20251129_111206_8",
+      "date": "2024-12-06",
+      "description": "YETUNDE MARY OLUBODE/ACCESS BANK-",
+      "amount": 10000.0,
+      "type": "credit",
+      "balance_after": 10498.43
+    },
+    {
+      "transaction_id": "txn_doc_20251129_111206_9",
+      "date": "2024-12-07",
+      "description": "MTN/DebitSessionCharge/MenuTelcoFeefor2348147 179014",
+      "amount": -6.98,
+      "type": "debit",
+      "balance_after": 10491.45
+    },
+    {
+      "transaction_id": "txn_doc_20251129_111206_10",
+      "date": "2024-12-07",
+      "description": "MTN/DebitSessionCharge/MenuTelcoFeefor2348147 179014",
+      "amount": -6.98,
+      "type": "debit",
+      "balance_after": 10484.47
+    },
+    {
+      "transaction_id": "txn_doc_20251129_111206_11",
+      "date": "2024-12-07",
+      "description": "901 Data purchase/+2348147179014/USSDaf5d4453a27937f7 8c6bbcde",
+      "amount": -600.0,
+      "type": "debit",
+      "balance_after": 9884.47
+    },
+    {
+      "transaction_id": "txn_doc_20251129_111206_12",
+      "date": "2024-12-07",
+      "description": "SMS Alert Fee-29/10-28/11/2024 + VAT",
+      "amount": -6.71,
+      "type": "debit",
+      "balance_after": 9877.76
+    },
+    {
+      "transaction_id": "txn_doc_20251129_111206_13",
+      "date": "2024-12-07",
+      "description": "FGN ELECTRONIC MONEY TRANSFER LEVY FOR 1 TXNS AND CHARGE 50",
+      "amount": -50.0,
+      "type": "debit",
+      "balance_after": 9827.76
+    },
+    {
+      "transaction_id": "txn_doc_20251129_111206_14",
+      "date": "2024-12-08",
+      "description": "MTN/DebitSessionCharge/MenuTelcoFeefor2348147 179014",
+      "amount": -6.98,
+      "type": "debit",
+      "balance_after": 9820.78
+    },
+    {
+      "transaction_id": "txn_doc_20251129_111206_15",
+      "date": "2024-12-08",
+      "description": "MTN/DebitSessionCharge/MenuTelcoFeefor2348147 179014",
+      "amount": -6.98,
+      "type": "debit",
+      "balance_after": 9813.8
+    },
+    {
+      "transaction_id": "txn_doc_20251129_111206_16",
+      "date": "2024-12-08",
+      "description": "901 Data purchase/+2348147179014/USSD9c754e4d8d988a1 057772aba",
+      "amount": -600.0,
+      "type": "debit",
+      "balance_after": 9213.8
+    },
+    {
+      "transaction_id": "txn_doc_20251129_111206_17",
+      "date": "2024-12-08",
+      "description": "TRF//FRM OLANREWAJU AKOREDE OLATUNJI TO BENJAMIN NOSA DICKSON- C03",
+      "amount": -3010.75,
+      "type": "debit",
+      "balance_after": 6203.05
+    },
+    {
+      "transaction_id": "txn_doc_20251129_111206_18",
+      "date": "2024-12-09",
+      "description": "901 Data purchase/+2348147179014/USSD5c274defb9fa1457 4930fccc",
+      "amount": -600.0,
+      "type": "debit",
+      "balance_after": 5589.09
+    },
+    {
+      "transaction_id": "txn_doc_20251129_111206_19",
+      "date": "2024-12-09",
+      "description": "MTN/DebitSessionCharge/MenuTelcoFeefor2348147 179014",
+      "amount": -6.98,
+      "type": "debit",
+      "balance_after": 6196.07
+    },
+    {
+      "transaction_id": "txn_doc_20251129_111206_20",
+      "date": "2024-12-09",
+      "description": "MTN/DebitSessionCharge/MenuTelcoFeefor2348147 179014",
+      "amount": -6.98,
+      "type": "debit",
+      "balance_after": 6189.09
+    },
+    {
+      "transaction_id": "txn_doc_20251129_111206_21",
+      "date": "2024-12-10",
+      "description": "TRF//FRM OLANREWAJU AKOREDE OLATUNJI TO Mavdav Global Resources Nig Ltd - NNPC Dopemu- C39",
+      "amount": -5010.75,
+      "type": "debit",
+      "balance_after": 578.34
+    },
+    {
+      "transaction_id": "txn_doc_20251129_111206_22",
+      "date": "2024-12-13",
+      "description": "MTN/DebitSessionCharge/MenuTelcoFeefor2348147 179014",
+      "amount": -6.98,
+      "type": "debit",
+      "balance_after": 571.36
+    },
+    {
+      "transaction_id": "txn_doc_20251129_111206_23",
+      "date": "2024-12-13",
+      "description": "901 Data purchase/+2348147179014/USSD93044f869c84e90 df555197c",
+      "amount": -100.0,
+      "type": "debit",
+      "balance_after": 471.36
+    },
+    {
+      "transaction_id": "txn_doc_20251129_111206_24",
+      "date": "2024-12-20",
+      "description": "MTN/DebitSessionCharge/MenuTelcoFeefor2348147 179014",
+      "amount": -6.98,
+      "type": "debit",
+      "balance_after": 464.38
+    },
+    {
+      "transaction_id": "txn_doc_20251129_111206_25",
+      "date": "2024-12-20",
+      "description": "MTN/DebitSessionCharge/MenuTelcoFeefor2348147 179014",
+      "amount": -6.98,
+      "type": "debit",
+      "balance_after": 457.4
+    },
+    {
+      "transaction_id": "txn_doc_20251129_111206_26",
+      "date": "2024-12-20",
+      "description": "TRF/Paid on 20th Dec 2024",
+      "amount": 626316.0,
+      "type": "credit",
+      "balance_after": 626773.4
+    },
+    {
+      "transaction_id": "txn_doc_20251129_111206_27",
+      "date": "2024-12-20",
+      "description": "TRF/null/TO YETUNDE MARY OLUBODE FROM OLANREWAJU AKOREDE OLATUNJI",
+      "amount": -600000.0,
+      "type": "debit",
+      "balance_after": 26773.4
+    },
+    {
+      "transaction_id": "txn_doc_20251129_111206_28",
+      "date": "2024-12-22",
+      "description": "TRF//FRM OLANREWAJU AKOREDE OLATUNJI TO NEPAL ENERGIES LIMITED - N E P A L ENERGIES EGBEDA- C39",
+      "amount": -5010.75,
+      "type": "debit",
+      "balance_after": 21762.65
+    },
+    {
+      "transaction_id": "txn_doc_20251129_111206_29",
+      "date": "2024-12-22",
+      "description": "TRSF/OLANREWAJU AKOREDE OLATUNJI/138***0023/YETUNDE MARY OLUBODE",
+      "amount": 10000.0,
+      "type": "credit",
+      "balance_after": 31762.65
+    },
+    {
+      "transaction_id": "txn_doc_20251129_111206_30",
+      "date": "2024-12-22",
+      "description": "TRF//FRM OLANREWAJU AKOREDE OLATUNJI TO ADEFOWOPE RAZAQ TAJUDEEN- 057",
+      "amount": -28026.88,
+      "type": "debit",
+      "balance_after": 3735.77
+    },
+    {
+      "transaction_id": "txn_doc_20251129_111206_31",
+      "date": "2024-12-23",
+      "description": "MTN/DebitSessionCharge/MenuTelcoFeefor2348147 179014",
+      "amount": -6.98,
+      "type": "debit",
+      "balance_after": 3728.79
+    },
+    {
+      "transaction_id": "txn_doc_20251129_111206_32",
+      "date": "2024-12-23",
+      "description": "TRF//FRM OLANREWAJU AKOREDE OLATUNJI TO KAYODE OLATUNDE- C03",
+      "amount": -2360.75,
+      "type": "debit",
+      "balance_after": 1354.08
+    },
+    {
+      "transaction_id": "txn_doc_20251129_111206_33",
+      "date": "2024-12-23",
+      "description": "MTN/DebitSessionCharge/MenuTelcoFeefor2348147 179014",
+      "amount": -6.98,
+      "type": "debit",
+      "balance_after": 3721.81
+    },
+    {
+      "transaction_id": "txn_doc_20251129_111206_34",
+      "date": "2024-12-23",
+      "description": "MTN/DebitSessionCharge/MenuTelcoFeefor2348147 179014",
+      "amount": -6.98,
+      "type": "debit",
+      "balance_after": 3714.83
+    },
+    {
+      "transaction_id": "txn_doc_20251129_111206_35",
+      "date": "2024-12-24",
+      "description": "MTN/DebitSessionCharge/MenuTelcoFeefor2348147 179014",
+      "amount": -6.98,
+      "type": "debit",
+      "balance_after": 1347.1
+    },
+    {
+      "transaction_id": "txn_doc_20251129_111206_36",
+      "date": "2024-12-24",
+      "description": "MTN/DebitSessionCharge/MenuTelcoFeefor2348147 179014",
+      "amount": -6.98,
+      "type": "debit",
+      "balance_after": 1340.12
+    },
+    {
+      "transaction_id": "txn_doc_20251129_111206_37",
+      "date": "2024-12-24",
+      "description": "MTN/DebitSessionCharge/MenuTelcoFeefor2348147 179014",
+      "amount": -6.98,
+      "type": "debit",
+      "balance_after": 1333.14
+    },
+    {
+      "transaction_id": "txn_doc_20251129_111206_38",
+      "date": "2024-12-24",
+      "description": "MTN/DebitSessionCharge/MenuTelcoFeefor2348147 179014",
+      "amount": -6.98,
+      "type": "debit",
+      "balance_after": 1326.16
+    },
+    {
+      "transaction_id": "txn_doc_20251129_111206_39",
+      "date": "2024-12-24",
+      "description": "MTN/DebitSessionCharge/MenuTelcoFeefor2348147 179014",
+      "amount": -6.98,
+      "type": "debit",
+      "balance_after": 1319.18
+    },
+    {
+      "transaction_id": "txn_doc_20251129_111206_40",
+      "date": "2024-12-24",
+      "description": "901 Data purchase/+2348147179014/USSDf2664e6b947bac3f 26815793",
+      "amount": -600.0,
+      "type": "debit",
+      "balance_after": 719.18
+    },
+    {
+      "transaction_id": "txn_doc_20251129_111206_41",
+      "date": "2024-12-28",
+      "description": "FGN ELECTRONIC MONEY TRANSFER LEVY FOR 1 TXNS AND CHARGE 50",
+      "amount": -50.0,
+      "type": "debit",
+      "balance_after": 669.18
+    },
+    {
+      "transaction_id": "txn_doc_20251129_111206_42",
+      "date": "2024-12-30",
+      "description": "SMS Alert Fee-29/11-28/12/2024 + VAT",
+      "amount": -111.8,
+      "type": "debit",
+      "balance_after": 557.38
+    }
+  ],
+  "metadata": {
+    "extractor": "docling",
+    "refiner": "gemini-2.0-flash",
+    "processing_chunks": 3,
+    "ingestion_timestamp": "2025-11-29T11:12:06.502836"
+  }
+}

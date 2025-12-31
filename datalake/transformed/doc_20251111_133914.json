@@ -1,0 +1,1572 @@
+{
+  "document_id": "doc_20251111_133914",
+  "document_type": "bank_statement",
+  "source_system": "docetl",
+  "ingestion_timestamp": "2025-11-11T13:39:14.619212",
+  "account": {
+    "account_number": "9022023568",
+    "account_holder": "MUQEETAT TOLULOPE ADERINTO",
+    "bank_name": "UNKNOWN"
+  },
+  "statement_period": {
+    "start_date": "2025-09-12",
+    "end_date": "2025-11-10"
+  },
+  "balances": {
+    "opening_balance": 0.0,
+    "closing_balance": 0.0,
+    "currency": "NGN"
+  },
+  "transactions": [
+    {
+      "transaction_id": "txn_doc_20251111_133914_0",
+      "date": "2025-09-12",
+      "description": "Transfer from ADERINTO MUQEETAT TOLULOPE",
+      "amount": 6900.0,
+      "type": "credit",
+      "balance_after": 6900.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_1",
+      "date": "2025-09-12",
+      "description": "Transfer to MURSUQ MUHAMMED ADERINTO",
+      "amount": -3900.0,
+      "type": "debit",
+      "balance_after": 3000.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_2",
+      "date": "2025-09-12",
+      "description": "Transfer from ADERINTO ADETUNJI MORUF",
+      "amount": 7000.0,
+      "type": "credit",
+      "balance_after": 10000.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_3",
+      "date": "2025-09-12",
+      "description": "Transfer to MUBARAK ADEDOYIN ADERINTO",
+      "amount": -1000.0,
+      "type": "debit",
+      "balance_after": 9000.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_4",
+      "date": "2025-09-12",
+      "description": "EaseMoni loan repayment",
+      "amount": -495.0,
+      "type": "debit",
+      "balance_after": 8505.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_5",
+      "date": "2025-09-12",
+      "description": "Transfer from MURSUQ MUHAMMED ADERINTO",
+      "amount": 3900.0,
+      "type": "credit",
+      "balance_after": 12405.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_6",
+      "date": "2025-09-12",
+      "description": "Transfer to POS Transfer- CHINYERE EDITH EZENWA",
+      "amount": -5100.0,
+      "type": "debit",
+      "balance_after": 7305.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_7",
+      "date": "2025-09-12",
+      "description": "Transfer to Muqeetat Aderinto",
+      "amount": -305.99,
+      "type": "debit",
+      "balance_after": 6999.01
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_8",
+      "date": "2025-09-12",
+      "description": "Transfer to POS Transfer- CHINYERE EDITH EZENWA",
+      "amount": -2300.0,
+      "type": "debit",
+      "balance_after": 4699.01
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_9",
+      "date": "2025-09-12",
+      "description": "Auto-save to OWealth Balance",
+      "amount": -4699.01,
+      "type": "debit",
+      "balance_after": 0.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_10",
+      "date": "2025-09-13",
+      "description": "OWealth Withdrawal",
+      "amount": 3100.0,
+      "type": "credit",
+      "balance_after": 3100.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_11",
+      "date": "2025-09-13",
+      "description": "EaseMoni loan repayment",
+      "amount": -3000.0,
+      "type": "debit",
+      "balance_after": 100.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_12",
+      "date": "2025-09-13",
+      "description": "Transfer to Muqeetat Aderinto",
+      "amount": -704.0,
+      "type": "debit",
+      "balance_after": 0.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_13",
+      "date": "2025-09-13",
+      "description": "OWealth Withdrawal (Transaction Payment)",
+      "amount": 604.0,
+      "type": "credit",
+      "balance_after": 704.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_14",
+      "date": "2025-09-14",
+      "description": "Transfer from ADERINTO ADETUNJI MORUF",
+      "amount": 15000.0,
+      "type": "credit",
+      "balance_after": 15000.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_15",
+      "date": "2025-09-14",
+      "description": "Electronic Money Transfer Levy",
+      "amount": -50.0,
+      "type": "debit",
+      "balance_after": 14950.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_16",
+      "date": "2025-09-14",
+      "description": "Transfer to Muqeetat Aderinto",
+      "amount": -9999.99,
+      "type": "debit",
+      "balance_after": 4950.01
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_17",
+      "date": "2025-09-14",
+      "description": "EaseMoni loan repayment",
+      "amount": -362.0,
+      "type": "debit",
+      "balance_after": 4588.01
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_18",
+      "date": "2025-09-14",
+      "description": "Transfer to POS Transfer - AMINAT AKINLEYE",
+      "amount": -5100.0,
+      "type": "debit",
+      "balance_after": 0.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_19",
+      "date": "2025-09-14",
+      "description": "OWealth Withdrawal (Transaction Payment)",
+      "amount": 511.99,
+      "type": "credit",
+      "balance_after": 5100.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_20",
+      "date": "2025-09-14",
+      "description": "Targets Deposit",
+      "amount": -3.0,
+      "type": "debit",
+      "balance_after": 0.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_21",
+      "date": "2025-09-14",
+      "description": "OWealth Withdrawal (Transaction Payment)",
+      "amount": 3.0,
+      "type": "credit",
+      "balance_after": 3.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_22",
+      "date": "2025-09-14",
+      "description": "Targets Deposit",
+      "amount": -17.0,
+      "type": "debit",
+      "balance_after": 0.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_23",
+      "date": "2025-09-14",
+      "description": "OWealth Withdrawal (Transaction Payment)",
+      "amount": 17.0,
+      "type": "credit",
+      "balance_after": 17.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_24",
+      "date": "2025-09-14",
+      "description": "Targets Deposit",
+      "amount": -200.0,
+      "type": "debit",
+      "balance_after": 0.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_25",
+      "date": "2025-09-14",
+      "description": "OWealth Withdrawal (Transaction Payment)",
+      "amount": 200.0,
+      "type": "credit",
+      "balance_after": 200.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_26",
+      "date": "2025-09-14",
+      "description": "Targets Deposit",
+      "amount": -200.0,
+      "type": "debit",
+      "balance_after": 0.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_27",
+      "date": "2025-09-14",
+      "description": "OWealth Withdrawal (Transaction Payment)",
+      "amount": 200.0,
+      "type": "credit",
+      "balance_after": 200.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_28",
+      "date": "2025-09-14",
+      "description": "Targets Deposit",
+      "amount": -32.0,
+      "type": "debit",
+      "balance_after": 0.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_29",
+      "date": "2025-09-14",
+      "description": "OWealth Withdrawal (Transaction Payment)",
+      "amount": 32.0,
+      "type": "credit",
+      "balance_after": 32.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_30",
+      "date": "2025-09-14",
+      "description": "Targets Deposit",
+      "amount": -32.44,
+      "type": "debit",
+      "balance_after": 0.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_31",
+      "date": "2025-09-14",
+      "description": "OWealth Withdrawal (Transaction Payment)",
+      "amount": 32.44,
+      "type": "credit",
+      "balance_after": 32.44
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_32",
+      "date": "2025-09-14",
+      "description": "Transfer from MUQEETAT TOLULOPE ADERINTO",
+      "amount": 138.87,
+      "type": "credit",
+      "balance_after": 138.87
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_33",
+      "date": "2025-09-14",
+      "description": "Targets Deposit",
+      "amount": -8.0,
+      "type": "debit",
+      "balance_after": 130.87
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_34",
+      "date": "2025-09-14",
+      "description": "Targets Deposit",
+      "amount": -130.87,
+      "type": "debit",
+      "balance_after": 0.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_35",
+      "date": "2025-09-16",
+      "description": "Transfer from MUQEETAT TOLULOPE ADERINTO",
+      "amount": 97.5,
+      "type": "credit",
+      "balance_after": 97.5
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_36",
+      "date": "2025-09-16",
+      "description": "Targets Deposit",
+      "amount": -75.0,
+      "type": "debit",
+      "balance_after": 22.5
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_37",
+      "date": "2025-09-16",
+      "description": "Targets Deposit",
+      "amount": -32.83,
+      "type": "debit",
+      "balance_after": 0.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_38",
+      "date": "2025-09-16",
+      "description": "OWealth Withdrawal (Transaction Payment)",
+      "amount": 10.33,
+      "type": "credit",
+      "balance_after": 32.83
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_39",
+      "date": "2025-09-21",
+      "description": "Transfer from Muqeetat Aderinto",
+      "amount": 135.0,
+      "type": "credit",
+      "balance_after": 135.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_40",
+      "date": "2025-09-21",
+      "description": "Transfer from Muqeetat Aderinto",
+      "amount": 995.0,
+      "type": "credit",
+      "balance_after": 1130.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_41",
+      "date": "2025-09-21",
+      "description": "Mobile Data",
+      "amount": -478.47,
+      "type": "debit",
+      "balance_after": 651.53
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_42",
+      "date": "2025-09-21",
+      "description": "Airtime",
+      "amount": -642.5,
+      "type": "debit",
+      "balance_after": 9.03
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_43",
+      "date": "2025-09-21",
+      "description": "Targets Deposit",
+      "amount": -9.03,
+      "type": "debit",
+      "balance_after": 0.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_44",
+      "date": "2025-09-25",
+      "description": "Transfer from Muqeetat Aderinto",
+      "amount": 800.0,
+      "type": "credit",
+      "balance_after": 800.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_45",
+      "date": "2025-09-25",
+      "description": "Airtime",
+      "amount": -793.4,
+      "type": "debit",
+      "balance_after": 6.6
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_46",
+      "date": "2025-09-25",
+      "description": "Transfer from ADERINTO ADETUNJI MORUF",
+      "amount": 20000.0,
+      "type": "credit",
+      "balance_after": 20006.6
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_47",
+      "date": "2025-09-25",
+      "description": "Electronic Money Transfer Levy",
+      "amount": -50.0,
+      "type": "debit",
+      "balance_after": 19956.6
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_48",
+      "date": "2025-09-25",
+      "description": "TV",
+      "amount": -18992.0,
+      "type": "debit",
+      "balance_after": 964.6
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_49",
+      "date": "2025-09-25",
+      "description": "Transfer to Muqeetat Aderinto",
+      "amount": -964.6,
+      "type": "debit",
+      "balance_after": 0.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_50",
+      "date": "2025-09-26",
+      "description": "EaseMoni loan repayment",
+      "amount": -6000.0,
+      "type": "debit",
+      "balance_after": 0.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_51",
+      "date": "2025-09-26",
+      "description": "Add Money-Bank Card",
+      "amount": 6000.0,
+      "type": "credit",
+      "balance_after": 6000.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_52",
+      "date": "2025-09-26",
+      "description": "Airtime",
+      "amount": -1000.0,
+      "type": "debit",
+      "balance_after": 0.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_53",
+      "date": "2025-09-26",
+      "description": "Add Money-Bank Card",
+      "amount": 1000.0,
+      "type": "credit",
+      "balance_after": 1000.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_54",
+      "date": "2025-09-27",
+      "description": "Transfer from GBENGA IMAM | Shopping",
+      "amount": 25000.0,
+      "type": "credit",
+      "balance_after": 25000.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_55",
+      "date": "2025-09-27",
+      "description": "Electronic Money Transfer Levy",
+      "amount": -50.0,
+      "type": "debit",
+      "balance_after": 24950.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_56",
+      "date": "2025-09-27",
+      "description": "Transfer to ISMAIL ADEREMI BAPPA | shawarma",
+      "amount": -2500.0,
+      "type": "debit",
+      "balance_after": 22450.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_57",
+      "date": "2025-09-27",
+      "description": "Transfer to POS Transfer- TAOFEEK ISHOLA JIMOH",
+      "amount": -10200.0,
+      "type": "debit",
+      "balance_after": 12250.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_58",
+      "date": "2025-09-27",
+      "description": "Transfer to MURSUQ MUHAMMED ADERINTO",
+      "amount": -2000.0,
+      "type": "debit",
+      "balance_after": 10250.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_59",
+      "date": "2025-09-27",
+      "description": "Transfer to MODINAT OMOLARA LASISI",
+      "amount": -5000.0,
+      "type": "debit",
+      "balance_after": 5250.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_60",
+      "date": "2025-09-27",
+      "description": "Transfer to ISMAHEEL ABIODUN AMAO",
+      "amount": -1500.0,
+      "type": "debit",
+      "balance_after": 3750.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_61",
+      "date": "2025-09-27",
+      "description": "Aderinto",
+      "amount": 287.39,
+      "type": "credit",
+      "balance_after": 4037.39
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_62",
+      "date": "2025-09-27",
+      "description": "Auto-save to OWealth Balance",
+      "amount": -4037.39,
+      "type": "debit",
+      "balance_after": 0.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_63",
+      "date": "2025-10-02",
+      "description": "Airtime",
+      "amount": -490.0,
+      "type": "debit",
+      "balance_after": 0.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_64",
+      "date": "2025-10-02",
+      "description": "OWealth Withdrawal (Transaction Payment)",
+      "amount": 490.0,
+      "type": "credit",
+      "balance_after": 490.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_65",
+      "date": "2025-10-02",
+      "description": "Airtime",
+      "amount": -542.0,
+      "type": "debit",
+      "balance_after": 0.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_66",
+      "date": "2025-10-02",
+      "description": "OWealth Withdrawal (Transaction Payment)",
+      "amount": 542.0,
+      "type": "credit",
+      "balance_after": 542.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_67",
+      "date": "2025-10-03",
+      "description": "EaseMoni loan repayment",
+      "amount": -9424.0,
+      "type": "debit",
+      "balance_after": 0.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_68",
+      "date": "2025-10-03",
+      "description": "Add Money-Bank Card",
+      "amount": 9424.0,
+      "type": "credit",
+      "balance_after": 9424.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_69",
+      "date": "2025-10-03",
+      "description": "Transfer to ADERINTO MUQEETAT TOLULOPE",
+      "amount": -3000.0,
+      "type": "debit",
+      "balance_after": 0.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_70",
+      "date": "2025-10-03",
+      "description": "OWealth Withdrawal (Transaction Payment)",
+      "amount": 3000.0,
+      "type": "credit",
+      "balance_after": 3000.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_71",
+      "date": "2025-10-03",
+      "description": "Targets Deposit",
+      "amount": -11.94,
+      "type": "debit",
+      "balance_after": 0.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_72",
+      "date": "2025-10-03",
+      "description": "OWealth Withdrawal (Transaction Payment)",
+      "amount": 11.94,
+      "type": "credit",
+      "balance_after": 11.94
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_73",
+      "date": "2025-10-03",
+      "description": "Transfer from ADERINTO ADETUNJI MORUF",
+      "amount": 46000.0,
+      "type": "credit",
+      "balance_after": 46000.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_74",
+      "date": "2025-10-03",
+      "description": "Electronic Money Transfer Levy",
+      "amount": -50.0,
+      "type": "debit",
+      "balance_after": 45950.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_75",
+      "date": "2025-10-03",
+      "description": "Transfer to ISMAIL ADEREMI BAPPA",
+      "amount": -12050.0,
+      "type": "debit",
+      "balance_after": 33900.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_76",
+      "date": "2025-10-03",
+      "description": "Transfer to AJAO SHUKURA OMOLARA",
+      "amount": -5050.0,
+      "type": "debit",
+      "balance_after": 28850.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_77",
+      "date": "2025-10-03",
+      "description": "Auto-save to OWealth Balance",
+      "amount": -28850.0,
+      "type": "debit",
+      "balance_after": 0.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_78",
+      "date": "2025-10-04",
+      "description": "Add Money-Bank Card",
+      "amount": 4300.0,
+      "type": "credit",
+      "balance_after": 4300.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_79",
+      "date": "2025-10-04",
+      "description": "Transfer to AJAO SHUKURA OMOLARA | balance",
+      "amount": -5000.0,
+      "type": "debit",
+      "balance_after": 0.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_80",
+      "date": "2025-10-04",
+      "description": "OWealth Withdrawal (Transaction Payment)",
+      "amount": 700.0,
+      "type": "credit",
+      "balance_after": 5000.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_81",
+      "date": "2025-10-04",
+      "description": "Transfer to Abiodun Usman Sanusi",
+      "amount": -10450.0,
+      "type": "debit",
+      "balance_after": 0.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_82",
+      "date": "2025-10-04",
+      "description": "OWealth Withdrawal (Transaction Payment)",
+      "amount": 10450.0,
+      "type": "credit",
+      "balance_after": 10450.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_83",
+      "date": "2025-10-04",
+      "description": "Transfer to ADERINTO MUQEETAT TOLULOPE",
+      "amount": -8000.0,
+      "type": "debit",
+      "balance_after": 0.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_84",
+      "date": "2025-10-04",
+      "description": "OWealth Withdrawal (Transaction Payment)",
+      "amount": 8000.0,
+      "type": "credit",
+      "balance_after": 8000.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_85",
+      "date": "2025-10-04",
+      "description": "Transfer to TIJANI ADEBOLA ESTHER | makeup and gele",
+      "amount": -4000.0,
+      "type": "debit",
+      "balance_after": 0.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_86",
+      "date": "2025-10-04",
+      "description": "OWealth Withdrawal (Transaction Payment)",
+      "amount": 4000.0,
+      "type": "credit",
+      "balance_after": 4000.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_87",
+      "date": "2025-10-04",
+      "description": "Airtime",
+      "amount": -238.96,
+      "type": "debit",
+      "balance_after": 0.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_88",
+      "date": "2025-10-04",
+      "description": "OWealth Withdrawal (Transaction Payment)",
+      "amount": 238.96,
+      "type": "credit",
+      "balance_after": 238.96
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_89",
+      "date": "2025-10-04",
+      "description": "Add Money-Bank Card",
+      "amount": 4500.0,
+      "type": "credit",
+      "balance_after": 4500.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_90",
+      "date": "2025-10-04",
+      "description": "Transfer from Muqeetat Aderinto",
+      "amount": 995.0,
+      "type": "credit",
+      "balance_after": 5495.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_91",
+      "date": "2025-10-04",
+      "description": "Transfer to OLUWAGBENGA IMOLEAYO OREKOYA",
+      "amount": -10350.0,
+      "type": "debit",
+      "balance_after": 0.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_92",
+      "date": "2025-10-04",
+      "description": "OWealth Withdrawal (Transaction Payment)",
+      "amount": 4855.0,
+      "type": "credit",
+      "balance_after": 10350.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_93",
+      "date": "2025-10-04",
+      "description": "Targets Deposit",
+      "amount": -348.0,
+      "type": "debit",
+      "balance_after": 0.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_94",
+      "date": "2025-10-04",
+      "description": "OWealth Withdrawal (Transaction Payment)",
+      "amount": 348.0,
+      "type": "credit",
+      "balance_after": 348.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_95",
+      "date": "2025-10-04",
+      "description": "Airtime",
+      "amount": -195.0,
+      "type": "debit",
+      "balance_after": 0.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_96",
+      "date": "2025-10-04",
+      "description": "OWealth Withdrawal (Transaction Payment)",
+      "amount": 195.0,
+      "type": "credit",
+      "balance_after": 195.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_97",
+      "date": "2025-10-04",
+      "description": "Targets Deposit",
+      "amount": -64.27,
+      "type": "debit",
+      "balance_after": 0.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_98",
+      "date": "2025-10-04",
+      "description": "OWealth Withdrawal (Transaction Payment)",
+      "amount": 64.27,
+      "type": "credit",
+      "balance_after": 64.27
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_99",
+      "date": "2025-10-05",
+      "description": "Transfer from Muqeetat Aderinto",
+      "amount": 195.0,
+      "type": "credit",
+      "balance_after": 195.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_100",
+      "date": "2025-10-05",
+      "description": "Airtime",
+      "amount": -195.0,
+      "type": "debit",
+      "balance_after": 0.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_101",
+      "date": "2025-10-07",
+      "description": "Transfer from MURSUQ MUHAMMED ADERINTO",
+      "amount": 700.0,
+      "type": "credit",
+      "balance_after": 700.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_102",
+      "date": "2025-10-07",
+      "description": "Transfer from Muqeetat Aderinto",
+      "amount": 1517.0,
+      "type": "credit",
+      "balance_after": 2217.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_103",
+      "date": "2025-10-07",
+      "description": "Transfer to BASIRAT OMOLARA ISMAILA",
+      "amount": -1700.0,
+      "type": "debit",
+      "balance_after": 517.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_104",
+      "date": "2025-10-07",
+      "description": "Transfer to POS Transfer- CHINYERE EDITH EZENWA",
+      "amount": -500.0,
+      "type": "debit",
+      "balance_after": 17.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_105",
+      "date": "2025-10-07",
+      "description": "Auto-save to OWealth Balance",
+      "amount": -17.0,
+      "type": "debit",
+      "balance_after": 0.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_106",
+      "date": "2025-10-08",
+      "description": "Targets Deposit",
+      "amount": -17.0,
+      "type": "debit",
+      "balance_after": 0.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_107",
+      "date": "2025-10-08",
+      "description": "OWealth Withdrawal (Transaction Payment)",
+      "amount": 17.0,
+      "type": "credit",
+      "balance_after": 17.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_108",
+      "date": "2025-10-08",
+      "description": "Transfer from ADERINTO ADETUNJI MORUF",
+      "amount": 30000.0,
+      "type": "credit",
+      "balance_after": 30000.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_109",
+      "date": "2025-10-08",
+      "description": "Electronic Money Transfer Levy",
+      "amount": -50.0,
+      "type": "debit",
+      "balance_after": 29950.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_110",
+      "date": "2025-10-08",
+      "description": "Transfer to Muqeetat Aderinto",
+      "amount": -9999.99,
+      "type": "debit",
+      "balance_after": 19950.01
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_111",
+      "date": "2025-10-08",
+      "description": "Transfer to Muqeetat Aderinto",
+      "amount": -3000.0,
+      "type": "debit",
+      "balance_after": 16950.01
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_112",
+      "date": "2025-10-08",
+      "description": "Auto-save to OWealth Balance",
+      "amount": -16950.01,
+      "type": "debit",
+      "balance_after": 0.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_113",
+      "date": "2025-10-08",
+      "description": "Transfer to ISMAIL ADEREMI BAPPA",
+      "amount": -6000.0,
+      "type": "debit",
+      "balance_after": 0.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_114",
+      "date": "2025-10-08",
+      "description": "OWealth Withdrawal (Transaction Payment)",
+      "amount": 6000.0,
+      "type": "credit",
+      "balance_after": 6000.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_115",
+      "date": "2025-10-09",
+      "description": "Transfer to Muqeetat Aderinto",
+      "amount": -9999.0,
+      "type": "debit",
+      "balance_after": 0.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_116",
+      "date": "2025-10-09",
+      "description": "OWealth Withdrawal (Transaction Payment)",
+      "amount": 9999.0,
+      "type": "credit",
+      "balance_after": 9999.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_117",
+      "date": "2025-10-09",
+      "description": "Transfer to Muqeetat Aderinto",
+      "amount": -951.01,
+      "type": "debit",
+      "balance_after": 0.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_118",
+      "date": "2025-10-09",
+      "description": "OWealth Withdrawal (Transaction Payment)",
+      "amount": 951.01,
+      "type": "credit",
+      "balance_after": 951.01
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_119",
+      "date": "2025-10-09",
+      "description": "Transfer from Muqeetat Aderinto",
+      "amount": 5200.0,
+      "type": "credit",
+      "balance_after": 5200.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_120",
+      "date": "2025-10-09",
+      "description": "Transfer to POS Transfer- CHINYERE EDITH EZENWA",
+      "amount": -5200.0,
+      "type": "debit",
+      "balance_after": 0.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_121",
+      "date": "2025-10-10",
+      "description": "Transfer from ADERINTO ADETUNJI MORUF",
+      "amount": 20000.0,
+      "type": "credit",
+      "balance_after": 20000.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_122",
+      "date": "2025-10-10",
+      "description": "Electronic Money Transfer Levy",
+      "amount": -50.0,
+      "type": "debit",
+      "balance_after": 19950.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_123",
+      "date": "2025-10-10",
+      "description": "Transfer to ISMAIL ADEREMI BAPPA | electricity 1",
+      "amount": -9999.0,
+      "type": "debit",
+      "balance_after": 9951.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_124",
+      "date": "2025-10-10",
+      "description": "Transfer to ISMAIL ADEREMI BAPPA | electricity 2",
+      "amount": -9951.0,
+      "type": "debit",
+      "balance_after": 0.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_125",
+      "date": "2025-10-10",
+      "description": "Transfer from Muqeetat Aderinto",
+      "amount": 3540.0,
+      "type": "credit",
+      "balance_after": 3540.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_126",
+      "date": "2025-10-10",
+      "description": "EaseMoni loan repayment",
+      "amount": -3540.0,
+      "type": "debit",
+      "balance_after": 0.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_127",
+      "date": "2025-10-12",
+      "description": "Transfer to Muqeetat Aderinto",
+      "amount": -5204.0,
+      "type": "debit",
+      "balance_after": 0.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_128",
+      "date": "2025-10-12",
+      "description": "OWealth Withdrawal (Transaction Payment)",
+      "amount": 5204.0,
+      "type": "credit",
+      "balance_after": 5204.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_129",
+      "date": "2025-10-12",
+      "description": "Transfer to Muqeetat Aderinto",
+      "amount": -2896.09,
+      "type": "debit",
+      "balance_after": 0.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_130",
+      "date": "2025-10-12",
+      "description": "OWealth Withdrawal (Transaction Payment)",
+      "amount": 2896.09,
+      "type": "credit",
+      "balance_after": 2896.09
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_131",
+      "date": "2025-10-15",
+      "description": "Transfer from Muqeetat Aderinto",
+      "amount": 3557.22,
+      "type": "credit",
+      "balance_after": 3557.22
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_132",
+      "date": "2025-10-15",
+      "description": "Transfer to POS Transfer- CHINYERE EDITH EZENWA",
+      "amount": -3150.0,
+      "type": "debit",
+      "balance_after": 407.22
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_133",
+      "date": "2025-10-15",
+      "description": "Transfer to Muqeetat Aderinto",
+      "amount": -407.22,
+      "type": "debit",
+      "balance_after": 0.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_134",
+      "date": "2025-10-15",
+      "description": "Transfer from Muqeetat Aderinto",
+      "amount": 2000.0,
+      "type": "credit",
+      "balance_after": 2000.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_135",
+      "date": "2025-10-15",
+      "description": "Transfer to ISMAIL ADEREMI BAPPA",
+      "amount": -2000.0,
+      "type": "debit",
+      "balance_after": 0.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_136",
+      "date": "2025-10-22",
+      "description": "Transfer from ADERINTO ADETUNJI MORUF",
+      "amount": 20000.0,
+      "type": "credit",
+      "balance_after": 20000.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_137",
+      "date": "2025-10-22",
+      "description": "Electronic Money Transfer Levy",
+      "amount": -50.0,
+      "type": "debit",
+      "balance_after": 19950.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_138",
+      "date": "2025-10-22",
+      "description": "Third-Party Merchant Order",
+      "amount": -7596.02,
+      "type": "debit",
+      "balance_after": 12353.98
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_139",
+      "date": "2025-10-22",
+      "description": "Third-Party Merchant Order",
+      "amount": -3989.5,
+      "type": "debit",
+      "balance_after": 8364.48
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_140",
+      "date": "2025-10-22",
+      "description": "Transfer to Muqeetat Aderinto",
+      "amount": -500.0,
+      "type": "debit",
+      "balance_after": 7864.48
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_141",
+      "date": "2025-10-22",
+      "description": "Airtime",
+      "amount": -700.0,
+      "type": "debit",
+      "balance_after": 7164.48
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_142",
+      "date": "2025-10-22",
+      "description": "Transfer to Muqeetat Aderinto",
+      "amount": -164.48,
+      "type": "debit",
+      "balance_after": 7000.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_143",
+      "date": "2025-10-22",
+      "description": "Auto-save to OWealth Balance",
+      "amount": -7000.0,
+      "type": "debit",
+      "balance_after": 0.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_144",
+      "date": "2025-10-23",
+      "description": "Transfer to MUBARAK ADEDOYIN ADERINTO | gas money",
+      "amount": -6000.0,
+      "type": "debit",
+      "balance_after": 0.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_145",
+      "date": "2025-10-23",
+      "description": "OWealth Withdrawal (Transaction Payment)",
+      "amount": 6000.0,
+      "type": "credit",
+      "balance_after": 6000.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_146",
+      "date": "2025-10-24",
+      "description": "Transfer to Muqeetat Aderinto",
+      "amount": -1000.34,
+      "type": "debit",
+      "balance_after": 0.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_147",
+      "date": "2025-10-24",
+      "description": "OWealth Withdrawal (Transaction Payment)",
+      "amount": 1000.34,
+      "type": "credit",
+      "balance_after": 1000.34
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_148",
+      "date": "2025-10-25",
+      "description": "Transfer from Muqeetat Aderinto",
+      "amount": 19050.0,
+      "type": "credit",
+      "balance_after": 19050.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_149",
+      "date": "2025-10-25",
+      "description": "Electronic Money Transfer Levy",
+      "amount": -50.0,
+      "type": "debit",
+      "balance_after": 19000.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_150",
+      "date": "2025-10-25",
+      "description": "TV",
+      "amount": -18986.0,
+      "type": "debit",
+      "balance_after": 14.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_151",
+      "date": "2025-10-25",
+      "description": "Auto-save to OWealth Balance",
+      "amount": -14.0,
+      "type": "debit",
+      "balance_after": 0.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_152",
+      "date": "2025-10-27",
+      "description": "Transfer from FOLAKE FOLASHADE ROBERT",
+      "amount": 2000.0,
+      "type": "credit",
+      "balance_after": 2000.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_153",
+      "date": "2025-10-27",
+      "description": "Transfer to Muqeetat Aderinto",
+      "amount": -2014.09,
+      "type": "debit",
+      "balance_after": 0.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_154",
+      "date": "2025-10-27",
+      "description": "OWealth Withdrawal (Transaction Payment)",
+      "amount": 14.09,
+      "type": "credit",
+      "balance_after": 2014.09
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_155",
+      "date": "2025-10-28",
+      "description": "Third-Party Merchant Order",
+      "amount": -3650.0,
+      "type": "debit",
+      "balance_after": 0.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_156",
+      "date": "2025-10-28",
+      "description": "Add Money-Bank Card",
+      "amount": 3650.0,
+      "type": "credit",
+      "balance_after": 3650.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_157",
+      "date": "2025-10-28",
+      "description": "Add Money-Bank Card",
+      "amount": 500.0,
+      "type": "credit",
+      "balance_after": 500.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_158",
+      "date": "2025-10-28",
+      "description": "Transfer to ISMAIL ADEREMI BAPPA",
+      "amount": -200.0,
+      "type": "debit",
+      "balance_after": 300.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_159",
+      "date": "2025-10-28",
+      "description": "Add Money-Bank Card",
+      "amount": 1500.0,
+      "type": "credit",
+      "balance_after": 1800.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_160",
+      "date": "2025-10-28",
+      "description": "Transfer to MARIAM OMOWUNMI MUSTAPHA",
+      "amount": -1500.0,
+      "type": "debit",
+      "balance_after": 300.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_161",
+      "date": "2025-10-28",
+      "description": "Airtime",
+      "amount": -300.0,
+      "type": "debit",
+      "balance_after": 0.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_162",
+      "date": "2025-10-31",
+      "description": "Add Money-Bank Card",
+      "amount": 300.0,
+      "type": "credit",
+      "balance_after": 300.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_163",
+      "date": "2025-10-31",
+      "description": "Airtime",
+      "amount": -300.0,
+      "type": "debit",
+      "balance_after": 0.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_164",
+      "date": "2025-11-01",
+      "description": "Transfer from ADERINTO ADETUNJI MORUF",
+      "amount": 10000.0,
+      "type": "credit",
+      "balance_after": 10000.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_165",
+      "date": "2025-11-01",
+      "description": "Electronic Money Transfer Levy",
+      "amount": -50.0,
+      "type": "debit",
+      "balance_after": 9950.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_166",
+      "date": "2025-11-01",
+      "description": "Transfer to OLASUNBO BOLUWATIFE ENIYANGBAGBE",
+      "amount": -6000.0,
+      "type": "debit",
+      "balance_after": 3950.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_167",
+      "date": "2025-11-01",
+      "description": "Auto-save to OWealth Balance",
+      "amount": -3950.0,
+      "type": "debit",
+      "balance_after": 0.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_168",
+      "date": "2025-11-02",
+      "description": "Transfer to Muqeetat Aderinto",
+      "amount": -3950.0,
+      "type": "debit",
+      "balance_after": 0.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_169",
+      "date": "2025-11-02",
+      "description": "OWealth Withdrawal (Transaction Payment)",
+      "amount": 3950.0,
+      "type": "credit",
+      "balance_after": 3950.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_170",
+      "date": "2025-11-03",
+      "description": "Transfer from OTUBU-IMAM BOLARINWA ROFIQ",
+      "amount": 15000.0,
+      "type": "credit",
+      "balance_after": 15000.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_171",
+      "date": "2025-11-03",
+      "description": "Electronic Money Transfer Levy",
+      "amount": -50.0,
+      "type": "debit",
+      "balance_after": 14950.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_172",
+      "date": "2025-11-04",
+      "description": "Transfer from ADEBISI FATIMAH FOLASHADE",
+      "amount": 10000.0,
+      "type": "credit",
+      "balance_after": 24950.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_173",
+      "date": "2025-11-04",
+      "description": "Electronic Money Transfer Levy",
+      "amount": -50.0,
+      "type": "debit",
+      "balance_after": 24900.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_174",
+      "date": "2025-11-04",
+      "description": "Transfer to OBIANUJU STELLA NNEBECHI",
+      "amount": -2950.0,
+      "type": "debit",
+      "balance_after": 21950.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_175",
+      "date": "2025-11-04",
+      "description": "Transfer to SELEKERE SAMUEL",
+      "amount": -20000.0,
+      "type": "debit",
+      "balance_after": 1950.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_176",
+      "date": "2025-11-04",
+      "description": "Transfer from PROMISE",
+      "amount": 3000.0,
+      "type": "credit",
+      "balance_after": 4950.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_177",
+      "date": "2025-11-04",
+      "description": "Add Money-Bank Card",
+      "amount": 1050.0,
+      "type": "credit",
+      "balance_after": 6000.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_178",
+      "date": "2025-11-04",
+      "description": "SAMUEL OGOMIDE",
+      "amount": 3000.0,
+      "type": "credit",
+      "balance_after": 9000.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_179",
+      "date": "2025-11-04",
+      "description": "Add Money-Bank Card",
+      "amount": 1050.0,
+      "type": "credit",
+      "balance_after": 10050.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_180",
+      "date": "2025-11-04",
+      "description": "Transfer to ENIOLA AFEOLUWA ADENEKAN | from Mide, Promise & Muqs",
+      "amount": -10050.0,
+      "type": "debit",
+      "balance_after": 0.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_181",
+      "date": "2025-11-04",
+      "description": "Add Money-Bank Card",
+      "amount": 400.0,
+      "type": "credit",
+      "balance_after": 400.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_182",
+      "date": "2025-11-04",
+      "description": "Transfer from PROMISE ISIOMA OKOH | Happy Birthday",
+      "amount": 4000.0,
+      "type": "credit",
+      "balance_after": 4400.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_183",
+      "date": "2025-11-04",
+      "description": "Transfer to Muqeetat Aderinto",
+      "amount": -4000.0,
+      "type": "debit",
+      "balance_after": 400.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_184",
+      "date": "2025-11-04",
+      "description": "Auto-save to OWealth",
+      "amount": -400.0,
+      "type": "debit",
+      "balance_after": 0.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_185",
+      "date": "2025-11-05",
+      "description": "Airtime",
+      "amount": -396.94,
+      "type": "debit",
+      "balance_after": 0.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_186",
+      "date": "2025-11-05",
+      "description": "OWealth Withdrawal (Transaction Payment)",
+      "amount": 396.94,
+      "type": "credit",
+      "balance_after": 396.94
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_187",
+      "date": "2025-11-05",
+      "description": "Transfer from ADERINTO ADETUNJI MORUF",
+      "amount": 1500.0,
+      "type": "credit",
+      "balance_after": 1500.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_188",
+      "date": "2025-11-05",
+      "description": "Transfer to Muqeetat Aderinto",
+      "amount": -1503.0,
+      "type": "debit",
+      "balance_after": 0.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_189",
+      "date": "2025-11-05",
+      "description": "OWealth Withdrawal (Transaction Payment)",
+      "amount": 3.0,
+      "type": "credit",
+      "balance_after": 1503.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_190",
+      "date": "2025-11-07",
+      "description": "Transfer from ISMAIL ADEREMI BAPPA | Watch",
+      "amount": 15000.0,
+      "type": "credit",
+      "balance_after": 15000.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_191",
+      "date": "2025-11-07",
+      "description": "Electronic Money Transfer Levy",
+      "amount": -50.0,
+      "type": "debit",
+      "balance_after": 14950.0
+    },
+    {
+      "transaction_id": "txn_doc_20251111_133914_192",
+      "date": "2025-11-07",
+      "description": "Auto-save to OWealth Balance",
+      "amount": -14950.0,
+      "type": "debit",
+      "balance_after": 0.0
+    }
+  ],
+  "metadata": {
+    "extractor": "docling",
+    "refiner": "gemini-2.0-flash",
+    "processing_chunks": 16,
+    "ingestion_timestamp": "2025-11-11T13:39:14.619212"
+  }
+}

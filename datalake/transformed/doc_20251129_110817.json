@@ -1,0 +1,1884 @@
+{
+  "document_id": "doc_20251129_110817",
+  "document_type": "bank_statement",
+  "source_system": "docetl",
+  "ingestion_timestamp": "2025-11-29T11:08:17.812453",
+  "account": {
+    "account_number": "2159770177",
+    "account_holder": "TOBI JOHN MORAKINYO",
+    "bank_name": "UNKNOWN"
+  },
+  "statement_period": {
+    "start_date": "2025-01-01",
+    "end_date": "2025-06-30"
+  },
+  "balances": {
+    "opening_balance": 102.35,
+    "closing_balance": 19480.4,
+    "currency": "NGN"
+  },
+  "transactions": [
+    {
+      "transaction_id": "txn_doc_20251129_110817_0",
+      "date": "2025-01-01",
+      "description": "Opening Balance",
+      "amount": 0.0,
+      "type": "credit",
+      "balance_after": 102.35
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_1",
+      "date": "2025-01-30",
+      "description": "TNF-CARDINAL BROADCASTING LIMITED/1738230165566 000015250130165803000004330999",
+      "amount": 129601.18,
+      "type": "credit",
+      "balance_after": 129703.53
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_2",
+      "date": "2025-01-30",
+      "description": "MTN CHARGE FOR USSD SESSION 07d80c29-39fe-58b1- a713-0e8775",
+      "amount": -6.98,
+      "type": "debit",
+      "balance_after": 129696.55
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_3",
+      "date": "2025-01-30",
+      "description": "USSD-NIP/To TOBI M./23470XXXX0937 000004250130175637004925031860",
+      "amount": -10026.88,
+      "type": "debit",
+      "balance_after": 119669.67
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_4",
+      "date": "2025-01-30",
+      "description": "Web Pur @-8390573189 Spotify LAN 660660702144 / 000000702144",
+      "amount": -1300.0,
+      "type": "debit",
+      "balance_after": 118369.67
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_5",
+      "date": "2025-01-30",
+      "description": "POS Pur @2039NHPV- ZESTPOS COLLECTION ACCO76 ADET 738260451506 / 000000450999",
+      "amount": -6510.0,
+      "type": "debit",
+      "balance_after": 111859.67
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_6",
+      "date": "2025-01-30",
+      "description": "POS Pur @2039NHPV- ZESTPOS COLLECTION ACCO76 ADET 738261775823 / 000000775315",
+      "amount": -1800.0,
+      "type": "debit",
+      "balance_after": 110059.67
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_7",
+      "date": "2025-01-30",
+      "description": "POS Trf @2TEP7GQ2-T Healthrite Pharma 012351 2TE 000000012351 / 000000012351",
+      "amount": -8440.0,
+      "type": "debit",
+      "balance_after": 101619.67
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_8",
+      "date": "2025-01-30",
+      "description": "POS Pur @20570R16- OPAY DIGITAL SERVICES LJAYPAUL 501300203276 / 000000006075",
+      "amount": -2100.0,
+      "type": "debit",
+      "balance_after": 99519.67
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_9",
+      "date": "2025-01-30",
+      "description": "POS Pur @2039NHPV- ZESTPOS COLLECTION ACCO76 ADET 738261775823 / 000000775315",
+      "amount": 1800.0,
+      "type": "credit",
+      "balance_after": 101319.67
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_10",
+      "date": "2025-01-31",
+      "description": "FGN STAMP DUTY/S24264752 ON 30- JAN-25 FOR ACCOUNT",
+      "amount": -50.0,
+      "type": "debit",
+      "balance_after": 101269.67
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_11",
+      "date": "2025-01-31",
+      "description": "TO 09FG2501302054168762AT9L6 MTN CHARGE FOR",
+      "amount": 2000.0,
+      "type": "credit",
+      "balance_after": 103269.67
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_12",
+      "date": "2025-02-02",
+      "description": "USSD SESSION 894955c5-8962-5aee- 9db8-207dc0",
+      "amount": -6.98,
+      "type": "debit",
+      "balance_after": 103262.69
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_13",
+      "date": "2025-02-02",
+      "description": "MTN CHARGE FOR USSD SESSION dd2d0879-2d6c-52ed- ad19-b32535",
+      "amount": -6.98,
+      "type": "debit",
+      "balance_after": 103255.71
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_14",
+      "date": "2025-02-02",
+      "description": "USSD-NIP/To TOBI M./23470XXXX0937 000004250201112926004929771826",
+      "amount": -3010.75,
+      "type": "debit",
+      "balance_after": 100244.96
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_15",
+      "date": "2025-02-02",
+      "description": "MTN CHARGE FOR USSD SESSION 95c7cc6d-44ac-5bcc- ba29-e3b441 USSD TOPUP",
+      "amount": -6.98,
+      "type": "debit",
+      "balance_after": 100237.98
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_16",
+      "date": "2025-02-02",
+      "description": "AATU010225143139004930302959",
+      "amount": 200.0,
+      "type": "credit",
+      "balance_after": 100037.98
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_17",
+      "date": "2025-02-02",
+      "description": "MTN CHARGE FOR USSD SESSION e41d9c2d-4b78-5f79- b0c6-f0e008",
+      "amount": -6.98,
+      "type": "debit",
+      "balance_after": 100031.0
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_18",
+      "date": "2025-02-02",
+      "description": "MTN CHARGE FOR USSD SESSION 0af0917b-e73a-5bd7- 8b68-93c489",
+      "amount": -6.98,
+      "type": "debit",
+      "balance_after": 100024.02
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_19",
+      "date": "2025-02-02",
+      "description": "USSD-NIP/To TOBI M./23470XXXX0937 000004250201183228004931019921",
+      "amount": -510.75,
+      "type": "debit",
+      "balance_after": 99513.27
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_20",
+      "date": "2025-02-02",
+      "description": "DEC 20TH 2024 - DEC 25TH 2024 291224013631000557967158",
+      "amount": -85.0,
+      "type": "debit",
+      "balance_after": 99428.27
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_21",
+      "date": "2025-02-02",
+      "description": "MTN CHARGE FOR USSD SESSION 071ca88e-8c7b-5194- 9ace-f555f4",
+      "amount": -6.98,
+      "type": "debit",
+      "balance_after": 99421.29
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_22",
+      "date": "2025-02-02",
+      "description": "USSD-NIP/To TOBI M./23470XXXX0937 000004250202102045004932478781",
+      "amount": -2510.75,
+      "type": "debit",
+      "balance_after": 96910.54
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_23",
+      "date": "2025-02-02",
+      "description": "POS Pur @2UP1A787-T MT Ventures 011888 207 015846590948 / 000000948071",
+      "amount": -2000.0,
+      "type": "debit",
+      "balance_after": 94910.54
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_24",
+      "date": "2025-02-03",
+      "description": "MTN CHARGE FOR USSD SESSION fe699a6d-5995-5785- 9165-b2cae6",
+      "amount": -6.98,
+      "type": "debit",
+      "balance_after": 94903.56
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_25",
+      "date": "2025-02-03",
+      "description": "USSD-NIP/To FABOWALE Y./23470XXXX0937 000004250203070843004934796997 MTN CHARGE FOR",
+      "amount": -10026.88,
+      "type": "debit",
+      "balance_after": 84876.68
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_26",
+      "date": "2025-02-03",
+      "description": "USSD SESSION 1ef8843c-0d35-58a1- ba94-91b894",
+      "amount": -6.98,
+      "type": "debit",
+      "balance_after": 84869.7
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_27",
+      "date": "2025-02-03",
+      "description": "USSD-NIP/To TOBI M./23470XXXX0937 000004250203094623004935276120",
+      "amount": -1210.75,
+      "type": "debit",
+      "balance_after": 83658.95
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_28",
+      "date": "2025-02-04",
+      "description": "Transfer from TOBI JOHN MORAKINYO 100004250204082836126598030196",
+      "amount": 10000.0,
+      "type": "credit",
+      "balance_after": 93658.95
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_29",
+      "date": "2025-02-05",
+      "description": "FGN STAMP DUTY/S14226686 ON 04- FEB-25 FOR ACCOUNT",
+      "amount": -50.0,
+      "type": "debit",
+      "balance_after": 93608.95
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_30",
+      "date": "2025-02-06",
+      "description": "USSD SESSION 55ad070e-e95d-56a1- ac2b-799568",
+      "amount": -6.98,
+      "type": "debit",
+      "balance_after": 93601.97
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_31",
+      "date": "2025-02-06",
+      "description": "USSD-NIP/To BLESSING E./23470XXXX0937 000004250205210610004943109390",
+      "amount": -2010.75,
+      "type": "debit",
+      "balance_after": 91591.22
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_32",
+      "date": "2025-02-06",
+      "description": "POS Trf @2TEP40FM-T MT Ventures 011952 2TE 000000011952 / 000000011952",
+      "amount": -1100.0,
+      "type": "debit",
+      "balance_after": 90491.22
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_33",
+      "date": "2025-02-06",
+      "description": "230125011108000597595703",
+      "amount": -53.75,
+      "type": "debit",
+      "balance_after": 90437.47
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_34",
+      "date": "2025-02-06",
+      "description": "MT Ventures 011965 207 015884829194 / 000000870466",
+      "amount": -2100.0,
+      "type": "debit",
+      "balance_after": 88337.47
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_35",
+      "date": "2025-02-06",
+      "description": "Transfer from TOBI JOHN MORAKINYO 100004250206192200126765030990 MTN CHARGE FOR",
+      "amount": 1000.0,
+      "type": "credit",
+      "balance_after": 89337.47
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_36",
+      "date": "2025-02-07",
+      "description": "USSD SESSION 78f65e43-b821-51ee- b516-7e37b6",
+      "amount": -6.98,
+      "type": "debit",
+      "balance_after": 89330.49
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_37",
+      "date": "2025-02-07",
+      "description": "MTN CHARGE FOR USSD SESSION 7cb420ae-149f-5053- 958e-863732 USSD TOPUP",
+      "amount": -6.98,
+      "type": "debit",
+      "balance_after": 89323.51
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_38",
+      "date": "2025-02-07",
+      "description": "9159884113 AATU070225083811004946651028 070225083811004946651028",
+      "amount": -1000.0,
+      "type": "debit",
+      "balance_after": 88323.51
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_39",
+      "date": "2025-02-07",
+      "description": "MTN CHARGE FOR USSD SESSION 1aea3257-d3c8-5168- bd61-46c4f9 MTN CHARGE FOR",
+      "amount": -6.98,
+      "type": "debit",
+      "balance_after": 88316.53
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_40",
+      "date": "2025-02-07",
+      "description": "USSD SESSION 39d44d52-eb28-5385- 95af-a9d5b1",
+      "amount": -6.98,
+      "type": "debit",
+      "balance_after": 88309.55
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_41",
+      "date": "2025-02-07",
+      "description": "USSD-NIP/To TOBI M./23470XXXX0937 000004250207100024004946903394",
+      "amount": -2010.75,
+      "type": "debit",
+      "balance_after": 86298.8
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_42",
+      "date": "2025-02-07",
+      "description": "USSD SESSION 59373e90-f744-5c1a- adea-b47c5e",
+      "amount": -6.98,
+      "type": "debit",
+      "balance_after": 86291.82
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_43",
+      "date": "2025-02-07",
+      "description": "USSD SESSION 6fe28e0d-c18b-5443- 91ee-ec6dc2",
+      "amount": -6.98,
+      "type": "debit",
+      "balance_after": 86284.84
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_44",
+      "date": "2025-02-07",
+      "description": "USSD SESSION b70c60e2-ec1e-5712- 98c6-e5adb3",
+      "amount": -6.98,
+      "type": "debit",
+      "balance_after": 86277.86
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_45",
+      "date": "2025-02-07",
+      "description": "MTN CHARGE FOR USSD SESSION a6585ac9-09a2-5d43- a27f-704058",
+      "amount": -6.98,
+      "type": "debit",
+      "balance_after": 86270.88
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_46",
+      "date": "2025-02-07",
+      "description": "USSD SESSION 12924340-4ae3-55a8- b688-0b510f",
+      "amount": -6.98,
+      "type": "debit",
+      "balance_after": 86263.9
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_47",
+      "date": "2025-02-07",
+      "description": "MTN CHARGE FOR USSD SESSION 0afa0ae9-e6d3-5b9c- a850-294e9f",
+      "amount": -6.98,
+      "type": "debit",
+      "balance_after": 86256.92
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_48",
+      "date": "2025-02-07",
+      "description": "MTN CHARGE FOR USSD SESSION 2e4b48f0-e301-524b- bc7d-218f7a",
+      "amount": -6.98,
+      "type": "debit",
+      "balance_after": 86249.94
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_49",
+      "date": "2025-02-07",
+      "description": "MTN CHARGE FOR USSD SESSION 84dc8f38-1f70-5848-a48b- 8b37e4",
+      "amount": -6.98,
+      "type": "debit",
+      "balance_after": 86242.96
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_50",
+      "date": "2025-02-07",
+      "description": "USSD SESSION 9813033c-3e29-5316- a2a4-60e920 MTN CHARGE FOR",
+      "amount": -6.98,
+      "type": "debit",
+      "balance_after": 86235.98
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_51",
+      "date": "2025-02-07",
+      "description": "USSD SESSION 38ba8b26-a7e3-586a- 94de-cb14fd",
+      "amount": -6.98,
+      "type": "debit",
+      "balance_after": 86229.0
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_52",
+      "date": "2025-02-07",
+      "description": "USSD SESSION ea4cb7a6-a1d3-5395- 8276-a5ddd1 MTN CHARGE FOR",
+      "amount": -6.98,
+      "type": "debit",
+      "balance_after": 86222.02
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_53",
+      "date": "2025-02-07",
+      "description": "USSD SESSION e857165c-0f18-5702- b838-9adba6",
+      "amount": -6.98,
+      "type": "debit",
+      "balance_after": 86215.04
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_54",
+      "date": "2025-02-07",
+      "description": "MTN CHARGE FOR USSD SESSION f5f25906- 1a6b-51bd-bd78-839a2a",
+      "amount": -6.98,
+      "type": "debit",
+      "balance_after": 86208.06
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_55",
+      "date": "2025-02-07",
+      "description": "USSD SESSION a7acbaf1-79f9-5689-939a- 88e2a4",
+      "amount": -6.98,
+      "type": "debit",
+      "balance_after": 86201.08
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_56",
+      "date": "2025-02-07",
+      "description": "MTN CHARGE FOR USSD SESSION 3a94682e-23d1-50bd- befb-ca27d3",
+      "amount": -6.98,
+      "type": "debit",
+      "balance_after": 86194.1
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_57",
+      "date": "2025-02-07",
+      "description": "USSD SESSION c9707f03-856e-5f5e-8d24- 7359f2",
+      "amount": -6.98,
+      "type": "debit",
+      "balance_after": 86187.12
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_58",
+      "date": "2025-02-07",
+      "description": "MTN CHARGE FOR USSD SESSION b6e43124-f1e9-5c79- b3b2-ccb0d1",
+      "amount": -6.98,
+      "type": "debit",
+      "balance_after": 86180.14
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_59",
+      "date": "2025-02-07",
+      "description": "USSD-NIP/To TOBI M./23470XXXX0937 000004250207122149004947129223",
+      "amount": -7026.88,
+      "type": "debit",
+      "balance_after": 79153.26
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_60",
+      "date": "2025-02-09",
+      "description": "MTN CHARGE FOR USSD SESSION 76082d5f-e029-527a- a8ea-1c2a77",
+      "amount": -6.98,
+      "type": "debit",
+      "balance_after": 79146.28
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_61",
+      "date": "2025-02-09",
+      "description": "USSD-NIP/To TOBI M./23470XXXX0937 000004250208131117004949356436",
+      "amount": -2010.75,
+      "type": "debit",
+      "balance_after": 77135.53
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_62",
+      "date": "2025-02-09",
+      "description": "Transfer from TOBI JOHN MORAKINYO 100004250208185241126887224508",
+      "amount": 27500.0,
+      "type": "credit",
+      "balance_after": 104635.53
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_63",
+      "date": "2025-02-09",
+      "description": "POS Pur @2070YEO8-T MT Ventures 012000 207 000000679911 / 000000074177",
+      "amount": -1100.0,
+      "type": "debit",
+      "balance_after": 103535.53
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_64",
+      "date": "2025-02-09",
+      "description": "MTN CHARGE FOR USSD SESSION 92e87a13-8134-5b78- 94f9-f2458e",
+      "amount": -6.98,
+      "type": "debit",
+      "balance_after": 103528.55
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_65",
+      "date": "2025-02-09",
+      "description": "USSD-NIP/To TOBI M./23470XXXX0937 000004250209175051004952796517",
+      "amount": -2010.75,
+      "type": "debit",
+      "balance_after": 101517.8
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_66",
+      "date": "2025-02-09",
+      "description": "USSD SESSION 60cb3b9e-0f38-5888-afdc- 6b5462",
+      "amount": -6.98,
+      "type": "debit",
+      "balance_after": 101510.82
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_67",
+      "date": "2025-02-09",
+      "description": "USSD-NIP/To TOBI M./23470XXXX0937 000004250209190137004952986340",
+      "amount": -2010.75,
+      "type": "debit",
+      "balance_after": 99500.07
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_68",
+      "date": "2025-02-10",
+      "description": "DEC 28TH 2024 - JAN 2ND 2025 070125123157000570925827",
+      "amount": -10.0,
+      "type": "debit",
+      "balance_after": 99490.07
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_69",
+      "date": "2025-02-10",
+      "description": "FGN STAMP DUTY/ S3469029 ON 09-FEB-25 FOR ACCOUNT",
+      "amount": -50.0,
+      "type": "debit",
+      "balance_after": 99440.07
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_70",
+      "date": "2025-02-11",
+      "description": "MTN CHARGE FOR USSD SESSION 790af313-2e1b-514d- 9818-d4bb24",
+      "amount": -6.98,
+      "type": "debit",
+      "balance_after": 99433.09
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_71",
+      "date": "2025-02-11",
+      "description": "USSD SESSION aea20b8b-2975-5521- 8565-a9f611",
+      "amount": -6.98,
+      "type": "debit",
+      "balance_after": 99426.11
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_72",
+      "date": "2025-02-11",
+      "description": "USSD-NIP/To TOBI M./23470XXXX0937 000004250211182210004958071317",
+      "amount": -5226.88,
+      "type": "debit",
+      "balance_after": 94199.23
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_73",
+      "date": "2025-02-12",
+      "description": "USSD SESSION 57224c49-49d8-5fff-911a- 99033f",
+      "amount": -6.98,
+      "type": "debit",
+      "balance_after": 94192.25
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_74",
+      "date": "2025-02-12",
+      "description": "USSD-NIP/To TOBI M./23470XXXX0937 000004250212111352004959648786",
+      "amount": -1210.75,
+      "type": "debit",
+      "balance_after": 92981.5
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_75",
+      "date": "2025-02-12",
+      "description": "MTN CHARGE FOR USSD SESSION 67105cec-d8c0-5f49-b22e- 859abc USSD TOPUP",
+      "amount": -6.98,
+      "type": "debit",
+      "balance_after": 92974.52
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_76",
+      "date": "2025-02-12",
+      "description": "9159884113 AATU120225125602004959929682",
+      "amount": -1000.0,
+      "type": "debit",
+      "balance_after": 91974.52
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_77",
+      "date": "2025-02-12",
+      "description": "MTN CHARGE FOR USSD SESSION d3a5f34f- a9cd-5055-b88d-a513fd",
+      "amount": -6.98,
+      "type": "debit",
+      "balance_after": 91967.54
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_78",
+      "date": "2025-02-12",
+      "description": "USSD-NIP/To TOBI M./23470XXXX0937 000004250212203706004961452921",
+      "amount": -1010.75,
+      "type": "debit",
+      "balance_after": 90956.79
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_79",
+      "date": "2025-02-13",
+      "description": "MTN CHARGE FOR USSD SESSION d56228fc-71c6-5852- ad14-4123d1",
+      "amount": -6.98,
+      "type": "debit",
+      "balance_after": 90949.81
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_80",
+      "date": "2025-02-13",
+      "description": "USSD-NIP/To TOBI M./23470XXXX0937 000004250213095600004962809912 MTN CHARGE FOR",
+      "amount": -1010.75,
+      "type": "debit",
+      "balance_after": 89939.06
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_81",
+      "date": "2025-02-13",
+      "description": "USSD SESSION f7460ee1-d80f-5512-868b- 1d6986",
+      "amount": -6.98,
+      "type": "debit",
+      "balance_after": 89932.08
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_82",
+      "date": "2025-02-13",
+      "description": "MTN CHARGE FOR USSD SESSION 0cd90ccd-fc0f-5f1d-a469- ae0659",
+      "amount": -6.98,
+      "type": "debit",
+      "balance_after": 89925.1
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_83",
+      "date": "2025-02-13",
+      "description": "MTN CHARGE FOR USSD SESSION 7373d9b7-2965-506e- 929b-612027",
+      "amount": -6.98,
+      "type": "debit",
+      "balance_after": 89918.12
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_84",
+      "date": "2025-02-13",
+      "description": "USSD-NIP/To TOBI M./23470XXXX0937 000004250213133445004963459003",
+      "amount": -2010.75,
+      "type": "debit",
+      "balance_after": 87907.37
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_85",
+      "date": "2025-02-13",
+      "description": "USSD SESSION 2ac9d64d-6aab-5095- aef7-c58177",
+      "amount": -6.98,
+      "type": "debit",
+      "balance_after": 87900.39
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_86",
+      "date": "2025-02-13",
+      "description": "USSD-NIP/To TOBI M./23470XXXX0937 000004250213155441004963852445",
+      "amount": -1010.75,
+      "type": "debit",
+      "balance_after": 86889.64
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_87",
+      "date": "2025-02-13",
+      "description": "Transfer from TOBI JOHN MORAKINYO 100004250213152919127170494876",
+      "amount": 20000.0,
+      "type": "credit",
+      "balance_after": 106889.64
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_88",
+      "date": "2025-02-14",
+      "description": "FGN STAMP DUTY/S98403028 ON 13- FEB-25 FOR ACCOUNT",
+      "amount": -50.0,
+      "type": "debit",
+      "balance_after": 106839.64
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_89",
+      "date": "2025-02-14",
+      "description": "Web Pur @-Ikeja Ikeja N 504509052483 / 000000892204",
+      "amount": -51.0,
+      "type": "debit",
+      "balance_after": 106788.64
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_90",
+      "date": "2025-02-14",
+      "description": "Web Pur @-Ikeja Ikeja N 504509054542 / 000000423775",
+      "amount": -1700.0,
+      "type": "debit",
+      "balance_after": 105088.64
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_91",
+      "date": "2025-02-14",
+      "description": "Web Pur @-Ikeja Ikeja N 504509052483 / 000000892204",
+      "amount": 51.0,
+      "type": "credit",
+      "balance_after": 105139.64
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_92",
+      "date": "2025-02-16",
+      "description": "SMS/SMS CHARGES JAN 28TH 2025 - FEB 3RD 2025 130225102032000623720796",
+      "amount": -89.6,
+      "type": "debit",
+      "balance_after": 105050.04
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_93",
+      "date": "2025-02-16",
+      "description": "Web Pur @-Ikeja Ikeja N 504715198458 / 000000714879",
+      "amount": -1700.0,
+      "type": "debit",
+      "balance_after": 103350.04
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_94",
+      "date": "2025-02-16",
+      "description": "Web Pur @-Ikeja Ikeja N 504715198484 / 000000911347",
+      "amount": -1700.0,
+      "type": "debit",
+      "balance_after": 101650.04
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_95",
+      "date": "2025-02-18",
+      "description": "Web Pur @-Ikeja Ikeja N 504913319459 / 000000849317",
+      "amount": -1700.0,
+      "type": "debit",
+      "balance_after": 99950.04
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_96",
+      "date": "2025-02-18",
+      "description": "Web Pur @-Ikeja Ikeja N 504913318452 / 000000849327",
+      "amount": -120.25,
+      "type": "debit",
+      "balance_after": 99829.79
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_97",
+      "date": "2025-02-18",
+      "description": "Web Pur @-Ikeja Ikeja N 504913316343 / 000000460202",
+      "amount": -120.25,
+      "type": "debit",
+      "balance_after": 99709.54
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_98",
+      "date": "2025-02-18",
+      "description": "Web Pur @-Ikeja Ikeja N 504913318469 / 000000928345",
+      "amount": -120.25,
+      "type": "debit",
+      "balance_after": 99589.29
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_99",
+      "date": "2025-02-19",
+      "description": "MTN CHARGE FOR USSD SESSION 9592fec9-bbbf-50a2-98be- 7ff7b6",
+      "amount": -6.98,
+      "type": "debit",
+      "balance_after": 99582.31
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_100",
+      "date": "2025-02-19",
+      "description": "USSD/From TOBI M. To TAIWO O./23470XXXX0937 USSD/From TOBI M. To",
+      "amount": -1520.0,
+      "type": "debit",
+      "balance_after": 98062.31
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_101",
+      "date": "2025-02-19",
+      "description": "MTN CHARGE FOR USSD SESSION c779e4a4-9ba4-5d97- 99b9-acd746",
+      "amount": -6.98,
+      "type": "debit",
+      "balance_after": 98055.33
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_102",
+      "date": "2025-02-19",
+      "description": "USSD-NIP/To TOBI M./23470XXXX0937 000004250219093933004979138642",
+      "amount": -2010.75,
+      "type": "debit",
+      "balance_after": 96044.58
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_103",
+      "date": "2025-02-19",
+      "description": "Web Pur @-Ikeja Ikeja N 505009300658 / 000000855583",
+      "amount": -120.25,
+      "type": "debit",
+      "balance_after": 95924.33
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_104",
+      "date": "2025-02-19",
+      "description": "Web Pur @-Ikeja Ikeja N 505009298638 / 000000523903",
+      "amount": -1700.0,
+      "type": "debit",
+      "balance_after": 94224.33
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_105",
+      "date": "2025-02-19",
+      "description": "MTN CHARGE FOR USSD SESSION 3ba114f7-9e1d-5cbe- adc8-3f85c4",
+      "amount": -6.98,
+      "type": "debit",
+      "balance_after": 94217.35
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_106",
+      "date": "2025-02-19",
+      "description": "POS Trf @2TEPKU60-T HOUSE OF MAANI DC 004669 2TE 000000004669 / 000000004669 MTN CHARGE FOR",
+      "amount": -2100.0,
+      "type": "debit",
+      "balance_after": 92117.35
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_107",
+      "date": "2025-02-19",
+      "description": "USSD SESSION a72cc8bb-446a-53aa- 9d64-778138",
+      "amount": -6.98,
+      "type": "debit",
+      "balance_after": 92110.37
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_108",
+      "date": "2025-02-19",
+      "description": "USSD-NIP/To TOBI M./23470XXXX0937 000004250219175102004980336523 MTN CHARGE FOR",
+      "amount": -8026.88,
+      "type": "debit",
+      "balance_after": 84083.49
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_109",
+      "date": "2025-02-20",
+      "description": "USSD SESSION d9921406-4964-5124- a1f7-488551",
+      "amount": -6.98,
+      "type": "debit",
+      "balance_after": 84076.51
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_110",
+      "date": "2025-02-20",
+      "description": "USSD-NIP/To TOBI M./23470XXXX0937 000004250220094806004981760698",
+      "amount": -4010.75,
+      "type": "debit",
+      "balance_after": 80065.76
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_111",
+      "date": "2025-02-21",
+      "description": "MTN CHARGE FOR USSD SESSION 6fe28191-4f9a-54e1-87cc- 7f03b8",
+      "amount": -6.98,
+      "type": "debit",
+      "balance_after": 80058.78
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_112",
+      "date": "2025-02-21",
+      "description": "USSD-NIP/To TOBI M./23470XXXX0937 000004250221002629004983773118",
+      "amount": -5010.75,
+      "type": "debit",
+      "balance_after": 75048.03
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_113",
+      "date": "2025-02-21",
+      "description": "USSD SESSION 476feba0-6847-5526- adc3-b7b4c0",
+      "amount": -6.98,
+      "type": "debit",
+      "balance_after": 75041.05
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_114",
+      "date": "2025-02-21",
+      "description": "USSD-NIP/To TOBI M./23470XXXX0937 000004250221125521004984817252",
+      "amount": -6026.88,
+      "type": "debit",
+      "balance_after": 69014.17
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_115",
+      "date": "2025-02-21",
+      "description": "POS Trf @2ISM5KTR-T RUKAYAT AZEEZ 000548 2IS 000000000548 / 000000000548",
+      "amount": -4100.0,
+      "type": "debit",
+      "balance_after": 64914.17
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_116",
+      "date": "2025-02-21",
+      "description": "MTN CHARGE FOR USSD SESSION bc68b70d-766e-5d67- b551-927dcd",
+      "amount": -6.98,
+      "type": "debit",
+      "balance_after": 64907.19
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_117",
+      "date": "2025-02-21",
+      "description": "USSD-NIP/To TOBI M./23470XXXX0937 000004250221200959004985892325",
+      "amount": -2010.75,
+      "type": "debit",
+      "balance_after": 62896.44
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_118",
+      "date": "2025-02-21",
+      "description": "MTN CHARGE FOR USSD SESSION 8ce7a8c7-3340-55eb- b61d-b9b9dc",
+      "amount": -6.98,
+      "type": "debit",
+      "balance_after": 62889.46
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_119",
+      "date": "2025-02-21",
+      "description": "USSD-NIP/To TOBI M./23470XXXX0937 000004250221204713004985988210",
+      "amount": -2010.75,
+      "type": "debit",
+      "balance_after": 60878.71
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_120",
+      "date": "2025-02-23",
+      "description": "USSD SESSION 5482502b-af1c-5fec-b546- 869967",
+      "amount": -6.98,
+      "type": "debit",
+      "balance_after": 60871.73
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_121",
+      "date": "2025-02-23",
+      "description": "USSD/From TOBI M. To LAMINU S./23470XXXX0937 USSD/From TOBI M. To",
+      "amount": -520.0,
+      "type": "debit",
+      "balance_after": 60351.73
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_122",
+      "date": "2025-02-23",
+      "description": "USSD-NIP/To TOBI M./23470XXXX0937 000004250222110907004987149705",
+      "amount": -2010.75,
+      "type": "debit",
+      "balance_after": 58340.98
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_123",
+      "date": "2025-02-23",
+      "description": "MTN CHARGE FOR USSD SESSION d5249eec-071b-5010- acc5-fab291",
+      "amount": -6.98,
+      "type": "debit",
+      "balance_after": 58334.0
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_124",
+      "date": "2025-02-23",
+      "description": "MTN CHARGE FOR USSD SESSION cc3647b8-4891-5fbf-a7a5- 8c3490",
+      "amount": -6.98,
+      "type": "debit",
+      "balance_after": 58327.02
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_125",
+      "date": "2025-02-23",
+      "description": "USSD TOPUP 9159884113 AATU220225145955004987765608",
+      "amount": -1000.0,
+      "type": "debit",
+      "balance_after": 57327.02
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_126",
+      "date": "2025-02-23",
+      "description": "MTN CHARGE FOR USSD SESSION 0129650c-3a9e-5a38- 878e-bafd17",
+      "amount": -6.98,
+      "type": "debit",
+      "balance_after": 57320.04
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_127",
+      "date": "2025-02-23",
+      "description": "USSD-NIP/To TOBI M./23470XXXX0937 000004250223111445004989745538",
+      "amount": -1510.75,
+      "type": "debit",
+      "balance_after": 55809.29
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_128",
+      "date": "2025-02-23",
+      "description": "POS Trf @2ISM802Q-T chioma cynthia ad 000266 2IS 000000000266 / 000000000266",
+      "amount": -1500.0,
+      "type": "debit",
+      "balance_after": 54309.29
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_129",
+      "date": "2025-02-23",
+      "description": "SMS/SMS CHARGES FEB 11TH 2025 - FEB 17TH 2025 190225041924000644540914",
+      "amount": -72.8,
+      "type": "debit",
+      "balance_after": 54236.49
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_130",
+      "date": "2025-02-23",
+      "description": "MT Ventures 012247 207 000000776387 / 000000995328",
+      "amount": -1500.0,
+      "type": "debit",
+      "balance_after": 52736.49
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_131",
+      "date": "2025-02-23",
+      "description": "MTN CHARGE FOR USSD SESSION 4a984855-518e-5711- 9fd6-a62545",
+      "amount": -6.98,
+      "type": "debit",
+      "balance_after": 52729.51
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_132",
+      "date": "2025-02-23",
+      "description": "USSD-NIP/To MAYOWA O./23470XXXX0937 000004250223195020004991076763",
+      "amount": -6026.88,
+      "type": "debit",
+      "balance_after": 46702.63
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_133",
+      "date": "2025-02-23",
+      "description": "MTN CHARGE FOR USSD SESSION 63360cc1-b199-5804- 8fbd-a146de",
+      "amount": -6.98,
+      "type": "debit",
+      "balance_after": 46695.65
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_134",
+      "date": "2025-02-23",
+      "description": "USSD-NIP/To TOBI M./23470XXXX0937 000004250223195101004991078920",
+      "amount": -2010.75,
+      "type": "debit",
+      "balance_after": 44684.9
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_135",
+      "date": "2025-02-24",
+      "description": "4TH 2025 - FEB 10TH 2025 140225083121000636185372",
+      "amount": -78.4,
+      "type": "debit",
+      "balance_after": 44606.5
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_136",
+      "date": "2025-02-24",
+      "description": "USSD SESSION be4724c6-2918-5e39- 889b-caadb5",
+      "amount": -6.98,
+      "type": "debit",
+      "balance_after": 44599.52
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_137",
+      "date": "2025-02-24",
+      "description": "USSD TOPUP 9159884113 AATU240225064857004991757317",
+      "amount": -1000.0,
+      "type": "debit",
+      "balance_after": 43599.52
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_138",
+      "date": "2025-02-24",
+      "description": "Transfer from TOBI JOHN MORAKINYO 100004250224094543127808140749",
+      "amount": 5000.0,
+      "type": "credit",
+      "balance_after": 48599.52
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_139",
+      "date": "2025-02-24",
+      "description": "Web Pur @-Ikeja Ikeja N 505516040935 / 000000302501",
+      "amount": -1700.0,
+      "type": "debit",
+      "balance_after": 46899.52
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_140",
+      "date": "2025-02-24",
+      "description": "Web Pur @-Ikeja Ikeja N 505516040165 / 000000181814",
+      "amount": -240.5,
+      "type": "debit",
+      "balance_after": 46659.02
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_141",
+      "date": "2025-02-25",
+      "description": "Transfer from TOBI JOHN MORAKINYO 100004250225074742127862823293",
+      "amount": 10000.0,
+      "type": "credit",
+      "balance_after": 56659.02
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_142",
+      "date": "2025-02-25",
+      "description": "MTN CHARGE FOR USSD SESSION 5f46c424-0a8c-5bfe-9e45- 9645f5",
+      "amount": -6.98,
+      "type": "debit",
+      "balance_after": 56652.04
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_143",
+      "date": "2025-02-25",
+      "description": "USSD TOPUP 7025911278 CATU250225211522004996684936 250225211522004996684936",
+      "amount": -200.0,
+      "type": "debit",
+      "balance_after": 56452.04
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_144",
+      "date": "2025-02-26",
+      "description": "FGN STAMP DUTY/S23041209 ON 25- FEB-25 FOR ACCOUNT SMS/SMS CHARGES",
+      "amount": -50.0,
+      "type": "debit",
+      "balance_after": 56402.04
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_145",
+      "date": "2025-02-27",
+      "description": "DEC 26TH 2024 - DEC 27TH 2024 030125073931000563660855",
+      "amount": -10.0,
+      "type": "debit",
+      "balance_after": 56392.04
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_146",
+      "date": "2025-02-27",
+      "description": "MTN CHARGE FOR USSD SESSION ffc707d7- 7f5e-5ba6-b70e-48afbb",
+      "amount": -6.98,
+      "type": "debit",
+      "balance_after": 56385.06
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_147",
+      "date": "2025-02-27",
+      "description": "USSD-NIP/To TOBI M./23470XXXX0937 000004250227170550005001498587",
+      "amount": -20026.88,
+      "type": "debit",
+      "balance_after": 36358.18
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_148",
+      "date": "2025-02-27",
+      "description": "MTN CHARGE FOR USSD SESSION 8f33b94f- 7ed2-54c1-8e5a-4a6280",
+      "amount": -6.98,
+      "type": "debit",
+      "balance_after": 36351.2
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_149",
+      "date": "2025-02-27",
+      "description": "MTN CHARGE FOR USSD SESSION e46ab258-893a-5d08- 90b2-fc5db9",
+      "amount": -6.98,
+      "type": "debit",
+      "balance_after": 36344.22
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_150",
+      "date": "2025-02-27",
+      "description": "USSD SESSION ca187596-7258-5281- 9727-5e5b17",
+      "amount": -6.98,
+      "type": "debit",
+      "balance_after": 36337.24
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_151",
+      "date": "2025-02-27",
+      "description": "USSD-NIP/To TOBI M./23470XXXX0937 000004250227172007005001538460",
+      "amount": -1010.75,
+      "type": "debit",
+      "balance_after": 35326.49
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_152",
+      "date": "2025-02-27",
+      "description": "TNF-CARDINAL BROADCASTING LIMITED/1740582883967 000015250227185538000005584344",
+      "amount": 129601.18,
+      "type": "credit",
+      "balance_after": 164927.67
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_153",
+      "date": "2025-02-27",
+      "description": "POS Pur @2UP1A787-T MT Ventures 012324 207 016066088431 / 000000943609",
+      "amount": -1500.0,
+      "type": "debit",
+      "balance_after": 163427.67
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_154",
+      "date": "2025-02-28",
+      "description": "FGN STAMP DUTY/S71918223 ON 27- FEB-25 FOR ACCOUNT",
+      "amount": -50.0,
+      "type": "debit",
+      "balance_after": 163377.67
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_155",
+      "date": "2025-02-28",
+      "description": "Web Pur @-Ikeja Ikeja N 505912180927 / 000000761428",
+      "amount": -1700.0,
+      "type": "debit",
+      "balance_after": 161677.67
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_156",
+      "date": "2025-02-28",
+      "description": "Web Pur @-Ikeja Ikeja N 505912179965 / 000000955340",
+      "amount": -962.0,
+      "type": "debit",
+      "balance_after": 160715.67
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_157",
+      "date": "2025-02-28",
+      "description": "USSD-NIP/To TOBI M./23470XXXX0937 000004250228183659005004754075",
+      "amount": -10026.88,
+      "type": "debit",
+      "balance_after": 150688.79
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_158",
+      "date": "2025-02-28",
+      "description": "USSD TOPUP 9159884113 CATU280225192456005004885708 280225192456005004885708",
+      "amount": -1000.0,
+      "type": "debit",
+      "balance_after": 149688.79
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_159",
+      "date": "2025-03-02",
+      "description": "USSD SESSION 5db11467-839c-5c46- 842c-ec32d5",
+      "amount": -6.98,
+      "type": "debit",
+      "balance_after": 149681.81
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_160",
+      "date": "2025-03-02",
+      "description": "MTN CHARGE FOR USSD SESSION f118654f- ee13-58ff-b587-904b4c",
+      "amount": -6.98,
+      "type": "debit",
+      "balance_after": 149674.83
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_161",
+      "date": "2025-03-02",
+      "description": "USSD-NIP/To TOBI M./23470XXXX0937 000004250301114029005006448088",
+      "amount": -1110.75,
+      "type": "debit",
+      "balance_after": 148564.08
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_162",
+      "date": "2025-03-02",
+      "description": "USSD SESSION d3d84b94-45e4-53db- 96a3-e2736d",
+      "amount": -6.98,
+      "type": "debit",
+      "balance_after": 148557.1
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_163",
+      "date": "2025-03-02",
+      "description": "USSD-NIP/To TOBI M./23470XXXX0937 000004250301145654005007002608",
+      "amount": -2510.75,
+      "type": "debit",
+      "balance_after": 146046.35
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_164",
+      "date": "2025-03-02",
+      "description": "POS Pur @2044HVYV- PALMPAY LIMITED LA 503010674082 / 000000344090",
+      "amount": -2100.0,
+      "type": "debit",
+      "balance_after": 143946.35
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_165",
+      "date": "2025-03-02",
+      "description": "Transfer from TOBI JOHN MORAKINYO 100004250301184833128160191144",
+      "amount": 3500.0,
+      "type": "credit",
+      "balance_after": 147446.35
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_166",
+      "date": "2025-03-02",
+      "description": "MTN CHARGE FOR USSD SESSION 16876d71-7aa2-555d- 913c-474ea3",
+      "amount": -6.98,
+      "type": "debit",
+      "balance_after": 147439.37
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_167",
+      "date": "2025-03-02",
+      "description": "USSD TOPUP 9159884113 AATU020325124801005009523238",
+      "amount": -1000.0,
+      "type": "debit",
+      "balance_after": 146439.37
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_168",
+      "date": "2025-03-03",
+      "description": "SMS/SMS CHARGES FEB 18TH 2025 - FEB 23RD 2025 280225042519000651605916",
+      "amount": -140.0,
+      "type": "debit",
+      "balance_after": 146299.37
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_169",
+      "date": "2025-03-03",
+      "description": "Web Pur @-Ikeja Ikeja N 506215184375 / 000000596534",
+      "amount": -3400.0,
+      "type": "debit",
+      "balance_after": 142899.37
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_170",
+      "date": "2025-03-03",
+      "description": "MTN CHARGE FOR USSD SESSION fb907952-8c1d-5e19- a6c9-cdd93a",
+      "amount": -6.98,
+      "type": "debit",
+      "balance_after": 142892.39
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_171",
+      "date": "2025-03-03",
+      "description": "USSD TOPUP 8130429073 CATU030325171518005013147507 030325171518005013147507",
+      "amount": -300.0,
+      "type": "debit",
+      "balance_after": 142592.39
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_172",
+      "date": "2025-03-03",
+      "description": "POS Pur @2070YEO8-T MT Ventures 012416 207 000000681037 / 000000547204",
+      "amount": -1000.0,
+      "type": "debit",
+      "balance_after": 141592.39
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_173",
+      "date": "2025-03-04",
+      "description": "MTN CHARGE FOR USSD SESSION f741ed16-44c2-5e3b- b148-ef5173",
+      "amount": -6.98,
+      "type": "debit",
+      "balance_after": 141585.41
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_174",
+      "date": "2025-03-04",
+      "description": "MTN CHARGE FOR USSD SESSION 4d5237bc-87d0-568b- b16b-da6999",
+      "amount": -6.98,
+      "type": "debit",
+      "balance_after": 141578.43
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_175",
+      "date": "2025-03-04",
+      "description": "USSD-NIP/To TOBI M./23470XXXX0937 000004250303214731005013982993",
+      "amount": -2010.75,
+      "type": "debit",
+      "balance_after": 139567.68
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_176",
+      "date": "2025-03-04",
+      "description": "MTN CHARGE FOR USSD SESSION ece54a6a-b3e2-5f87- b35b-d0555d",
+      "amount": -6.98,
+      "type": "debit",
+      "balance_after": 139560.7
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_177",
+      "date": "2025-03-04",
+      "description": "USSD-NIP/To TOBI M./23470XXXX0937 000004250304074817005014568586",
+      "amount": -4010.75,
+      "type": "debit",
+      "balance_after": 135549.95
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_178",
+      "date": "2025-03-04",
+      "description": "MTN CHARGE FOR USSD SESSION cb41c510-fb4f-5b82-b83c- 0a0fab",
+      "amount": -6.98,
+      "type": "debit",
+      "balance_after": 135542.97
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_179",
+      "date": "2025-03-04",
+      "description": "USSD TOPUP 9159884113 AATU040325181249005016325410",
+      "amount": -1000.0,
+      "type": "debit",
+      "balance_after": 134542.97
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_180",
+      "date": "2025-03-04",
+      "description": "USSD TOPUP 9159884113 AATU040325181249005016325410",
+      "amount": 1000.0,
+      "type": "credit",
+      "balance_after": 135542.97
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_181",
+      "date": "2025-03-04",
+      "description": "POS Pur @2UP1A787-T MT Ventures 012432 207 016105637640 / 000000248841",
+      "amount": -2100.0,
+      "type": "debit",
+      "balance_after": 133442.97
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_182",
+      "date": "2025-03-05",
+      "description": "MTN CHARGE FOR USSD SESSION 01ff5bda- aa81-5139-ad14-a77ff3",
+      "amount": -6.98,
+      "type": "debit",
+      "balance_after": 133435.99
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_183",
+      "date": "2025-03-05",
+      "description": "9159884113 AATU050325104752005018106674",
+      "amount": -1000.0,
+      "type": "debit",
+      "balance_after": 132435.99
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_184",
+      "date": "2025-03-05",
+      "description": "MTN CHARGE FOR USSD SESSION 19b7eaf1-c113-5f0f-8b83- d5f053",
+      "amount": -6.98,
+      "type": "debit",
+      "balance_after": 132429.01
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_185",
+      "date": "2025-03-05",
+      "description": "USSD-NIP/To TOBI M./23470XXXX0937 000004250305120959005018339723 MTN CHARGE FOR",
+      "amount": -12026.88,
+      "type": "debit",
+      "balance_after": 120402.13
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_186",
+      "date": "2025-03-05",
+      "description": "USSD SESSION c8399814-74e3-5afb- a366-342536",
+      "amount": -6.98,
+      "type": "debit",
+      "balance_after": 120395.15
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_187",
+      "date": "2025-03-05",
+      "description": "USSD-NIP/To TOBI M./23470XXXX0937 000004250305181225005019100415",
+      "amount": -2010.75,
+      "type": "debit",
+      "balance_after": 118384.4
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_188",
+      "date": "2025-03-07",
+      "description": "FAIRMONEY MFB IKEJA 900144009894 / 000000981973",
+      "amount": -4240.0,
+      "type": "debit",
+      "balance_after": 114144.4
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_189",
+      "date": "2025-03-07",
+      "description": "MTN CHARGE FOR USSD SESSION 62fc7dc4-66dc-5253-9655- 6674fc",
+      "amount": -6.98,
+      "type": "debit",
+      "balance_after": 114137.42
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_190",
+      "date": "2025-03-07",
+      "description": "MTN CHARGE FOR USSD SESSION 317895fd-c18a-5882-908f- 0d2031",
+      "amount": -6.98,
+      "type": "debit",
+      "balance_after": 114130.44
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_191",
+      "date": "2025-03-07",
+      "description": "USSD TOPUP 9159884113 CATU070325195445005025451250",
+      "amount": -1000.0,
+      "type": "debit",
+      "balance_after": 113130.44
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_192",
+      "date": "2025-03-07",
+      "description": "MTN CHARGE FOR USSD SESSION 223d4f7d-323e-5d09- a83c-4b1a4c",
+      "amount": -6.98,
+      "type": "debit",
+      "balance_after": 113123.46
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_193",
+      "date": "2025-03-07",
+      "description": "USSD-NIP/To TOBI M./23470XXXX0937 000004250307204534005025608254",
+      "amount": -2110.75,
+      "type": "debit",
+      "balance_after": 111012.71
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_194",
+      "date": "2025-03-09",
+      "description": "MTN CHARGE FOR USSD SESSION d64afefb- 3793-52de-8a9d-b42b50",
+      "amount": -6.98,
+      "type": "debit",
+      "balance_after": 111005.73
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_195",
+      "date": "2025-03-09",
+      "description": "USSD-NIP/To TOBI M./23470XXXX0937 000004250308120229005027123109",
+      "amount": -1510.75,
+      "type": "debit",
+      "balance_after": 109494.98
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_196",
+      "date": "2025-03-09",
+      "description": "USSD-NIP/To TOBI M./23470XXXX0937 000004250309104354005029528416",
+      "amount": -2010.75,
+      "type": "debit",
+      "balance_after": 107484.23
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_197",
+      "date": "2025-03-09",
+      "description": "MTN CHARGE FOR USSD SESSION f8ca7bf6- e33b-5d23-9457-622edb USSD TOPUP",
+      "amount": -6.98,
+      "type": "debit",
+      "balance_after": 107477.25
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_198",
+      "date": "2025-03-09",
+      "description": "9159884113 AATU090325104629005029534158 090325104629005029534158",
+      "amount": -1000.0,
+      "type": "debit",
+      "balance_after": 106477.25
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_199",
+      "date": "2025-03-09",
+      "description": "USSD SESSION 07cb6ebb-0b34-5c51- a70d-4fd34b",
+      "amount": -6.98,
+      "type": "debit",
+      "balance_after": 106470.27
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_200",
+      "date": "2025-03-09",
+      "description": "USSD-NIP/To TOBI M./23470XXXX0937 000004250309124327005029872501",
+      "amount": -2010.75,
+      "type": "debit",
+      "balance_after": 104459.52
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_201",
+      "date": "2025-03-10",
+      "description": "USSD-NIP/To TOBI M./23470XXXX0937 000004250309194534005030984833",
+      "amount": -2010.75,
+      "type": "debit",
+      "balance_after": 102448.77
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_202",
+      "date": "2025-03-10",
+      "description": "MTN CHARGE FOR USSD SESSION be8ea92f-cfe4-586e-94c0- 6a2e74",
+      "amount": -6.98,
+      "type": "debit",
+      "balance_after": 102441.79
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_203",
+      "date": "2025-03-10",
+      "description": "MTN CHARGE FOR USSD SESSION 92b32f15-fd4e-595d-b80b- c74b99",
+      "amount": -6.98,
+      "type": "debit",
+      "balance_after": 102434.81
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_204",
+      "date": "2025-03-10",
+      "description": "MTN CHARGE FOR USSD SESSION a78eb38c-f40c-50c6-a26f- 01184a",
+      "amount": -6.98,
+      "type": "debit",
+      "balance_after": 102427.83
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_205",
+      "date": "2025-03-10",
+      "description": "USSD-NIP/To TOBI M./23470XXXX0937 000004250310063603005031720833",
+      "amount": -3110.75,
+      "type": "debit",
+      "balance_after": 99317.08
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_206",
+      "date": "2025-03-11",
+      "description": "MTN CHARGE FOR USSD SESSION 7c9542c8-3490-5611- ba94-3a0217",
+      "amount": -6.98,
+      "type": "debit",
+      "balance_after": 99310.1
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_207",
+      "date": "2025-03-11",
+      "description": "USSD TOPUP 9159884113 AATU100325223958005034042219",
+      "amount": -1000.0,
+      "type": "debit",
+      "balance_after": 98310.1
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_208",
+      "date": "2025-03-11",
+      "description": "SMS/SMS CHARGES FEB 27TH 2025 - MAR 6TH 2025 090325120654000665490752",
+      "amount": -144.0,
+      "type": "debit",
+      "balance_after": 98166.1
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_209",
+      "date": "2025-03-11",
+      "description": "MTN CHARGE FOR USSD SESSION bff31d5a- 25bd-5ed8-b274-2464c5",
+      "amount": -6.98,
+      "type": "debit",
+      "balance_after": 98159.12
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_210",
+      "date": "2025-03-11",
+      "description": "USSD SESSION 572dc86d-87d6-552e-9ff4- df2143",
+      "amount": -6.98,
+      "type": "debit",
+      "balance_after": 98152.14
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_211",
+      "date": "2025-03-19",
+      "description": "USSD TOPUP 9159884113 CATU190325114342005051584908",
+      "amount": 1000.0,
+      "type": "credit",
+      "balance_after": 53522.37
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_212",
+      "date": "2025-03-20",
+      "description": "190325114342005051584908 Web Pur @-Ikeja Ikeja N 507910207366 / 000000303508",
+      "amount": 1400.0,
+      "type": "credit",
+      "balance_after": 52122.37
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_213",
+      "date": "2025-03-23",
+      "description": "MTN CHARGE FOR USSD SESSION 0a159c0f-5ad1-5bce- 8a36-93114b",
+      "amount": 6.98,
+      "type": "credit",
+      "balance_after": 52115.39
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_214",
+      "date": "2025-03-23",
+      "description": "USSD-NIP/To TOBI M./23470XXXX0937 000004250322132633005058117462",
+      "amount": 5010.75,
+      "type": "credit",
+      "balance_after": 47104.64
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_215",
+      "date": "2025-03-23",
+      "description": "USSD SESSION 4b31742c-13ef-58e9- a1d2-234ee9",
+      "amount": 6.98,
+      "type": "credit",
+      "balance_after": 47097.66
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_216",
+      "date": "2025-03-23",
+      "description": "MTN CHARGE FOR USSD SESSION 51234c4a-b1ce-5541- 9be7-11fa94",
+      "amount": 6.98,
+      "type": "credit",
+      "balance_after": 47090.68
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_217",
+      "date": "2025-03-23",
+      "description": "USSD-NIP/To TOBI M./23470XXXX0937 000004250323070622005059635217",
+      "amount": 3010.75,
+      "type": "credit",
+      "balance_after": 44079.93
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_218",
+      "date": "2025-03-23",
+      "description": "USSD SESSION 7e66c013-d40e-5e24- 87d0-b5d54a",
+      "amount": 6.98,
+      "type": "credit",
+      "balance_after": 44072.95
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_219",
+      "date": "2025-03-23",
+      "description": "USSD-NIP/To TOBI M./23470XXXX0937 000004250323102331005060021862",
+      "amount": 1010.75,
+      "type": "credit",
+      "balance_after": 43062.2
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_220",
+      "date": "2025-03-23",
+      "description": "MAR 7TH 2025 - MAR 13TH 2025 140325044806000677713320",
+      "amount": 108.0,
+      "type": "credit",
+      "balance_after": 42954.2
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_221",
+      "date": "2025-03-23",
+      "description": "MTN CHARGE FOR USSD SESSION 8df6cdfb- 76c4-5a5f-a90e-5c1264",
+      "amount": 6.98,
+      "type": "credit",
+      "balance_after": 42947.22
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_222",
+      "date": "2025-03-23",
+      "description": "USSD-NIP/To TOBI M./23470XXXX0937 000004250323133156005060433339",
+      "amount": 2010.75,
+      "type": "credit",
+      "balance_after": 40936.47
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_223",
+      "date": "2025-03-23",
+      "description": "chioma cynthia ad 000555 2IS 000000000555 / 000000000555",
+      "amount": 2100.0,
+      "type": "credit",
+      "balance_after": 38836.47
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_224",
+      "date": "2025-03-24",
+      "description": "MTN CHARGE FOR USSD SESSION ba23c9af-5f36-59a8-9822- 923d1e",
+      "amount": 6.98,
+      "type": "credit",
+      "balance_after": 38829.49
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_225",
+      "date": "2025-03-24",
+      "description": "USSD-NIP/To TOBI M./23470XXXX0937 000004250324150216005062983341",
+      "amount": -1010.75,
+      "type": "debit",
+      "balance_after": 37818.74
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_226",
+      "date": "2025-03-26",
+      "description": "Web Pur @-Ikeja Ikeja N 508510326542 / 000000741438",
+      "amount": -1160.0,
+      "type": "debit",
+      "balance_after": 36658.74
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_227",
+      "date": "2025-03-26",
+      "description": "Web Pur @-Ikeja Ikeja N 508510319514 / 000000741448",
+      "amount": -120.25,
+      "type": "debit",
+      "balance_after": 36538.49
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_228",
+      "date": "2025-03-26",
+      "description": "MTN CHARGE FOR USSD SESSION d0721df6-536d-58ce- 95dd-ccce82",
+      "amount": -6.98,
+      "type": "debit",
+      "balance_after": 36531.51
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_229",
+      "date": "2025-03-26",
+      "description": "USSD-NIP/To TOBI M./23470XXXX0937 000004250326190314005068767563",
+      "amount": -6026.88,
+      "type": "debit",
+      "balance_after": 30504.63
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_230",
+      "date": "2025-03-28",
+      "description": "BROADCASTING LIMITED/1743184770625 000015250328215521000008149943",
+      "amount": 129601.18,
+      "type": "credit",
+      "balance_after": 160105.81
+    },
+    {
+      "transaction_id": "txn_doc_20251129_110817_231",
+      "date": "2025-03-31",
+      "description": "MTN CHARGE FOR USSD SESSION 25f6b937-e106-548b- b89a-e7da66",
+      "amount": -6.98,
+      "type": "debit",
+      "balance_after": 160098.83
+    }
+  ],
+  "metadata": {
+    "extractor": "docling",
+    "refiner": "gemini-2.0-flash",
+    "processing_chunks": 51,
+    "ingestion_timestamp": "2025-11-29T11:08:17.812453"
+  }
+}
